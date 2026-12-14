@@ -18,7 +18,10 @@
             "j'"
           ]
         },
-        "it": "io"
+        "it": "io",
+        "nl": "ik",
+        "cs": "já",
+        "pt": "eu"
       },
       "image": {
         "path": "images/i.webp",
@@ -43,7 +46,10 @@
         "de": "du",
         "es": "tú",
         "fr": "tu",
-        "it": "tu"
+        "it": "tu",
+        "nl": "jij",
+        "cs": "vy",
+        "pt": "você"
       },
       "image": {
         "path": "images/you.webp",
@@ -73,7 +79,10 @@
           "alternates": [
             "egli"
           ]
-        }
+        },
+        "nl": "hij",
+        "cs": "on",
+        "pt": "ele"
       },
       "image": {
         "path": "images/he.webp",
@@ -103,7 +112,10 @@
           "alternates": [
             "ella"
           ]
-        }
+        },
+        "nl": "zij",
+        "cs": "ona",
+        "pt": "ela"
       },
       "image": {
         "path": "images/she.webp",
@@ -154,7 +166,10 @@
           "alternates": [
             "essa"
           ]
-        }
+        },
+        "nl": "het",
+        "cs": "ono",
+        "pt": "isso"
       },
       "image": {
         "path": "images/it.webp",
@@ -184,7 +199,10 @@
           ]
         },
         "fr": "nous",
-        "it": "noi"
+        "it": "noi",
+        "nl": "wij",
+        "cs": "my",
+        "pt": "nós"
       },
       "image": {
         "path": "images/we.webp",
@@ -219,7 +237,10 @@
           ]
         },
         "fr": "vous",
-        "it": "voi"
+        "it": "voi",
+        "nl": "jullie allemaal",
+        "cs": "vy",
+        "pt": "vocês"
       },
       "image": {
         "path": "images/you-all.webp",
@@ -264,7 +285,10 @@
           "alternates": [
             "essi"
           ]
-        }
+        },
+        "nl": "zij",
+        "cs": "oni",
+        "pt": "eles"
       },
       "image": {
         "path": "images/they.webp",
@@ -327,7 +351,10 @@
           "alternates": [
             "me"
           ]
-        }
+        },
+        "nl": "mij",
+        "cs": "mě",
+        "pt": "me"
       },
       "image": {
         "path": "images/me.webp",
@@ -399,7 +426,10 @@
             "gli",
             "lui"
           ]
-        }
+        },
+        "nl": "hem",
+        "cs": "ho",
+        "pt": "ele"
       },
       "image": {
         "path": "images/him.webp",
@@ -452,7 +482,10 @@
           "alternates": [
             "noi"
           ]
-        }
+        },
+        "nl": "ons",
+        "cs": "nám",
+        "pt": "nós"
       },
       "image": {
         "path": "images/us.webp",
@@ -527,7 +560,10 @@
             "le",
             "loro"
           ]
-        }
+        },
+        "nl": "hen",
+        "cs": "jim",
+        "pt": "eles"
       },
       "image": {
         "path": "images/them.webp",
@@ -603,7 +639,10 @@
             "i miei",
             "le mie"
           ]
-        }
+        },
+        "nl": "mijn",
+        "cs": "můj",
+        "pt": "meu"
       },
       "image": {
         "path": "images/my.webp",
@@ -679,7 +718,10 @@
             "i tuoi",
             "le tue"
           ]
-        }
+        },
+        "nl": "jouw",
+        "cs": "váš",
+        "pt": "seu"
       },
       "image": {
         "path": "images/your.webp",
@@ -728,7 +770,10 @@
             "sua",
             "la sua"
           ]
-        }
+        },
+        "nl": "zijn",
+        "cs": "jeho",
+        "pt": "dele"
       },
       "image": {
         "path": "images/his.webp",
@@ -780,7 +825,10 @@
             "sua",
             "la sua"
           ]
-        }
+        },
+        "nl": "haar",
+        "cs": "její",
+        "pt": "dela"
       },
       "image": {
         "path": "images/her.webp",
@@ -853,7 +901,10 @@
             "nostra",
             "la nostra"
           ]
-        }
+        },
+        "nl": "onze",
+        "cs": "náš",
+        "pt": "nosso"
       },
       "image": {
         "path": "images/our.webp",
@@ -927,7 +978,10 @@
             "vostra",
             "la vostra"
           ]
-        }
+        },
+        "nl": "jullie",
+        "cs": "váš",
+        "pt": "de vocês"
       },
       "image": {
         "path": "images/your-plural.webp",
@@ -985,7 +1039,10 @@
             "loro",
             "la loro"
           ]
-        }
+        },
+        "nl": "hun",
+        "cs": "jejich",
+        "pt": "seu"
       },
       "image": {
         "path": "images/their.webp",
@@ -1050,7 +1107,10 @@
           "alternates": [
             "propria"
           ]
-        }
+        },
+        "nl": "eigen",
+        "cs": "svůj",
+        "pt": "próprio"
       },
       "image": {
         "path": "images/one-s-own.webp",
@@ -1114,7 +1174,10 @@
           "alternates": [
             "sé"
           ]
-        }
+        },
+        "nl": "zich",
+        "cs": "sám",
+        "pt": "se"
       },
       "image": {
         "path": "images/oneself.webp",
@@ -1168,7 +1231,10 @@
           "alternates": [
             "si"
           ]
-        }
+        },
+        "nl": "elkaar",
+        "cs": "navzájem",
+        "pt": "um ao outro"
       },
       "image": {
         "path": "images/each-other.webp",
@@ -1238,7 +1304,10 @@
           "alternates": [
             "questa"
           ]
-        }
+        },
+        "nl": "dit",
+        "cs": "tento",
+        "pt": "este"
       },
       "image": {
         "path": "images/this.webp",
@@ -1312,7 +1381,10 @@
           "alternates": [
             "quella"
           ]
-        }
+        },
+        "nl": "dat",
+        "cs": "že",
+        "pt": "que"
       },
       "image": {
         "path": "images/that-determiner.webp",
@@ -1358,7 +1430,10 @@
           "alternates": [
             "queste"
           ]
-        }
+        },
+        "nl": "deze",
+        "cs": "tato",
+        "pt": "estes"
       },
       "image": {
         "path": "images/these.webp",
@@ -1410,7 +1485,10 @@
           "alternates": [
             "quelle"
           ]
-        }
+        },
+        "nl": "die",
+        "cs": "tamty",
+        "pt": "aqueles"
       },
       "image": {
         "path": "images/those.webp",
@@ -1482,7 +1560,10 @@
           "alternates": [
             "tali"
           ]
-        }
+        },
+        "nl": "zo",
+        "cs": "takový",
+        "pt": "tal"
       },
       "image": {
         "path": "images/such.webp",
@@ -1556,7 +1637,10 @@
             "la stessa",
             "stesso"
           ]
-        }
+        },
+        "nl": "hetzelfde",
+        "cs": "tentýž",
+        "pt": "o mesmo"
       },
       "image": {
         "path": "images/the-same.webp",
@@ -1589,7 +1673,10 @@
         "de": "jemand",
         "es": "alguien",
         "fr": "quelqu'un",
-        "it": "qualcuno"
+        "it": "qualcuno",
+        "nl": "iemand",
+        "cs": "někdo",
+        "pt": "alguém"
       },
       "image": {
         "path": "images/someone.webp",
@@ -1619,7 +1706,10 @@
         "de": "etwas",
         "es": "algo",
         "fr": "quelque chose",
-        "it": "qualcosa"
+        "it": "qualcosa",
+        "nl": "iets",
+        "cs": "něco",
+        "pt": "algo"
       },
       "image": {
         "path": "images/something.webp",
@@ -1682,7 +1772,10 @@
           "alternates": [
             "qualcuno"
           ]
-        }
+        },
+        "nl": "iemand",
+        "cs": "kdokoliv",
+        "pt": "alguém"
       },
       "image": {
         "path": "images/anyone.webp",
@@ -1742,7 +1835,10 @@
           "alternates": [
             "qualcosa"
           ]
-        }
+        },
+        "nl": "iets",
+        "cs": "cokoliv",
+        "pt": "qualquer coisa"
       },
       "image": {
         "path": "images/anything.webp",
@@ -1770,7 +1866,10 @@
         "de": "niemand",
         "es": "nadie",
         "fr": "personne",
-        "it": "nessuno"
+        "it": "nessuno",
+        "nl": "niemand",
+        "cs": "nýmand",
+        "pt": "ninguém"
       },
       "image": {
         "path": "images/nobody.webp",
@@ -1810,7 +1909,10 @@
           "alternates": [
             "nulla"
           ]
-        }
+        },
+        "nl": "niets",
+        "cs": "nic",
+        "pt": "nada"
       },
       "image": {
         "path": "images/nothing.webp",
@@ -1874,7 +1976,10 @@
           "alternates": [
             "ognuno"
           ]
-        }
+        },
+        "nl": "iedereen",
+        "cs": "každý",
+        "pt": "todos"
       },
       "image": {
         "path": "images/everyone.webp",
@@ -1904,7 +2009,10 @@
         "de": "alles",
         "es": "todo",
         "fr": "tout",
-        "it": "tutto"
+        "it": "tutto",
+        "nl": "alles",
+        "cs": "všechno",
+        "pt": "tudo"
       },
       "image": {
         "path": "images/everything.webp",
@@ -1981,7 +2089,10 @@
             "tutti",
             "tutte"
           ]
-        }
+        },
+        "nl": "alles",
+        "cs": "všechno",
+        "pt": "tudo"
       },
       "image": {
         "path": "images/all.webp",
@@ -2044,7 +2155,10 @@
           "alternates": [
             "ciascuno"
           ]
-        }
+        },
+        "nl": "elk",
+        "cs": "každý",
+        "pt": "cada"
       },
       "image": {
         "path": "images/each-determiner.webp",
@@ -2117,7 +2231,10 @@
             "altri",
             "altre"
           ]
-        }
+        },
+        "nl": "ander",
+        "cs": "jiný",
+        "pt": "outro"
       },
       "image": {
         "path": "images/other-determiner.webp",
@@ -2176,7 +2293,10 @@
             "entrambe",
             "tutti e due"
           ]
-        }
+        },
+        "nl": "beide",
+        "cs": "oba",
+        "pt": "ambos"
       },
       "image": {
         "path": "images/both.webp",
@@ -2240,7 +2360,10 @@
             "alcune",
             "qualche"
           ]
-        }
+        },
+        "nl": "sommige",
+        "cs": "nějaký",
+        "pt": "alguns"
       },
       "image": {
         "path": "images/some.webp",
@@ -2311,7 +2434,10 @@
           "alternates": [
             "nessuna"
           ]
-        }
+        },
+        "nl": "geen",
+        "cs": "žádný",
+        "pt": "nenhum"
       },
       "image": {
         "path": "images/none.webp",

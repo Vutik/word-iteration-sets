@@ -14,7 +14,10 @@
         "de": "rot",
         "es": "rojo",
         "fr": "rouge",
-        "it": "rosso"
+        "it": "rosso",
+        "nl": "rood",
+        "cs": "červený",
+        "pt": "vermelho"
       },
       "image": {
         "path": "images/red.webp",
@@ -40,7 +43,10 @@
         "de": "orange",
         "es": "naranja",
         "fr": "orange",
-        "it": "arancione"
+        "it": "arancione",
+        "nl": "oranje",
+        "cs": "oranžový",
+        "pt": "laranja"
       },
       "image": {
         "path": "images/orange-adjective.webp",
@@ -66,7 +72,10 @@
         "de": "gelb",
         "es": "amarillo",
         "fr": "jaune",
-        "it": "giallo"
+        "it": "giallo",
+        "nl": "geel",
+        "cs": "žlutý",
+        "pt": "amarelo"
       },
       "image": {
         "path": "images/yellow.webp",
@@ -92,7 +101,10 @@
         "de": "grün",
         "es": "verde",
         "fr": "vert",
-        "it": "verde"
+        "it": "verde",
+        "nl": "groen",
+        "cs": "zelený",
+        "pt": "verde"
       },
       "image": {
         "path": "images/green.webp",
@@ -133,7 +145,10 @@
           "alternates": [
             "azzurro"
           ]
-        }
+        },
+        "nl": "blauw",
+        "cs": "modrý",
+        "pt": "azul"
       },
       "examples": [
         {
@@ -146,7 +161,10 @@
             "de": "Der Himmel ist heute blau.",
             "es": "Hoy el cielo está azul.",
             "fr": "Le ciel est bleu aujourd'hui.",
-            "it": "Oggi il cielo è azzurro."
+            "it": "Oggi il cielo è azzurro.",
+            "nl": "De lucht is vandaag blauw.",
+            "cs": "Obloha je dnes modrá.",
+            "pt": "O céu está azul hoje."
           }
         }
       ],
@@ -184,7 +202,10 @@
           ]
         },
         "fr": "violet",
-        "it": "viola"
+        "it": "viola",
+        "nl": "paars",
+        "cs": "purpurový",
+        "pt": "roxo"
       },
       "image": {
         "path": "images/purple.webp",
@@ -215,7 +236,10 @@
           ]
         },
         "fr": "rose",
-        "it": "rosa"
+        "it": "rosa",
+        "nl": "roze",
+        "cs": "růžový",
+        "pt": "rosa"
       },
       "image": {
         "path": "images/pink.webp",
@@ -241,7 +265,10 @@
         "de": "braun",
         "es": "marrón",
         "fr": "marron",
-        "it": "marrone"
+        "it": "marrone",
+        "nl": "bruin",
+        "cs": "hnědý",
+        "pt": "marrom"
       },
       "image": {
         "path": "images/brown.webp",
@@ -267,7 +294,10 @@
         "de": "schwarz",
         "es": "negro",
         "fr": "noir",
-        "it": "nero"
+        "it": "nero",
+        "nl": "zwart",
+        "cs": "černý",
+        "pt": "preto"
       },
       "image": {
         "path": "images/black.webp",
@@ -293,7 +323,10 @@
         "de": "weiß",
         "es": "blanco",
         "fr": "blanc",
-        "it": "bianco"
+        "it": "bianco",
+        "nl": "wit",
+        "cs": "bílý",
+        "pt": "branco"
       },
       "image": {
         "path": "images/white.webp",
@@ -322,7 +355,10 @@
         "de": "grau",
         "es": "gris",
         "fr": "gris",
-        "it": "grigio"
+        "it": "grigio",
+        "nl": "grijs",
+        "cs": "bělouš",
+        "pt": "cinza"
       },
       "image": {
         "path": "images/grey.webp",
@@ -367,7 +403,10 @@
           "alternates": [
             "d'oro"
           ]
-        }
+        },
+        "nl": "gouden",
+        "cs": "zlatý",
+        "pt": "dourado"
       },
       "image": {
         "path": "images/gold-adjective.webp",
@@ -412,7 +451,10 @@
           "alternates": [
             "d'argento"
           ]
-        }
+        },
+        "nl": "zilveren",
+        "cs": "stříbrný",
+        "pt": "prateado"
       },
       "image": {
         "path": "images/silver.webp",
@@ -437,7 +479,10 @@
         "de": "beige",
         "es": "beige",
         "fr": "beige",
-        "it": "beige"
+        "it": "beige",
+        "nl": "beige",
+        "cs": "béžový",
+        "pt": "bege"
       },
       "image": {
         "path": "images/beige.webp",
@@ -462,7 +507,10 @@
         "de": "türkis",
         "es": "turquesa",
         "fr": "turquoise",
-        "it": "turchese"
+        "it": "turchese",
+        "nl": "turkoois",
+        "cs": "tyrkysový",
+        "pt": "turquesa"
       },
       "image": {
         "path": "images/turquoise.webp",
@@ -505,7 +553,10 @@
           "alternates": [
             "blu navy"
           ]
-        }
+        },
+        "nl": "marineblauw",
+        "cs": "tmavomodrý",
+        "pt": "azul-marinho"
       },
       "image": {
         "path": "images/navy-blue.webp",
@@ -543,7 +594,10 @@
           ]
         },
         "fr": "bordeaux",
-        "it": "bordeaux"
+        "it": "bordeaux",
+        "nl": "bordeauxrood",
+        "cs": "burgundsko",
+        "pt": "bordô"
       },
       "image": {
         "path": "images/burgundy.webp",
@@ -573,7 +627,10 @@
         },
         "es": "crema",
         "fr": "crème",
-        "it": "crema"
+        "it": "crema",
+        "nl": "crème",
+        "cs": "krémový",
+        "pt": "creme"
       },
       "image": {
         "path": "images/cream-adjective.webp",
@@ -631,7 +688,10 @@
           "alternates": [
             "multicolore"
           ]
-        }
+        },
+        "nl": "kleurrijk",
+        "cs": "barevný",
+        "pt": "colorido"
       },
       "image": {
         "path": "images/colourful.webp",
@@ -678,6 +738,19 @@
           "text": "il colore",
           "alternates": [
             "colore"
+          ]
+        },
+        "nl": {
+          "text": "de kleur",
+          "alternates": [
+            "kleur"
+          ]
+        },
+        "cs": "barva",
+        "pt": {
+          "text": "a cor",
+          "alternates": [
+            "cor"
           ]
         }
       },

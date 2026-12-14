@@ -35,6 +35,19 @@
           "alternates": [
             "computer"
           ]
+        },
+        "nl": {
+          "text": "de computer",
+          "alternates": [
+            "computer"
+          ]
+        },
+        "cs": "počítač",
+        "pt": {
+          "text": "o computador",
+          "alternates": [
+            "computador"
+          ]
         }
       },
       "image": {
@@ -85,6 +98,19 @@
             "portatile",
             "il laptop"
           ]
+        },
+        "nl": {
+          "text": "de laptop",
+          "alternates": [
+            "laptop"
+          ]
+        },
+        "cs": "notebook",
+        "pt": {
+          "text": "o notebook",
+          "alternates": [
+            "notebook"
+          ]
         }
       },
       "image": {
@@ -127,6 +153,19 @@
         },
         "it": {
           "text": "il dispositivo",
+          "alternates": [
+            "dispositivo"
+          ]
+        },
+        "nl": {
+          "text": "het apparaat",
+          "alternates": [
+            "apparaat"
+          ]
+        },
+        "cs": "zařízení",
+        "pt": {
+          "text": "o dispositivo",
           "alternates": [
             "dispositivo"
           ]
@@ -175,6 +214,19 @@
           "alternates": [
             "schermo"
           ]
+        },
+        "nl": {
+          "text": "het scherm",
+          "alternates": [
+            "scherm"
+          ]
+        },
+        "cs": "obrazovka",
+        "pt": {
+          "text": "a tela",
+          "alternates": [
+            "tela"
+          ]
         }
       },
       "image": {
@@ -219,6 +271,19 @@
           "text": "la tastiera",
           "alternates": [
             "tastiera"
+          ]
+        },
+        "nl": {
+          "text": "het toetsenbord",
+          "alternates": [
+            "toetsenbord"
+          ]
+        },
+        "cs": "klávesnice",
+        "pt": {
+          "text": "o teclado",
+          "alternates": [
+            "teclado"
           ]
         }
       },
@@ -265,6 +330,19 @@
           "alternates": [
             "password"
           ]
+        },
+        "nl": {
+          "text": "het wachtwoord",
+          "alternates": [
+            "wachtwoord"
+          ]
+        },
+        "cs": "heslo",
+        "pt": {
+          "text": "a senha",
+          "alternates": [
+            "senha"
+          ]
         }
       },
       "examples": [
@@ -278,7 +356,10 @@
             "de": "Gib dein Passwort niemals an jemanden weiter.",
             "es": "Nunca compartas tu contraseña con nadie.",
             "fr": "Ne communique jamais ton mot de passe à personne.",
-            "it": "Non dare mai la tua password a nessuno."
+            "it": "Non dare mai la tua password a nessuno.",
+            "nl": "Deel je wachtwoord nooit met iemand.",
+            "cs": "Nikdy nikomu neříkej své heslo.",
+            "pt": "Nunca compartilhe sua senha com ninguém."
           }
         }
       ],
@@ -336,6 +417,19 @@
           "alternates": [
             "app",
             "l'applicazione"
+          ]
+        },
+        "nl": {
+          "text": "de app",
+          "alternates": [
+            "app"
+          ]
+        },
+        "cs": "aplikace",
+        "pt": {
+          "text": "o aplicativo",
+          "alternates": [
+            "aplicativo"
           ]
         }
       },
@@ -396,6 +490,19 @@
             "sito web",
             "il sito"
           ]
+        },
+        "nl": {
+          "text": "de website",
+          "alternates": [
+            "website"
+          ]
+        },
+        "cs": "website",
+        "pt": {
+          "text": "o site",
+          "alternates": [
+            "site"
+          ]
         }
       },
       "image": {
@@ -441,6 +548,19 @@
           "text": "il file",
           "alternates": [
             "file"
+          ]
+        },
+        "nl": {
+          "text": "het bestand",
+          "alternates": [
+            "bestand"
+          ]
+        },
+        "cs": "pilník",
+        "pt": {
+          "text": "o arquivo",
+          "alternates": [
+            "arquivo"
           ]
         }
       },
@@ -491,6 +611,19 @@
           "text": "la cartella",
           "alternates": [
             "cartella"
+          ]
+        },
+        "nl": {
+          "text": "de map",
+          "alternates": [
+            "map"
+          ]
+        },
+        "cs": "adresář",
+        "pt": {
+          "text": "a pasta",
+          "alternates": [
+            "pasta"
           ]
         }
       },
@@ -548,6 +681,19 @@
           "alternates": [
             "batteria"
           ]
+        },
+        "nl": {
+          "text": "de batterij",
+          "alternates": [
+            "batterij"
+          ]
+        },
+        "cs": "baterie",
+        "pt": {
+          "text": "a bateria",
+          "alternates": [
+            "bateria"
+          ]
         }
       },
       "image": {
@@ -604,6 +750,19 @@
             "caricabatterie",
             "il caricatore"
           ]
+        },
+        "nl": {
+          "text": "de oplader",
+          "alternates": [
+            "oplader"
+          ]
+        },
+        "cs": "nabíječka",
+        "pt": {
+          "text": "o carregador",
+          "alternates": [
+            "carregador"
+          ]
         }
       },
       "image": {
@@ -649,6 +808,19 @@
           "text": "l'aggiornamento",
           "alternates": [
             "aggiornamento"
+          ]
+        },
+        "nl": {
+          "text": "de update",
+          "alternates": [
+            "update"
+          ]
+        },
+        "cs": "aktualizace",
+        "pt": {
+          "text": "a atualização",
+          "alternates": [
+            "atualização"
           ]
         }
       },
@@ -707,6 +879,19 @@
             "social media",
             "i social"
           ]
+        },
+        "nl": {
+          "text": "de sociale media",
+          "alternates": [
+            "sociale media"
+          ]
+        },
+        "cs": "sociální média",
+        "pt": {
+          "text": "as redes sociais",
+          "alternates": [
+            "redes sociais"
+          ]
         }
       },
       "image": {
@@ -751,6 +936,19 @@
           "text": "il messaggio",
           "alternates": [
             "messaggio"
+          ]
+        },
+        "nl": {
+          "text": "het bericht",
+          "alternates": [
+            "bericht"
+          ]
+        },
+        "cs": "zpráva",
+        "pt": {
+          "text": "a mensagem",
+          "alternates": [
+            "mensagem"
           ]
         }
       },
@@ -797,7 +995,10 @@
         },
         "es": "descargar",
         "fr": "télécharger",
-        "it": "scaricare"
+        "it": "scaricare",
+        "nl": "downloaden",
+        "cs": "stáhnout",
+        "pt": "baixar"
       },
       "image": {
         "path": "images/to-download.webp",
@@ -842,7 +1043,10 @@
             "mettre en ligne"
           ]
         },
-        "it": "caricare"
+        "it": "caricare",
+        "nl": "uploaden",
+        "cs": "nahrát",
+        "pt": "fazer upload"
       },
       "image": {
         "path": "images/to-upload.webp",
@@ -911,7 +1115,10 @@
             "sauvegarder"
           ]
         },
-        "it": "salvare"
+        "it": "salvare",
+        "nl": "sparen",
+        "cs": "zachránit",
+        "pt": "economizar"
       },
       "image": {
         "path": "images/to-save.webp",
@@ -990,7 +1197,10 @@
           "alternates": [
             "eliminare"
           ]
-        }
+        },
+        "nl": "verwijderen",
+        "cs": "smazat",
+        "pt": "excluir"
       },
       "image": {
         "path": "images/to-delete.webp",
@@ -1025,7 +1235,10 @@
             "rechercher"
           ]
         },
-        "it": "cercare"
+        "it": "cercare",
+        "nl": "zoeken",
+        "cs": "hledat",
+        "pt": "pesquisar"
       },
       "image": {
         "path": "images/to-search.webp",
@@ -1083,7 +1296,10 @@
           "alternates": [
             "fare il login"
           ]
-        }
+        },
+        "nl": "inloggen",
+        "cs": "přihlásit",
+        "pt": "fazer login"
       },
       "image": {
         "path": "images/to-log-in.webp",
@@ -1162,7 +1378,10 @@
           "alternates": [
             "caricare"
           ]
-        }
+        },
+        "nl": "opladen",
+        "cs": "nabíjet",
+        "pt": "carregar"
       },
       "examples": [
         {
@@ -1175,7 +1394,10 @@
             "de": "Ich muss mein Handy aufladen.",
             "es": "Tengo que cargar mi teléfono.",
             "fr": "Je dois charger mon téléphone.",
-            "it": "Devo caricare il telefono."
+            "it": "Devo caricare il telefono.",
+            "nl": "Mijn telefoon moet worden opgeladen.",
+            "cs": "Musím si nabít telefon.",
+            "pt": "Meu celular precisa ser carregado."
           }
         }
       ],
@@ -1221,6 +1443,19 @@
           "text": "internet",
           "alternates": [
             "Internet"
+          ]
+        },
+        "nl": {
+          "text": "het internet",
+          "alternates": [
+            "internet"
+          ]
+        },
+        "cs": "internet",
+        "pt": {
+          "text": "a internet",
+          "alternates": [
+            "internet"
           ]
         }
       },
@@ -1284,6 +1519,19 @@
             "Wi-Fi",
             "wifi"
           ]
+        },
+        "nl": {
+          "text": "de wifi",
+          "alternates": [
+            "wifi"
+          ]
+        },
+        "cs": "Wi-Fi",
+        "pt": {
+          "text": "o Wi-Fi",
+          "alternates": [
+            "Wi-Fi"
+          ]
         }
       },
       "image": {
@@ -1331,6 +1579,19 @@
           "alternates": [
             "smartphone"
           ]
+        },
+        "nl": {
+          "text": "de smartphone",
+          "alternates": [
+            "smartphone"
+          ]
+        },
+        "cs": "chytrý telefon",
+        "pt": {
+          "text": "o smartphone",
+          "alternates": [
+            "smartphone"
+          ]
         }
       },
       "image": {
@@ -1373,6 +1634,19 @@
         },
         "it": {
           "text": "il tablet",
+          "alternates": [
+            "tablet"
+          ]
+        },
+        "nl": {
+          "text": "de tablet",
+          "alternates": [
+            "tablet"
+          ]
+        },
+        "cs": "tabulka",
+        "pt": {
+          "text": "o tablet",
           "alternates": [
             "tablet"
           ]
@@ -1424,6 +1698,19 @@
             "gli auricolari",
             "cuffie",
             "auricolari"
+          ]
+        },
+        "nl": {
+          "text": "de koptelefoon",
+          "alternates": [
+            "koptelefoon"
+          ]
+        },
+        "cs": "sluchátka",
+        "pt": {
+          "text": "os fones de ouvido",
+          "alternates": [
+            "fones de ouvido"
           ]
         }
       },
@@ -1487,6 +1774,19 @@
           "alternates": [
             "mouse"
           ]
+        },
+        "nl": {
+          "text": "de computermuis",
+          "alternates": [
+            "computermuis"
+          ]
+        },
+        "cs": "myš",
+        "pt": {
+          "text": "o mouse",
+          "alternates": [
+            "mouse"
+          ]
         }
       },
       "image": {
@@ -1532,6 +1832,19 @@
           "alternates": [
             "stampante"
           ]
+        },
+        "nl": {
+          "text": "de printer",
+          "alternates": [
+            "printer"
+          ]
+        },
+        "cs": "tiskárna",
+        "pt": {
+          "text": "a impressora",
+          "alternates": [
+            "impressora"
+          ]
         }
       },
       "image": {
@@ -1576,6 +1889,19 @@
           "text": "l'intelligenza artificiale",
           "alternates": [
             "intelligenza artificiale"
+          ]
+        },
+        "nl": {
+          "text": "de kunstmatige intelligentie",
+          "alternates": [
+            "kunstmatige intelligentie"
+          ]
+        },
+        "cs": "umělá inteligence",
+        "pt": {
+          "text": "a inteligência artificial",
+          "alternates": [
+            "inteligência artificial"
           ]
         }
       },
@@ -1645,6 +1971,19 @@
             "e-mail",
             "mail"
           ]
+        },
+        "nl": {
+          "text": "de e-mail",
+          "alternates": [
+            "e-mail"
+          ]
+        },
+        "cs": "e-mail",
+        "pt": {
+          "text": "o e-mail",
+          "alternates": [
+            "e-mail"
+          ]
         }
       },
       "image": {
@@ -1689,6 +2028,19 @@
           "text": "il browser",
           "alternates": [
             "browser"
+          ]
+        },
+        "nl": {
+          "text": "de browser",
+          "alternates": [
+            "browser"
+          ]
+        },
+        "cs": "prohlížeč",
+        "pt": {
+          "text": "o navegador",
+          "alternates": [
+            "navegador"
           ]
         }
       },
@@ -1758,6 +2110,19 @@
             "account",
             "profilo"
           ]
+        },
+        "nl": {
+          "text": "het gebruikersaccount",
+          "alternates": [
+            "gebruikersaccount"
+          ]
+        },
+        "cs": "účet",
+        "pt": {
+          "text": "a conta do usuário",
+          "alternates": [
+            "conta do usuário"
+          ]
         }
       },
       "image": {
@@ -1802,6 +2167,19 @@
           "text": "i dati",
           "alternates": [
             "dati"
+          ]
+        },
+        "nl": {
+          "text": "de gegevens",
+          "alternates": [
+            "gegevens"
+          ]
+        },
+        "cs": "data",
+        "pt": {
+          "text": "os dados",
+          "alternates": [
+            "dados"
           ]
         }
       },
@@ -1880,7 +2258,10 @@
           ]
         },
         "fr": "cliquer",
-        "it": "cliccare"
+        "it": "cliccare",
+        "nl": "klikken",
+        "cs": "kliknout",
+        "pt": "clicar"
       },
       "image": {
         "path": "images/to-click.webp",
@@ -1944,7 +2325,10 @@
         "de": "installieren",
         "es": "instalar",
         "fr": "installer",
-        "it": "installare"
+        "it": "installare",
+        "nl": "installeren",
+        "cs": "instalovat",
+        "pt": "instalar"
       },
       "image": {
         "path": "images/to-install.webp",
@@ -2018,7 +2402,10 @@
           ]
         },
         "fr": "allumer",
-        "it": "accendere"
+        "it": "accendere",
+        "nl": "aanzetten",
+        "cs": "zapnout",
+        "pt": "ligar"
       },
       "image": {
         "path": "images/to-turn-on.webp",
@@ -2087,7 +2474,10 @@
         },
         "es": "apagar",
         "fr": "éteindre",
-        "it": "spegnere"
+        "it": "spegnere",
+        "nl": "uitzetten",
+        "cs": "vypnout",
+        "pt": "desligar"
       },
       "image": {
         "path": "images/to-turn-off.webp",
@@ -2156,7 +2546,10 @@
         },
         "es": "imprimir",
         "fr": "imprimer",
-        "it": "stampare"
+        "it": "stampare",
+        "nl": "printen",
+        "cs": "tisknout",
+        "pt": "imprimir"
       },
       "image": {
         "path": "images/to-print.webp",
@@ -2181,7 +2574,10 @@
         "de": "digital",
         "es": "digital",
         "fr": "numérique",
-        "it": "digitale"
+        "it": "digitale",
+        "nl": "digitaal",
+        "cs": "digitální",
+        "pt": "digital"
       },
       "image": {
         "path": "images/digital.webp",
@@ -2206,7 +2602,10 @@
         "de": "online",
         "es": "en línea",
         "fr": "en ligne",
-        "it": "online"
+        "it": "online",
+        "nl": "online",
+        "cs": "online",
+        "pt": "online"
       },
       "image": {
         "path": "images/online.webp",

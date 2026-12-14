@@ -33,6 +33,19 @@
           "alternates": [
             "stile"
           ]
+        },
+        "nl": {
+          "text": "de stijl",
+          "alternates": [
+            "stijl"
+          ]
+        },
+        "cs": "styl",
+        "pt": {
+          "text": "o estilo",
+          "alternates": [
+            "estilo"
+          ]
         }
       },
       "image": {
@@ -86,7 +99,10 @@
         },
         "es": "preferir",
         "fr": "préférer",
-        "it": "preferire"
+        "it": "preferire",
+        "nl": "de voorkeur geven aan",
+        "cs": "dát přednost",
+        "pt": "preferir"
       },
       "image": {
         "path": "images/to-prefer.webp",
@@ -142,7 +158,10 @@
         "de": "rufen",
         "es": "llamar",
         "fr": "appeler",
-        "it": "chiamare"
+        "it": "chiamare",
+        "nl": "bellen",
+        "cs": "volat",
+        "pt": "chamar"
       },
       "image": {
         "path": "images/to-call.webp",
@@ -206,7 +225,10 @@
         "de": "eine Frage stellen",
         "es": "hacer una pregunta",
         "fr": "poser une question",
-        "it": "fare una domanda"
+        "it": "fare una domanda",
+        "nl": "een vraag stellen",
+        "cs": "série",
+        "pt": "fazer uma pergunta"
       },
       "image": {
         "path": "images/to-ask-a-question.webp",
@@ -236,7 +258,10 @@
           "alternates": [
             "fiero"
           ]
-        }
+        },
+        "nl": "trots",
+        "cs": "hrdý",
+        "pt": "orgulhoso"
       },
       "image": {
         "path": "images/proud.webp",
@@ -261,7 +286,10 @@
         "de": "verdächtig",
         "es": "sospechoso",
         "fr": "suspect",
-        "it": "sospetto"
+        "it": "sospetto",
+        "nl": "verdacht",
+        "cs": "podezíravý",
+        "pt": "suspeito"
       },
       "image": {
         "path": "images/suspicious.webp",
@@ -305,6 +333,19 @@
           "text": "il pianeta",
           "alternates": [
             "pianeta"
+          ]
+        },
+        "nl": {
+          "text": "de planeet",
+          "alternates": [
+            "planeet"
+          ]
+        },
+        "cs": "planeta",
+        "pt": {
+          "text": "o planeta",
+          "alternates": [
+            "planeta"
           ]
         }
       },
@@ -351,6 +392,19 @@
           "text": "la scritta",
           "alternates": [
             "scritta"
+          ]
+        },
+        "nl": {
+          "text": "de inscriptie",
+          "alternates": [
+            "inscriptie"
+          ]
+        },
+        "cs": "nápis",
+        "pt": {
+          "text": "a inscrição",
+          "alternates": [
+            "inscrição"
           ]
         }
       },
@@ -400,6 +454,19 @@
           "alternates": [
             "potere"
           ]
+        },
+        "nl": {
+          "text": "de macht",
+          "alternates": [
+            "macht"
+          ]
+        },
+        "cs": "moc",
+        "pt": {
+          "text": "o poder",
+          "alternates": [
+            "poder"
+          ]
         }
       },
       "image": {
@@ -440,7 +507,10 @@
           ]
         },
         "fr": "chaud",
-        "it": "caldo"
+        "it": "caldo",
+        "nl": "heet",
+        "cs": "horký",
+        "pt": "quente"
       },
       "image": {
         "path": "images/hot.webp",
@@ -491,6 +561,19 @@
             "bosco",
             "la foresta",
             "foresta"
+          ]
+        },
+        "nl": {
+          "text": "het bos",
+          "alternates": [
+            "bos"
+          ]
+        },
+        "cs": "les",
+        "pt": {
+          "text": "a floresta",
+          "alternates": [
+            "floresta"
           ]
         }
       },
@@ -555,6 +638,19 @@
             "il giurista",
             "giurista"
           ]
+        },
+        "nl": {
+          "text": "de advocaat",
+          "alternates": [
+            "advocaat"
+          ]
+        },
+        "cs": "advokát",
+        "pt": {
+          "text": "o advogado",
+          "alternates": [
+            "advogado"
+          ]
         }
       },
       "image": {
@@ -600,6 +696,19 @@
           "alternates": [
             "conoscente"
           ]
+        },
+        "nl": {
+          "text": "de kennis",
+          "alternates": [
+            "kennis"
+          ]
+        },
+        "cs": "známý",
+        "pt": {
+          "text": "o conhecido",
+          "alternates": [
+            "conhecido"
+          ]
         }
       },
       "image": {
@@ -640,7 +749,10 @@
         },
         "es": "adecuado",
         "fr": "approprié",
-        "it": "adatto"
+        "it": "adatto",
+        "nl": "geschikt",
+        "cs": "vhodný",
+        "pt": "adequado"
       },
       "image": {
         "path": "images/suitable.webp",
@@ -665,7 +777,10 @@
         "de": "stammen",
         "es": "provenir",
         "fr": "provenir",
-        "it": "provenire"
+        "it": "provenire",
+        "nl": "afkomstig zijn",
+        "cs": "pocházet",
+        "pt": "vir de"
       },
       "image": {
         "path": "images/to-come-from.webp",
@@ -739,7 +854,10 @@
           "alternates": [
             "essere in ritardo"
           ]
-        }
+        },
+        "nl": "te laat zijn",
+        "cs": "zpozdit",
+        "pt": "estar atrasado"
       },
       "image": {
         "path": "images/to-be-late.webp",
@@ -805,7 +923,10 @@
         "de": "überleben",
         "es": "sobrevivir",
         "fr": "survivre",
-        "it": "sopravvivere"
+        "it": "sopravvivere",
+        "nl": "overleven",
+        "cs": "přežít",
+        "pt": "sobreviver"
       },
       "image": {
         "path": "images/to-survive.webp",
@@ -849,6 +970,19 @@
           "text": "l'aria",
           "alternates": [
             "aria"
+          ]
+        },
+        "nl": {
+          "text": "de lucht",
+          "alternates": [
+            "lucht"
+          ]
+        },
+        "cs": "vzduch",
+        "pt": {
+          "text": "o ar",
+          "alternates": [
+            "ar"
           ]
         }
       },
@@ -894,6 +1028,19 @@
           "text": "il tomo",
           "alternates": [
             "tomo"
+          ]
+        },
+        "nl": {
+          "text": "het volume",
+          "alternates": [
+            "volume"
+          ]
+        },
+        "cs": "objem",
+        "pt": {
+          "text": "o volume",
+          "alternates": [
+            "volume"
           ]
         }
       },
@@ -941,6 +1088,19 @@
           "alternates": [
             "pezzo"
           ]
+        },
+        "nl": {
+          "text": "het stuk",
+          "alternates": [
+            "stuk"
+          ]
+        },
+        "cs": "kus",
+        "pt": {
+          "text": "o pedaço",
+          "alternates": [
+            "pedaço"
+          ]
         }
       },
       "image": {
@@ -985,6 +1145,19 @@
           "text": "la banca",
           "alternates": [
             "banca"
+          ]
+        },
+        "nl": {
+          "text": "de bank",
+          "alternates": [
+            "bank"
+          ]
+        },
+        "cs": "banka",
+        "pt": {
+          "text": "o banco",
+          "alternates": [
+            "banco"
           ]
         }
       },
@@ -1058,7 +1231,10 @@
             "renvoyer"
           ]
         },
-        "it": "licenziare"
+        "it": "licenziare",
+        "nl": "ontslaan",
+        "cs": "vyhodit",
+        "pt": "demitir"
       },
       "image": {
         "path": "images/to-fire.webp",
@@ -1114,7 +1290,10 @@
           ]
         },
         "fr": "reprendre",
-        "it": "assumere"
+        "it": "assumere",
+        "nl": "overnemen",
+        "cs": "přebrat",
+        "pt": "assumir"
       },
       "image": {
         "path": "images/to-take-over.webp",
@@ -1162,6 +1341,19 @@
         },
         "it": {
           "text": "il passo",
+          "alternates": [
+            "passo"
+          ]
+        },
+        "nl": {
+          "text": "de stap",
+          "alternates": [
+            "stap"
+          ]
+        },
+        "cs": "schod",
+        "pt": {
+          "text": "o passo",
           "alternates": [
             "passo"
           ]
@@ -1220,6 +1412,19 @@
           "alternates": [
             "nonno"
           ]
+        },
+        "nl": {
+          "text": "de grootvader",
+          "alternates": [
+            "grootvader"
+          ]
+        },
+        "cs": "děda",
+        "pt": {
+          "text": "o avô",
+          "alternates": [
+            "avô"
+          ]
         }
       },
       "image": {
@@ -1267,6 +1472,19 @@
           "text": "lo stato",
           "alternates": [
             "stato"
+          ]
+        },
+        "nl": {
+          "text": "de staat",
+          "alternates": [
+            "staat"
+          ]
+        },
+        "cs": "stát",
+        "pt": {
+          "text": "o estado",
+          "alternates": [
+            "estado"
           ]
         }
       },
@@ -1353,7 +1571,10 @@
           "alternates": [
             "porre"
           ]
-        }
+        },
+        "nl": "zetten",
+        "cs": "nastavit",
+        "pt": "colocar"
       },
       "image": {
         "path": "images/to-set.webp",
@@ -1402,6 +1623,19 @@
           "text": "il crimine",
           "alternates": [
             "crimine"
+          ]
+        },
+        "nl": {
+          "text": "de misdaad",
+          "alternates": [
+            "misdaad"
+          ]
+        },
+        "cs": "zločin",
+        "pt": {
+          "text": "o crime",
+          "alternates": [
+            "crime"
           ]
         }
       },
@@ -1477,7 +1711,10 @@
           ]
         },
         "fr": "partir",
-        "it": "partire"
+        "it": "partire",
+        "nl": "vertrekken",
+        "cs": "nechat",
+        "pt": "ir embora"
       },
       "image": {
         "path": "images/to-leave.webp",
@@ -1543,7 +1780,10 @@
         "de": "vergehen",
         "es": "pasar",
         "fr": "passer",
-        "it": "passare"
+        "it": "passare",
+        "nl": "slagen",
+        "cs": "podat",
+        "pt": "passar"
       },
       "image": {
         "path": "images/to-pass.webp",
@@ -1590,6 +1830,19 @@
           "alternates": [
             "computer"
           ]
+        },
+        "nl": {
+          "text": "de computer",
+          "alternates": [
+            "computer"
+          ]
+        },
+        "cs": "počítač",
+        "pt": {
+          "text": "o computador",
+          "alternates": [
+            "computador"
+          ]
         }
       },
       "image": {
@@ -1634,6 +1887,19 @@
           "text": "il tono",
           "alternates": [
             "tono"
+          ]
+        },
+        "nl": {
+          "text": "de toon",
+          "alternates": [
+            "toon"
+          ]
+        },
+        "cs": "tón",
+        "pt": {
+          "text": "o tom",
+          "alternates": [
+            "tom"
           ]
         }
       },
@@ -1681,6 +1947,19 @@
           "alternates": [
             "segno"
           ]
+        },
+        "nl": {
+          "text": "het teken",
+          "alternates": [
+            "teken"
+          ]
+        },
+        "cs": "znamení",
+        "pt": {
+          "text": "o sinal",
+          "alternates": [
+            "sinal"
+          ]
         }
       },
       "image": {
@@ -1726,6 +2005,19 @@
           "text": "il piacere",
           "alternates": [
             "piacere"
+          ]
+        },
+        "nl": {
+          "text": "het plezier",
+          "alternates": [
+            "plezier"
+          ]
+        },
+        "cs": "potěšení",
+        "pt": {
+          "text": "o prazer",
+          "alternates": [
+            "prazer"
           ]
         }
       },
@@ -1791,7 +2083,10 @@
         "de": "finden",
         "es": "encontrar",
         "fr": "retrouver",
-        "it": "ritrovare"
+        "it": "ritrovare",
+        "nl": "vinden",
+        "cs": "najít",
+        "pt": "encontrar"
       },
       "image": {
         "path": "images/to-find.webp",
@@ -1846,6 +2141,19 @@
           "alternates": [
             "rapporto"
           ]
+        },
+        "nl": {
+          "text": "de reportage",
+          "alternates": [
+            "reportage"
+          ]
+        },
+        "cs": "zpráva",
+        "pt": {
+          "text": "o relatório",
+          "alternates": [
+            "relatório"
+          ]
         }
       },
       "image": {
@@ -1891,6 +2199,19 @@
           "alternates": [
             "partner",
             "il compagno"
+          ]
+        },
+        "nl": {
+          "text": "de partner",
+          "alternates": [
+            "partner"
+          ]
+        },
+        "cs": "partner",
+        "pt": {
+          "text": "o parceiro",
+          "alternates": [
+            "parceiro"
           ]
         }
       },
@@ -1971,7 +2292,10 @@
           "alternates": [
             "restare"
           ]
-        }
+        },
+        "nl": "blijven",
+        "cs": "zůstat",
+        "pt": "permanecer"
       },
       "image": {
         "path": "images/to-remain.webp",
@@ -2016,6 +2340,19 @@
           "alternates": [
             "tavolo"
           ]
+        },
+        "nl": {
+          "text": "de tafel",
+          "alternates": [
+            "tafel"
+          ]
+        },
+        "cs": "stůl",
+        "pt": {
+          "text": "a mesa",
+          "alternates": [
+            "mesa"
+          ]
         }
       },
       "image": {
@@ -2046,7 +2383,10 @@
         },
         "es": "desear",
         "fr": "désirer",
-        "it": "desiderare"
+        "it": "desiderare",
+        "nl": "verlangen",
+        "cs": "toužit",
+        "pt": "desejar"
       },
       "image": {
         "path": "images/to-desire.webp",
@@ -2130,7 +2470,10 @@
           "alternates": [
             "accadere"
           ]
-        }
+        },
+        "nl": "gebeuren",
+        "cs": "dít se",
+        "pt": "acontecer"
       },
       "image": {
         "path": "images/to-happen.webp",
@@ -2172,6 +2515,19 @@
         },
         "it": {
           "text": "il destino",
+          "alternates": [
+            "destino"
+          ]
+        },
+        "nl": {
+          "text": "het lot",
+          "alternates": [
+            "lot"
+          ]
+        },
+        "cs": "osud",
+        "pt": {
+          "text": "o destino",
           "alternates": [
             "destino"
           ]
@@ -2239,7 +2595,10 @@
         "de": "stören",
         "es": "molestar",
         "fr": "déranger",
-        "it": "disturbare"
+        "it": "disturbare",
+        "nl": "storen",
+        "cs": "rušit",
+        "pt": "incomodar"
       },
       "image": {
         "path": "images/to-disturb.webp",
@@ -2308,7 +2667,10 @@
           ]
         },
         "fr": "imaginer",
-        "it": "immaginare"
+        "it": "immaginare",
+        "nl": "zich voorstellen",
+        "cs": "představit",
+        "pt": "imaginar"
       },
       "image": {
         "path": "images/to-imagine.webp",
@@ -2377,7 +2739,10 @@
           ]
         },
         "fr": "accoucher",
-        "it": "partorire"
+        "it": "partorire",
+        "nl": "bevallen",
+        "cs": "porodit",
+        "pt": "dar à luz"
       },
       "image": {
         "path": "images/to-give-birth.webp",
@@ -2424,6 +2789,19 @@
           "alternates": [
             "pranzo"
           ]
+        },
+        "nl": {
+          "text": "de lunch",
+          "alternates": [
+            "lunch"
+          ]
+        },
+        "cs": "oběd",
+        "pt": {
+          "text": "o almoço",
+          "alternates": [
+            "almoço"
+          ]
         }
       },
       "image": {
@@ -2468,6 +2846,19 @@
           "text": "la missione",
           "alternates": [
             "missione"
+          ]
+        },
+        "nl": {
+          "text": "de missie",
+          "alternates": [
+            "missie"
+          ]
+        },
+        "cs": "misie",
+        "pt": {
+          "text": "a missão",
+          "alternates": [
+            "missão"
           ]
         }
       },
@@ -2514,6 +2905,19 @@
           "alternates": [
             "sicurezza"
           ]
+        },
+        "nl": {
+          "text": "de veiligheid",
+          "alternates": [
+            "veiligheid"
+          ]
+        },
+        "cs": "cenný papír",
+        "pt": {
+          "text": "a segurança",
+          "alternates": [
+            "segurança"
+          ]
         }
       },
       "image": {
@@ -2558,6 +2962,19 @@
           "text": "la fede",
           "alternates": [
             "fede"
+          ]
+        },
+        "nl": {
+          "text": "het geloof",
+          "alternates": [
+            "geloof"
+          ]
+        },
+        "cs": "víra",
+        "pt": {
+          "text": "a fé",
+          "alternates": [
+            "fé"
           ]
         }
       },
@@ -2604,6 +3021,19 @@
           "alternates": [
             "bocca"
           ]
+        },
+        "nl": {
+          "text": "de mond",
+          "alternates": [
+            "mond"
+          ]
+        },
+        "cs": "ústa",
+        "pt": {
+          "text": "a boca",
+          "alternates": [
+            "boca"
+          ]
         }
       },
       "image": {
@@ -2646,6 +3076,19 @@
         },
         "it": {
           "text": "la droga",
+          "alternates": [
+            "droga"
+          ]
+        },
+        "nl": {
+          "text": "de drug",
+          "alternates": [
+            "drug"
+          ]
+        },
+        "cs": "droga",
+        "pt": {
+          "text": "a droga",
           "alternates": [
             "droga"
           ]
@@ -2713,7 +3156,10 @@
         "de": "wiederholen",
         "es": "repetir",
         "fr": "répéter",
-        "it": "ripetere"
+        "it": "ripetere",
+        "nl": "herhalen",
+        "cs": "opakovat",
+        "pt": "repetir"
       },
       "image": {
         "path": "images/to-repeat.webp",
@@ -2748,7 +3194,10 @@
           "alternates": [
             "solitario"
           ]
-        }
+        },
+        "nl": "eenzaam",
+        "cs": "osamělý",
+        "pt": "solitário"
       },
       "image": {
         "path": "images/lonely.webp",
@@ -2792,6 +3241,19 @@
           "text": "il ghiaccio",
           "alternates": [
             "ghiaccio"
+          ]
+        },
+        "nl": {
+          "text": "het ijs",
+          "alternates": [
+            "ijs"
+          ]
+        },
+        "cs": "led",
+        "pt": {
+          "text": "o gelo",
+          "alternates": [
+            "gelo"
           ]
         }
       },
@@ -2858,7 +3320,10 @@
         },
         "it": {
           "text": "giurare"
-        }
+        },
+        "nl": "zweren",
+        "cs": "přísahat",
+        "pt": "jurar"
       },
       "image": {
         "path": "images/to-swear.webp",
@@ -2904,6 +3369,19 @@
           "alternates": [
             "sequenza"
           ]
+        },
+        "nl": {
+          "text": "de volgorde",
+          "alternates": [
+            "volgorde"
+          ]
+        },
+        "cs": "posloupnost",
+        "pt": {
+          "text": "a sequência",
+          "alternates": [
+            "sequência"
+          ]
         }
       },
       "image": {
@@ -2929,7 +3407,10 @@
         "de": "arm",
         "es": "pobre",
         "fr": "pauvre",
-        "it": "povero"
+        "it": "povero",
+        "nl": "arm",
+        "cs": "chudý",
+        "pt": "pobre"
       },
       "image": {
         "path": "images/poor.webp",
@@ -3008,7 +3489,10 @@
           "alternates": [
             "estrarre"
           ]
-        }
+        },
+        "nl": "uittrekken",
+        "cs": "vybrat",
+        "pt": "sair"
       },
       "image": {
         "path": "images/to-pull-out.webp",
@@ -3058,6 +3542,19 @@
           "alternates": [
             "mente"
           ]
+        },
+        "nl": {
+          "text": "de geest",
+          "alternates": [
+            "geest"
+          ]
+        },
+        "cs": "mysl",
+        "pt": {
+          "text": "a mente",
+          "alternates": [
+            "mente"
+          ]
         }
       },
       "image": {
@@ -3102,6 +3599,19 @@
           "text": "l'eroe",
           "alternates": [
             "eroe"
+          ]
+        },
+        "nl": {
+          "text": "de held",
+          "alternates": [
+            "held"
+          ]
+        },
+        "cs": "hrdina",
+        "pt": {
+          "text": "o herói",
+          "alternates": [
+            "herói"
           ]
         }
       },
@@ -3172,7 +3682,10 @@
         },
         "es": "apagar",
         "fr": "éteindre",
-        "it": "spegnere"
+        "it": "spegnere",
+        "nl": "uitschakelen",
+        "cs": "vypnout",
+        "pt": "desligar"
       },
       "image": {
         "path": "images/to-switch-off.webp",
@@ -3222,6 +3735,19 @@
           "text": "il passato",
           "alternates": [
             "passato"
+          ]
+        },
+        "nl": {
+          "text": "het verleden",
+          "alternates": [
+            "verleden"
+          ]
+        },
+        "cs": "minulost",
+        "pt": {
+          "text": "o passado",
+          "alternates": [
+            "passado"
           ]
         }
       },
@@ -3288,7 +3814,10 @@
           ]
         },
         "fr": "oser",
-        "it": "osare"
+        "it": "osare",
+        "nl": "durven",
+        "cs": "odvažovat se",
+        "pt": "ousar"
       },
       "image": {
         "path": "images/to-dare.webp",
@@ -3352,7 +3881,10 @@
         "de": "entdecken",
         "es": "descubrir",
         "fr": "découvrir",
-        "it": "scoprire"
+        "it": "scoprire",
+        "nl": "ontdekken",
+        "cs": "objevit",
+        "pt": "descobrir"
       },
       "image": {
         "path": "images/to-discover.webp",
@@ -3397,6 +3929,19 @@
           "alternates": [
             "fuoco"
           ]
+        },
+        "nl": {
+          "text": "het vuur",
+          "alternates": [
+            "vuur"
+          ]
+        },
+        "cs": "oheň",
+        "pt": {
+          "text": "o fogo",
+          "alternates": [
+            "fogo"
+          ]
         }
       },
       "image": {
@@ -3427,7 +3972,10 @@
           "alternates": [
             "odierno"
           ]
-        }
+        },
+        "nl": "van vandaag",
+        "cs": "dnešní",
+        "pt": "de hoje"
       },
       "image": {
         "path": "images/today-s.webp",
@@ -3452,7 +4000,10 @@
         "de": "dritter",
         "es": "tercero",
         "fr": "troisième",
-        "it": "terzo"
+        "it": "terzo",
+        "nl": "derde",
+        "cs": "třetí",
+        "pt": "terceiro"
       },
       "image": {
         "path": "images/third-adjective.webp",
@@ -3516,7 +4067,10 @@
         "de": "schützen",
         "es": "proteger",
         "fr": "protéger",
-        "it": "proteggere"
+        "it": "proteggere",
+        "nl": "beschermen",
+        "cs": "chránit",
+        "pt": "proteger"
       },
       "image": {
         "path": "images/to-protect.webp",
@@ -3565,6 +4119,19 @@
           "text": "l'appartamento",
           "alternates": [
             "appartamento"
+          ]
+        },
+        "nl": {
+          "text": "het appartement",
+          "alternates": [
+            "appartement"
+          ]
+        },
+        "cs": "plochý",
+        "pt": {
+          "text": "o apartamento",
+          "alternates": [
+            "apartamento"
           ]
         }
       },
@@ -3650,7 +4217,10 @@
           "alternates": [
             "risultare"
           ]
-        }
+        },
+        "nl": "blijken",
+        "cs": "odkázat",
+        "pt": "revelar-se"
       },
       "image": {
         "path": "images/to-turn-out.webp",
@@ -3698,6 +4268,19 @@
           "alternates": [
             "confine"
           ]
+        },
+        "nl": {
+          "text": "de grens",
+          "alternates": [
+            "grens"
+          ]
+        },
+        "cs": "hranice",
+        "pt": {
+          "text": "a fronteira",
+          "alternates": [
+            "fronteira"
+          ]
         }
       },
       "image": {
@@ -3740,6 +4323,19 @@
         },
         "it": {
           "text": "il tenente",
+          "alternates": [
+            "tenente"
+          ]
+        },
+        "nl": {
+          "text": "de luitenant",
+          "alternates": [
+            "luitenant"
+          ]
+        },
+        "cs": "poručík",
+        "pt": {
+          "text": "o tenente",
           "alternates": [
             "tenente"
           ]
@@ -3806,7 +4402,10 @@
           "alternates": [
             "intelligente"
           ]
-        }
+        },
+        "nl": "wijs",
+        "cs": "moudrý",
+        "pt": "sábio"
       },
       "image": {
         "path": "images/wise.webp",
@@ -3863,6 +4462,19 @@
           "text": "la gravidanza",
           "alternates": [
             "gravidanza"
+          ]
+        },
+        "nl": {
+          "text": "de zwangerschap",
+          "alternates": [
+            "zwangerschap"
+          ]
+        },
+        "cs": "těhotenství",
+        "pt": {
+          "text": "a gravidez",
+          "alternates": [
+            "gravidez"
           ]
         }
       },
@@ -3926,7 +4538,10 @@
           ]
         },
         "fr": "rire",
-        "it": "ridere"
+        "it": "ridere",
+        "nl": "lachen",
+        "cs": "smát",
+        "pt": "rir"
       },
       "image": {
         "path": "images/to-laugh.webp",
@@ -3970,6 +4585,19 @@
           "text": "il fascicolo",
           "alternates": [
             "fascicolo"
+          ]
+        },
+        "nl": {
+          "text": "het bestand",
+          "alternates": [
+            "bestand"
+          ]
+        },
+        "cs": "pilník",
+        "pt": {
+          "text": "o arquivo",
+          "alternates": [
+            "arquivo"
           ]
         }
       },
@@ -4045,7 +4673,10 @@
           "alternates": [
             "connettere"
           ]
-        }
+        },
+        "nl": "verbinden",
+        "cs": "spojit",
+        "pt": "conectar"
       },
       "image": {
         "path": "images/to-connect.webp",
@@ -4090,6 +4721,19 @@
           "text": "il livello",
           "alternates": [
             "livello"
+          ]
+        },
+        "nl": {
+          "text": "het niveau",
+          "alternates": [
+            "niveau"
+          ]
+        },
+        "cs": "úroveň",
+        "pt": {
+          "text": "o nível",
+          "alternates": [
+            "nível"
           ]
         }
       },
@@ -4141,6 +4785,19 @@
           "alternates": [
             "correzione"
           ]
+        },
+        "nl": {
+          "text": "de correctie",
+          "alternates": [
+            "correctie"
+          ]
+        },
+        "cs": "oprava",
+        "pt": {
+          "text": "a correção",
+          "alternates": [
+            "correção"
+          ]
         }
       },
       "image": {
@@ -4166,7 +4823,10 @@
         "de": "dauern",
         "es": "durar",
         "fr": "durer",
-        "it": "durare"
+        "it": "durare",
+        "nl": "duren",
+        "cs": "trvat",
+        "pt": "durar"
       },
       "image": {
         "path": "images/to-last.webp",
@@ -4212,6 +4872,19 @@
           "text": "il tentativo",
           "alternates": [
             "tentativo"
+          ]
+        },
+        "nl": {
+          "text": "de poging",
+          "alternates": [
+            "poging"
+          ]
+        },
+        "cs": "pokus",
+        "pt": {
+          "text": "a tentativa",
+          "alternates": [
+            "tentativa"
           ]
         }
       },
@@ -4277,7 +4950,10 @@
         "de": "beobachten",
         "es": "observar",
         "fr": "observer",
-        "it": "osservare"
+        "it": "osservare",
+        "nl": "observeren",
+        "cs": "pozorovat",
+        "pt": "observar"
       },
       "image": {
         "path": "images/to-observe.webp",
@@ -4339,6 +5015,19 @@
           "alternates": [
             "riunione"
           ]
+        },
+        "nl": {
+          "text": "de vergadering",
+          "alternates": [
+            "vergadering"
+          ]
+        },
+        "cs": "schůze",
+        "pt": {
+          "text": "a reunião",
+          "alternates": [
+            "reunião"
+          ]
         }
       },
       "image": {
@@ -4389,6 +5078,19 @@
             "parete",
             "muro",
             "il muro"
+          ]
+        },
+        "nl": {
+          "text": "de muur",
+          "alternates": [
+            "muur"
+          ]
+        },
+        "cs": "stěna",
+        "pt": {
+          "text": "a parede",
+          "alternates": [
+            "parede"
           ]
         }
       },
@@ -4448,6 +5150,19 @@
           "alternates": [
             "carro"
           ]
+        },
+        "nl": {
+          "text": "de wagen",
+          "alternates": [
+            "wagen"
+          ]
+        },
+        "cs": "vůz",
+        "pt": {
+          "text": "o vagão",
+          "alternates": [
+            "vagão"
+          ]
         }
       },
       "image": {
@@ -4492,6 +5207,19 @@
           "text": "il sentimento",
           "alternates": [
             "sentimento"
+          ]
+        },
+        "nl": {
+          "text": "het gevoel",
+          "alternates": [
+            "gevoel"
+          ]
+        },
+        "cs": "cit",
+        "pt": {
+          "text": "a sensação",
+          "alternates": [
+            "sensação"
           ]
         }
       },
@@ -4566,7 +5294,10 @@
         },
         "es": "poner",
         "fr": "mettre",
-        "it": "mettere"
+        "it": "mettere",
+        "nl": "zetten",
+        "cs": "dát",
+        "pt": "colocar"
       },
       "image": {
         "path": "images/to-put.webp",
@@ -4610,6 +5341,19 @@
           "text": "il prezzo",
           "alternates": [
             "prezzo"
+          ]
+        },
+        "nl": {
+          "text": "de prijs",
+          "alternates": [
+            "prijs"
+          ]
+        },
+        "cs": "cena",
+        "pt": {
+          "text": "o preço",
+          "alternates": [
+            "preço"
           ]
         }
       },
@@ -4662,6 +5406,19 @@
           "alternates": [
             "azione"
           ]
+        },
+        "nl": {
+          "text": "de actie",
+          "alternates": [
+            "actie"
+          ]
+        },
+        "cs": "čin",
+        "pt": {
+          "text": "a ação",
+          "alternates": [
+            "ação"
+          ]
         }
       },
       "image": {
@@ -4702,7 +5459,10 @@
           "alternates": [
             "per di qua"
           ]
-        }
+        },
+        "nl": "deze kant op",
+        "cs": "tudy",
+        "pt": "por aqui"
       },
       "image": {
         "path": "images/this-way.webp",
@@ -4746,6 +5506,19 @@
           "text": "l'albero",
           "alternates": [
             "albero"
+          ]
+        },
+        "nl": {
+          "text": "de boom",
+          "alternates": [
+            "boom"
+          ]
+        },
+        "cs": "strom",
+        "pt": {
+          "text": "a árvore",
+          "alternates": [
+            "árvore"
           ]
         }
       },
@@ -4794,6 +5567,19 @@
           "alternates": [
             "poliziotto"
           ]
+        },
+        "nl": {
+          "text": "de politieagent",
+          "alternates": [
+            "politieagent"
+          ]
+        },
+        "cs": "policista",
+        "pt": {
+          "text": "o policial",
+          "alternates": [
+            "policial"
+          ]
         }
       },
       "image": {
@@ -4838,6 +5624,19 @@
           "text": "la spalla",
           "alternates": [
             "spalla"
+          ]
+        },
+        "nl": {
+          "text": "de schouder",
+          "alternates": [
+            "schouder"
+          ]
+        },
+        "cs": "rameno",
+        "pt": {
+          "text": "o ombro",
+          "alternates": [
+            "ombro"
           ]
         }
       },
@@ -4908,7 +5707,10 @@
         },
         "es": "tocar",
         "fr": "toucher",
-        "it": "toccare"
+        "it": "toccare",
+        "nl": "aanraken",
+        "cs": "dotknout",
+        "pt": "tocar"
       },
       "image": {
         "path": "images/to-touch.webp",
@@ -4972,7 +5774,10 @@
         "de": "verlieren",
         "es": "perder",
         "fr": "perdre",
-        "it": "perdere"
+        "it": "perdere",
+        "nl": "verliezen",
+        "cs": "ztratit",
+        "pt": "perder"
       },
       "image": {
         "path": "images/to-lose.webp",
@@ -5022,6 +5827,19 @@
           "alternates": [
             "significato"
           ]
+        },
+        "nl": {
+          "text": "de betekenis",
+          "alternates": [
+            "betekenis"
+          ]
+        },
+        "cs": "význam",
+        "pt": {
+          "text": "o significado",
+          "alternates": [
+            "significado"
+          ]
         }
       },
       "image": {
@@ -5047,7 +5865,10 @@
         "de": "kalt",
         "es": "frío",
         "fr": "froid",
-        "it": "freddo"
+        "it": "freddo",
+        "nl": "de verkoudheid",
+        "cs": "studený",
+        "pt": "o resfriado"
       },
       "image": {
         "path": "images/cold-adjective.webp",
@@ -5126,7 +5947,10 @@
           "alternates": [
             "programmare"
           ]
-        }
+        },
+        "nl": "plannen",
+        "cs": "plánovat",
+        "pt": "planejar"
       },
       "image": {
         "path": "images/to-plan.webp",
@@ -5190,7 +6014,10 @@
         "de": "hinuntergehen",
         "es": "bajar",
         "fr": "descendre",
-        "it": "scendere"
+        "it": "scendere",
+        "nl": "naar beneden gaan",
+        "cs": "přenocovat",
+        "pt": "descer"
       },
       "image": {
         "path": "images/to-go-down.webp",
@@ -5274,7 +6101,10 @@
           "alternates": [
             "battere"
           ]
-        }
+        },
+        "nl": "verslaan",
+        "cs": "zvítězit",
+        "pt": "derrotar"
       },
       "image": {
         "path": "images/to-defeat.webp",

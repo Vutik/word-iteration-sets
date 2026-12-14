@@ -33,6 +33,19 @@
           "alternates": [
             "cane"
           ]
+        },
+        "nl": {
+          "text": "de hond",
+          "alternates": [
+            "hond"
+          ]
+        },
+        "cs": "pes",
+        "pt": {
+          "text": "o cachorro",
+          "alternates": [
+            "cachorro"
+          ]
         }
       },
       "examples": [
@@ -46,7 +59,10 @@
             "de": "Unser Hund liebt lange Spaziergänge.",
             "es": "A nuestro perro le encantan los paseos largos.",
             "fr": "Notre chien adore les longues promenades.",
-            "it": "Il nostro cane adora le lunghe passeggiate."
+            "it": "Il nostro cane adora le lunghe passeggiate.",
+            "nl": "Onze hond houdt van lange wandelingen.",
+            "cs": "Náš pes miluje dlouhé procházky.",
+            "pt": "Nosso cachorro adora caminhadas longas."
           }
         }
       ],
@@ -103,6 +119,19 @@
           "alternates": [
             "gatto"
           ]
+        },
+        "nl": {
+          "text": "de kat",
+          "alternates": [
+            "kat"
+          ]
+        },
+        "cs": "kočka",
+        "pt": {
+          "text": "o gato",
+          "alternates": [
+            "gato"
+          ]
         }
       },
       "image": {
@@ -153,6 +182,19 @@
           "alternates": [
             "uccello"
           ]
+        },
+        "nl": {
+          "text": "de vogel",
+          "alternates": [
+            "vogel"
+          ]
+        },
+        "cs": "pták",
+        "pt": {
+          "text": "o pássaro",
+          "alternates": [
+            "pássaro"
+          ]
         }
       },
       "image": {
@@ -197,6 +239,19 @@
           "text": "il pesce",
           "alternates": [
             "pesce"
+          ]
+        },
+        "nl": {
+          "text": "de vis",
+          "alternates": [
+            "vis"
+          ]
+        },
+        "cs": "ryba",
+        "pt": {
+          "text": "o peixe",
+          "alternates": [
+            "peixe"
           ]
         }
       },
@@ -248,6 +303,19 @@
           "alternates": [
             "cavallo"
           ]
+        },
+        "nl": {
+          "text": "het paard",
+          "alternates": [
+            "paard"
+          ]
+        },
+        "cs": "kůň",
+        "pt": {
+          "text": "o cavalo",
+          "alternates": [
+            "cavalo"
+          ]
         }
       },
       "image": {
@@ -292,6 +360,19 @@
           "text": "la mucca",
           "alternates": [
             "mucca"
+          ]
+        },
+        "nl": {
+          "text": "de koe",
+          "alternates": [
+            "koe"
+          ]
+        },
+        "cs": "kráva",
+        "pt": {
+          "text": "a vaca",
+          "alternates": [
+            "vaca"
           ]
         }
       },
@@ -338,6 +419,19 @@
           "alternates": [
             "maiale"
           ]
+        },
+        "nl": {
+          "text": "het varken",
+          "alternates": [
+            "varken"
+          ]
+        },
+        "cs": "prase",
+        "pt": {
+          "text": "o porco",
+          "alternates": [
+            "porco"
+          ]
         }
       },
       "image": {
@@ -383,7 +477,15 @@
           "alternates": [
             "pecora"
           ]
-        }
+        },
+        "nl": {
+          "text": "het schaap",
+          "alternates": [
+            "schaap"
+          ]
+        },
+        "cs": "ovce",
+        "pt": "ovelha"
       },
       "image": {
         "path": "images/sheep.webp",
@@ -431,6 +533,19 @@
           "alternates": [
             "gallina"
           ]
+        },
+        "nl": {
+          "text": "de kip",
+          "alternates": [
+            "kip"
+          ]
+        },
+        "cs": "kuře",
+        "pt": {
+          "text": "o frango",
+          "alternates": [
+            "frango"
+          ]
         }
       },
       "image": {
@@ -475,6 +590,19 @@
           "text": "il topo",
           "alternates": [
             "topo"
+          ]
+        },
+        "nl": {
+          "text": "de muis",
+          "alternates": [
+            "muis"
+          ]
+        },
+        "cs": "myš",
+        "pt": {
+          "text": "o rato",
+          "alternates": [
+            "rato"
           ]
         }
       },
@@ -521,6 +649,19 @@
           "alternates": [
             "coniglio"
           ]
+        },
+        "nl": {
+          "text": "het konijn",
+          "alternates": [
+            "konijn"
+          ]
+        },
+        "cs": "králík",
+        "pt": {
+          "text": "o coelho",
+          "alternates": [
+            "coelho"
+          ]
         }
       },
       "image": {
@@ -565,6 +706,19 @@
           "text": "l'anatra",
           "alternates": [
             "anatra"
+          ]
+        },
+        "nl": {
+          "text": "de eend",
+          "alternates": [
+            "eend"
+          ]
+        },
+        "cs": "kachna",
+        "pt": {
+          "text": "o pato",
+          "alternates": [
+            "pato"
           ]
         }
       },
@@ -611,6 +765,19 @@
           "alternates": [
             "orso"
           ]
+        },
+        "nl": {
+          "text": "de beer",
+          "alternates": [
+            "beer"
+          ]
+        },
+        "cs": "medvěd",
+        "pt": {
+          "text": "o urso",
+          "alternates": [
+            "urso"
+          ]
         }
       },
       "image": {
@@ -655,6 +822,19 @@
           "text": "il lupo",
           "alternates": [
             "lupo"
+          ]
+        },
+        "nl": {
+          "text": "de wolf",
+          "alternates": [
+            "wolf"
+          ]
+        },
+        "cs": "vlk",
+        "pt": {
+          "text": "o lobo",
+          "alternates": [
+            "lobo"
           ]
         }
       },
@@ -706,6 +886,19 @@
           "alternates": [
             "volpe"
           ]
+        },
+        "nl": {
+          "text": "de vos",
+          "alternates": [
+            "vos"
+          ]
+        },
+        "cs": "liška",
+        "pt": {
+          "text": "a raposa",
+          "alternates": [
+            "raposa"
+          ]
         }
       },
       "image": {
@@ -751,6 +944,19 @@
           "alternates": [
             "leone"
           ]
+        },
+        "nl": {
+          "text": "de leeuw",
+          "alternates": [
+            "leeuw"
+          ]
+        },
+        "cs": "lev",
+        "pt": {
+          "text": "o leão",
+          "alternates": [
+            "leão"
+          ]
         }
       },
       "image": {
@@ -793,6 +999,19 @@
         },
         "it": {
           "text": "l'elefante",
+          "alternates": [
+            "elefante"
+          ]
+        },
+        "nl": {
+          "text": "de olifant",
+          "alternates": [
+            "olifant"
+          ]
+        },
+        "cs": "slon",
+        "pt": {
+          "text": "o elefante",
           "alternates": [
             "elefante"
           ]
@@ -841,6 +1060,19 @@
           "alternates": [
             "scimmia"
           ]
+        },
+        "nl": {
+          "text": "de aap",
+          "alternates": [
+            "aap"
+          ]
+        },
+        "cs": "opice",
+        "pt": {
+          "text": "o macaco",
+          "alternates": [
+            "macaco"
+          ]
         }
       },
       "image": {
@@ -885,6 +1117,19 @@
           "text": "il serpente",
           "alternates": [
             "serpente"
+          ]
+        },
+        "nl": {
+          "text": "de slang",
+          "alternates": [
+            "slang"
+          ]
+        },
+        "cs": "had",
+        "pt": {
+          "text": "a cobra",
+          "alternates": [
+            "cobra"
           ]
         }
       },
@@ -936,6 +1181,19 @@
           "alternates": [
             "rana"
           ]
+        },
+        "nl": {
+          "text": "de kikker",
+          "alternates": [
+            "kikker"
+          ]
+        },
+        "cs": "žába",
+        "pt": {
+          "text": "a rã",
+          "alternates": [
+            "rã"
+          ]
         }
       },
       "image": {
@@ -980,6 +1238,19 @@
           "text": "l'animale",
           "alternates": [
             "animale"
+          ]
+        },
+        "nl": {
+          "text": "het dier",
+          "alternates": [
+            "dier"
+          ]
+        },
+        "cs": "zvíře",
+        "pt": {
+          "text": "o animal",
+          "alternates": [
+            "animal"
           ]
         }
       },
@@ -1036,6 +1307,19 @@
           "alternates": [
             "animale domestico"
           ]
+        },
+        "nl": {
+          "text": "het huisdier",
+          "alternates": [
+            "huisdier"
+          ]
+        },
+        "cs": "domácí mazlíček",
+        "pt": {
+          "text": "o animal de estimação",
+          "alternates": [
+            "animal de estimação"
+          ]
         }
       },
       "image": {
@@ -1086,6 +1370,19 @@
           "alternates": [
             "cucciolo",
             "il cagnolino"
+          ]
+        },
+        "nl": {
+          "text": "de puppy",
+          "alternates": [
+            "puppy"
+          ]
+        },
+        "cs": "štěně",
+        "pt": {
+          "text": "o cachorrinho",
+          "alternates": [
+            "cachorrinho"
           ]
         }
       },
@@ -1142,6 +1439,19 @@
           "alternates": [
             "gattino"
           ]
+        },
+        "nl": {
+          "text": "het katje",
+          "alternates": [
+            "katje"
+          ]
+        },
+        "cs": "kotě",
+        "pt": {
+          "text": "o gatinho",
+          "alternates": [
+            "gatinho"
+          ]
         }
       },
       "image": {
@@ -1187,6 +1497,19 @@
           "alternates": [
             "capra"
           ]
+        },
+        "nl": {
+          "text": "de geit",
+          "alternates": [
+            "geit"
+          ]
+        },
+        "cs": "koza",
+        "pt": {
+          "text": "a cabra",
+          "alternates": [
+            "cabra"
+          ]
         }
       },
       "image": {
@@ -1231,6 +1554,19 @@
           "text": "il gallo",
           "alternates": [
             "gallo"
+          ]
+        },
+        "nl": {
+          "text": "de haan",
+          "alternates": [
+            "haan"
+          ]
+        },
+        "cs": "kohout",
+        "pt": {
+          "text": "o galo",
+          "alternates": [
+            "galo"
           ]
         }
       },
@@ -1282,6 +1618,19 @@
           "alternates": [
             "oca"
           ]
+        },
+        "nl": {
+          "text": "de gans",
+          "alternates": [
+            "gans"
+          ]
+        },
+        "cs": "husa",
+        "pt": {
+          "text": "a ganso",
+          "alternates": [
+            "ganso"
+          ]
         }
       },
       "image": {
@@ -1328,6 +1677,19 @@
           "alternates": [
             "asino"
           ]
+        },
+        "nl": {
+          "text": "de ezel",
+          "alternates": [
+            "ezel"
+          ]
+        },
+        "cs": "osel",
+        "pt": {
+          "text": "o burro",
+          "alternates": [
+            "burro"
+          ]
         }
       },
       "image": {
@@ -1370,6 +1732,19 @@
         },
         "it": {
           "text": "la tigre",
+          "alternates": [
+            "tigre"
+          ]
+        },
+        "nl": {
+          "text": "de tijger",
+          "alternates": [
+            "tijger"
+          ]
+        },
+        "cs": "tygr",
+        "pt": {
+          "text": "o tigre",
           "alternates": [
             "tigre"
           ]
@@ -1418,6 +1793,19 @@
           "alternates": [
             "giraffa"
           ]
+        },
+        "nl": {
+          "text": "de giraf",
+          "alternates": [
+            "giraf"
+          ]
+        },
+        "cs": "žirafa",
+        "pt": {
+          "text": "a girafa",
+          "alternates": [
+            "girafa"
+          ]
         }
       },
       "image": {
@@ -1463,6 +1851,19 @@
           "alternates": [
             "cammello"
           ]
+        },
+        "nl": {
+          "text": "de kameel",
+          "alternates": [
+            "kameel"
+          ]
+        },
+        "cs": "velbloud",
+        "pt": {
+          "text": "o camelo",
+          "alternates": [
+            "camelo"
+          ]
         }
       },
       "image": {
@@ -1505,6 +1906,19 @@
         },
         "it": {
           "text": "il cervo",
+          "alternates": [
+            "cervo"
+          ]
+        },
+        "nl": {
+          "text": "het hert",
+          "alternates": [
+            "hert"
+          ]
+        },
+        "cs": "jelen",
+        "pt": {
+          "text": "o cervo",
           "alternates": [
             "cervo"
           ]
@@ -1553,6 +1967,19 @@
           "alternates": [
             "scoiattolo"
           ]
+        },
+        "nl": {
+          "text": "de eekhoorn",
+          "alternates": [
+            "eekhoorn"
+          ]
+        },
+        "cs": "veverka",
+        "pt": {
+          "text": "a esquilo",
+          "alternates": [
+            "esquilo"
+          ]
         }
       },
       "image": {
@@ -1600,6 +2027,19 @@
           "alternates": [
             "gufo"
           ]
+        },
+        "nl": {
+          "text": "de uil",
+          "alternates": [
+            "uil"
+          ]
+        },
+        "cs": "sova",
+        "pt": {
+          "text": "a coruja",
+          "alternates": [
+            "coruja"
+          ]
         }
       },
       "image": {
@@ -1644,6 +2084,19 @@
           "text": "l'aquila",
           "alternates": [
             "aquila"
+          ]
+        },
+        "nl": {
+          "text": "de adelaar",
+          "alternates": [
+            "adelaar"
+          ]
+        },
+        "cs": "orel",
+        "pt": {
+          "text": "o águia",
+          "alternates": [
+            "águia"
           ]
         }
       },
@@ -1691,6 +2144,19 @@
           "alternates": [
             "delfino"
           ]
+        },
+        "nl": {
+          "text": "de dolfijn",
+          "alternates": [
+            "dolfijn"
+          ]
+        },
+        "cs": "delfín",
+        "pt": {
+          "text": "o golfinho",
+          "alternates": [
+            "golfinho"
+          ]
         }
       },
       "image": {
@@ -1736,6 +2202,19 @@
           "alternates": [
             "balena"
           ]
+        },
+        "nl": {
+          "text": "de walvis",
+          "alternates": [
+            "walvis"
+          ]
+        },
+        "cs": "velryba",
+        "pt": {
+          "text": "a baleia",
+          "alternates": [
+            "baleia"
+          ]
         }
       },
       "image": {
@@ -1778,6 +2257,19 @@
         },
         "it": {
           "text": "la tartaruga",
+          "alternates": [
+            "tartaruga"
+          ]
+        },
+        "nl": {
+          "text": "de schildpad",
+          "alternates": [
+            "schildpad"
+          ]
+        },
+        "cs": "želva",
+        "pt": {
+          "text": "a tartaruga",
           "alternates": [
             "tartaruga"
           ]
@@ -1826,6 +2318,19 @@
           "alternates": [
             "ape"
           ]
+        },
+        "nl": {
+          "text": "de bij",
+          "alternates": [
+            "bij"
+          ]
+        },
+        "cs": "včela",
+        "pt": {
+          "text": "a abelha",
+          "alternates": [
+            "abelha"
+          ]
         }
       },
       "image": {
@@ -1870,6 +2375,19 @@
           "text": "la farfalla",
           "alternates": [
             "farfalla"
+          ]
+        },
+        "nl": {
+          "text": "de vlinder",
+          "alternates": [
+            "vlinder"
+          ]
+        },
+        "cs": "motýl",
+        "pt": {
+          "text": "a borboleta",
+          "alternates": [
+            "borboleta"
           ]
         }
       },
@@ -1916,6 +2434,19 @@
           "alternates": [
             "ragno"
           ]
+        },
+        "nl": {
+          "text": "de spin",
+          "alternates": [
+            "spin"
+          ]
+        },
+        "cs": "pavouk",
+        "pt": {
+          "text": "a aranha",
+          "alternates": [
+            "aranha"
+          ]
         }
       },
       "image": {
@@ -1958,6 +2489,19 @@
         },
         "it": {
           "text": "la mosca",
+          "alternates": [
+            "mosca"
+          ]
+        },
+        "nl": {
+          "text": "de vlieg",
+          "alternates": [
+            "vlieg"
+          ]
+        },
+        "cs": "moucha",
+        "pt": {
+          "text": "a mosca",
           "alternates": [
             "mosca"
           ]

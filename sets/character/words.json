@@ -38,7 +38,10 @@
           "alternates": [
             "buono"
           ]
-        }
+        },
+        "nl": "vriendelijk",
+        "cs": "laskavý",
+        "pt": "gentil"
       },
       "image": {
         "path": "images/kind-adjective.webp",
@@ -78,7 +81,10 @@
             "sympathique"
           ]
         },
-        "it": "amichevole"
+        "it": "amichevole",
+        "nl": "vriendelijk",
+        "cs": "přátelský",
+        "pt": "amigável"
       },
       "image": {
         "path": "images/friendly.webp",
@@ -118,7 +124,10 @@
           "alternates": [
             "cortese"
           ]
-        }
+        },
+        "nl": "beleefd",
+        "cs": "zdvořilý",
+        "pt": "educado"
       },
       "image": {
         "path": "images/polite.webp",
@@ -168,7 +177,10 @@
           "alternates": [
             "scortese"
           ]
-        }
+        },
+        "nl": "onbeleefd",
+        "cs": "sprostý",
+        "pt": "rude"
       },
       "image": {
         "none": true
@@ -206,7 +218,10 @@
           "alternates": [
             "sincero"
           ]
-        }
+        },
+        "nl": "eerlijk",
+        "cs": "poctivý",
+        "pt": "honesto"
       },
       "image": {
         "path": "images/honest.webp",
@@ -231,7 +246,10 @@
         "de": "großzügig",
         "es": "generoso",
         "fr": "généreux",
-        "it": "generoso"
+        "it": "generoso",
+        "nl": "genereus",
+        "cs": "štědrý",
+        "pt": "generoso"
       },
       "image": {
         "none": true
@@ -254,7 +272,10 @@
         "de": "egoistisch",
         "es": "egoísta",
         "fr": "égoïste",
-        "it": "egoista"
+        "it": "egoista",
+        "nl": "egoïstisch",
+        "cs": "sobecký",
+        "pt": "egoísta"
       },
       "image": {
         "none": true
@@ -282,7 +303,10 @@
         "de": "schüchtern",
         "es": "tímido",
         "fr": "timide",
-        "it": "timido"
+        "it": "timido",
+        "nl": "verlegen",
+        "cs": "plachý",
+        "pt": "tímido"
       },
       "image": {
         "path": "images/shy.webp",
@@ -317,7 +341,10 @@
             "confiant"
           ]
         },
-        "it": "sicuro di sé"
+        "it": "sicuro di sé",
+        "nl": "zelfverzekerd",
+        "cs": "jistý",
+        "pt": "confiante"
       },
       "image": {
         "path": "images/confident.webp",
@@ -347,7 +374,10 @@
           ]
         },
         "fr": "paresseux",
-        "it": "pigro"
+        "it": "pigro",
+        "nl": "lui",
+        "cs": "líný",
+        "pt": "preguiçoso"
       },
       "image": {
         "path": "images/lazy.webp",
@@ -377,7 +407,10 @@
         "de": "fleißig",
         "es": "trabajador",
         "fr": "travailleur",
-        "it": "laborioso"
+        "it": "laborioso",
+        "nl": "hardwerkend",
+        "cs": "pilný",
+        "pt": "trabalhador"
       },
       "image": {
         "path": "images/hard-working.webp",
@@ -402,7 +435,10 @@
         "de": "geduldig",
         "es": "paciente",
         "fr": "patient",
-        "it": "paziente"
+        "it": "paziente",
+        "nl": "geduldig",
+        "cs": "trpělivý",
+        "pt": "paciente"
       },
       "image": {
         "path": "images/patient-adjective.webp",
@@ -437,7 +473,10 @@
           ]
         },
         "fr": "fiable",
-        "it": "affidabile"
+        "it": "affidabile",
+        "nl": "betrouwbaar",
+        "cs": "spolehlivý",
+        "pt": "confiável"
       },
       "image": {
         "path": "images/reliable.webp",
@@ -497,7 +536,10 @@
           "alternates": [
             "buffo"
           ]
-        }
+        },
+        "nl": "grappig",
+        "cs": "legrační",
+        "pt": "engraçado"
       },
       "image": {
         "path": "images/funny.webp",
@@ -540,7 +582,10 @@
           ]
         },
         "fr": "intelligent",
-        "it": "intelligente"
+        "it": "intelligente",
+        "nl": "slim",
+        "cs": "chytrý",
+        "pt": "esperto"
       },
       "image": {
         "path": "images/clever.webp",
@@ -580,7 +625,10 @@
           "alternates": [
             "ostinato"
           ]
-        }
+        },
+        "nl": "koppig",
+        "cs": "tvrdohlavý",
+        "pt": "teimoso"
       },
       "examples": [
         {
@@ -593,7 +641,10 @@
             "de": "Er ist zu stur, um zuzugeben, dass er sich geirrt hat.",
             "es": "Es demasiado terco para admitir que se equivocó.",
             "fr": "Il est trop têtu pour admettre qu'il avait tort.",
-            "it": "È troppo testardo per ammettere di aver sbagliato."
+            "it": "È troppo testardo per ammettere di aver sbagliato.",
+            "nl": "Hij is te koppig om toe te geven dat hij ongelijk had.",
+            "cs": "Je příliš tvrdohlavý, aby přiznal, že se mýlil.",
+            "pt": "Ele é teimoso demais para admitir que estava errado."
           }
         }
       ],
@@ -635,7 +686,10 @@
         },
         "es": "valiente",
         "fr": "courageux",
-        "it": "coraggioso"
+        "it": "coraggioso",
+        "nl": "dapper",
+        "cs": "odvážný",
+        "pt": "corajoso"
       },
       "image": {
         "none": true
@@ -688,7 +742,10 @@
           "alternates": [
             "attento"
           ]
-        }
+        },
+        "nl": "voorzichtig",
+        "cs": "pečlivý",
+        "pt": "cauteloso"
       },
       "image": {
         "path": "images/careful.webp",
@@ -738,7 +795,10 @@
           "alternates": [
             "sensato"
           ]
-        }
+        },
+        "nl": "verstandig",
+        "cs": "rozumny",
+        "pt": "sensato"
       },
       "image": {
         "none": true
@@ -771,7 +831,10 @@
         },
         "es": "sensible",
         "fr": "sensible",
-        "it": "sensibile"
+        "it": "sensibile",
+        "nl": "gevoelig",
+        "cs": "citlivý",
+        "pt": "sensível"
       },
       "image": {
         "path": "images/sensitive.webp",
@@ -821,7 +884,10 @@
           "alternates": [
             "invidioso"
           ]
-        }
+        },
+        "nl": "jaloers",
+        "cs": "žárlivý",
+        "pt": "ciumento"
       },
       "image": {
         "path": "images/jealous.webp",
@@ -846,7 +912,10 @@
         "de": "optimistisch",
         "es": "optimista",
         "fr": "optimiste",
-        "it": "ottimista"
+        "it": "ottimista",
+        "nl": "optimistisch",
+        "cs": "optimistický",
+        "pt": "otimista"
       },
       "image": {
         "path": "images/optimistic.webp",
@@ -871,7 +940,10 @@
         "de": "pessimistisch",
         "es": "pesimista",
         "fr": "pessimiste",
-        "it": "pessimista"
+        "it": "pessimista",
+        "nl": "pessimistisch",
+        "cs": "pesimistický",
+        "pt": "pessimista"
       },
       "image": {
         "path": "images/pessimistic.webp",
@@ -911,7 +983,10 @@
         "de": "kreativ",
         "es": "creativo",
         "fr": "créatif",
-        "it": "creativo"
+        "it": "creativo",
+        "nl": "creatief",
+        "cs": "tvořivý",
+        "pt": "criativo"
       },
       "image": {
         "path": "images/creative.webp",
@@ -946,7 +1021,10 @@
         "de": "neugierig",
         "es": "curioso",
         "fr": "curieux",
-        "it": "curioso"
+        "it": "curioso",
+        "nl": "nieuwsgierig",
+        "cs": "zvědavý",
+        "pt": "curioso"
       },
       "image": {
         "path": "images/curious.webp",
@@ -1001,7 +1079,10 @@
           "alternates": [
             "gioioso"
           ]
-        }
+        },
+        "nl": "vrolijk",
+        "cs": "radostný",
+        "pt": "alegre"
       },
       "image": {
         "path": "images/cheerful.webp",
@@ -1031,7 +1112,10 @@
         },
         "es": "serio",
         "fr": "sérieux",
-        "it": "serio"
+        "it": "serio",
+        "nl": "serieus",
+        "cs": "vážný",
+        "pt": "sério"
       },
       "image": {
         "path": "images/serious.webp",
@@ -1056,7 +1140,10 @@
         "de": "bescheiden",
         "es": "modesto",
         "fr": "modeste",
-        "it": "modesto"
+        "it": "modesto",
+        "nl": "bescheiden",
+        "cs": "skromný",
+        "pt": "modesto"
       },
       "image": {
         "path": "images/modest.webp",
@@ -1106,7 +1193,10 @@
             "hautain"
           ]
         },
-        "it": "arrogante"
+        "it": "arrogante",
+        "nl": "arrogant",
+        "cs": "arogantní",
+        "pt": "arrogante"
       },
       "image": {
         "path": "images/arrogant.webp",
@@ -1161,7 +1251,10 @@
           "alternates": [
             "chiacchierone"
           ]
-        }
+        },
+        "nl": "spraakzaam",
+        "cs": "povídavý",
+        "pt": "conversador"
       },
       "image": {
         "path": "images/talkative.webp",
@@ -1221,7 +1314,10 @@
           "alternates": [
             "fedele"
           ]
-        }
+        },
+        "nl": "loyaal",
+        "cs": "věrný",
+        "pt": "leal"
       },
       "image": {
         "none": true
@@ -1244,7 +1340,10 @@
         },
         "es": "responsable",
         "fr": "responsable",
-        "it": "responsabile"
+        "it": "responsabile",
+        "nl": "verantwoordelijk",
+        "cs": "odpovědný",
+        "pt": "responsável"
       },
       "image": {
         "none": true
@@ -1272,7 +1371,10 @@
         "de": "ehrgeizig",
         "es": "ambicioso",
         "fr": "ambitieux",
-        "it": "ambizioso"
+        "it": "ambizioso",
+        "nl": "ambitieus",
+        "cs": "ctižádostivý",
+        "pt": "ambicioso"
       },
       "image": {
         "path": "images/ambitious.webp",
@@ -1327,7 +1429,10 @@
           "alternates": [
             "deciso"
           ]
-        }
+        },
+        "nl": "vastbesloten",
+        "cs": "odhodlaný",
+        "pt": "determinado"
       },
       "image": {
         "none": true
@@ -1375,7 +1480,10 @@
           "alternates": [
             "tirchio"
           ]
-        }
+        },
+        "nl": "gierig",
+        "cs": "lakomý",
+        "pt": "avarento"
       },
       "image": {
         "path": "images/stingy.webp",
@@ -1400,7 +1508,10 @@
         "de": "ungeduldig",
         "es": "impaciente",
         "fr": "impatient",
-        "it": "impaziente"
+        "it": "impaziente",
+        "nl": "ongeduldig",
+        "cs": "netrpělivý",
+        "pt": "impaciente"
       },
       "image": {
         "path": "images/impatient.webp",
@@ -1460,7 +1571,10 @@
           "alternates": [
             "attento"
           ]
-        }
+        },
+        "nl": "zorgzaam",
+        "cs": "laskavý",
+        "pt": "atencioso"
       },
       "image": {
         "path": "images/caring.webp",
@@ -1505,7 +1619,10 @@
           "alternates": [
             "estroverso"
           ]
-        }
+        },
+        "nl": "sociaal",
+        "cs": "družný",
+        "pt": "sociável"
       },
       "image": {
         "path": "images/sociable.webp",
@@ -1530,7 +1647,10 @@
         "de": "weise",
         "es": "sabio",
         "fr": "sage",
-        "it": "saggio"
+        "it": "saggio",
+        "nl": "wijs",
+        "cs": "moudrý",
+        "pt": "sábio"
       },
       "image": {
         "path": "images/wise.webp",
@@ -1585,7 +1705,10 @@
           "alternates": [
             "aperto"
           ]
-        }
+        },
+        "nl": "ruimdenkend",
+        "cs": "otevřený",
+        "pt": "de mente aberta"
       },
       "image": {
         "path": "images/open-minded.webp",

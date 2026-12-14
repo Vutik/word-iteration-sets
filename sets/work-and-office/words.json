@@ -53,6 +53,19 @@
             "lavoro",
             "il posto di lavoro"
           ]
+        },
+        "nl": {
+          "text": "de baan",
+          "alternates": [
+            "baan"
+          ]
+        },
+        "cs": "práce",
+        "pt": {
+          "text": "o trabalho",
+          "alternates": [
+            "trabalho"
+          ]
         }
       },
       "image": {
@@ -120,6 +133,19 @@
             "azienda",
             "la ditta"
           ]
+        },
+        "nl": {
+          "text": "het bedrijf",
+          "alternates": [
+            "bedrijf"
+          ]
+        },
+        "cs": "společnost",
+        "pt": {
+          "text": "a empresa",
+          "alternates": [
+            "empresa"
+          ]
         }
       },
       "image": {
@@ -164,6 +190,19 @@
           "text": "l'ufficio",
           "alternates": [
             "ufficio"
+          ]
+        },
+        "nl": {
+          "text": "het kantoor",
+          "alternates": [
+            "kantoor"
+          ]
+        },
+        "cs": "kancelář",
+        "pt": {
+          "text": "o escritório",
+          "alternates": [
+            "escritório"
           ]
         }
       },
@@ -217,6 +256,19 @@
           "alternates": [
             "collega"
           ]
+        },
+        "nl": {
+          "text": "de collega",
+          "alternates": [
+            "collega"
+          ]
+        },
+        "cs": "kolega",
+        "pt": {
+          "text": "o colega",
+          "alternates": [
+            "colega"
+          ]
         }
       },
       "image": {
@@ -267,6 +319,19 @@
           "text": "il capo",
           "alternates": [
             "capo"
+          ]
+        },
+        "nl": {
+          "text": "de baas",
+          "alternates": [
+            "baas"
+          ]
+        },
+        "cs": "šéf",
+        "pt": {
+          "text": "o chefe",
+          "alternates": [
+            "chefe"
           ]
         }
       },
@@ -327,6 +392,19 @@
             "dipendente",
             "il lavoratore"
           ]
+        },
+        "nl": {
+          "text": "de werknemer",
+          "alternates": [
+            "werknemer"
+          ]
+        },
+        "cs": "zaměstnanec",
+        "pt": {
+          "text": "o funcionário",
+          "alternates": [
+            "funcionário"
+          ]
         }
       },
       "image": {
@@ -371,6 +449,19 @@
           "text": "il datore di lavoro",
           "alternates": [
             "datore di lavoro"
+          ]
+        },
+        "nl": {
+          "text": "de werkgever",
+          "alternates": [
+            "werkgever"
+          ]
+        },
+        "cs": "zaměstnavatel",
+        "pt": {
+          "text": "o empregador",
+          "alternates": [
+            "empregador"
           ]
         }
       },
@@ -424,6 +515,19 @@
           "alternates": [
             "stipendio",
             "il salario"
+          ]
+        },
+        "nl": {
+          "text": "het salaris",
+          "alternates": [
+            "salaris"
+          ]
+        },
+        "cs": "plat",
+        "pt": {
+          "text": "o salário",
+          "alternates": [
+            "salário"
           ]
         }
       },
@@ -484,6 +588,19 @@
           "text": "il contratto",
           "alternates": [
             "contratto"
+          ]
+        },
+        "nl": {
+          "text": "het contract",
+          "alternates": [
+            "contract"
+          ]
+        },
+        "cs": "smlouva",
+        "pt": {
+          "text": "o contrato",
+          "alternates": [
+            "contrato"
           ]
         }
       },
@@ -547,6 +664,19 @@
           "alternates": [
             "riunione"
           ]
+        },
+        "nl": {
+          "text": "de vergadering",
+          "alternates": [
+            "vergadering"
+          ]
+        },
+        "cs": "schůze",
+        "pt": {
+          "text": "a reunião",
+          "alternates": [
+            "reunião"
+          ]
         }
       },
       "examples": [
@@ -560,7 +690,10 @@
             "de": "Das Meeting wurde auf Donnerstag verschoben.",
             "es": "La reunión se ha aplazado al jueves.",
             "fr": "La réunion a été reportée à jeudi.",
-            "it": "La riunione è stata spostata a giovedì."
+            "it": "La riunione è stata spostata a giovedì.",
+            "nl": "De vergadering is verplaatst naar donderdag.",
+            "cs": "Porada byla přesunuta na čtvrtek.",
+            "pt": "A reunião foi movida para quinta-feira."
           }
         }
       ],
@@ -620,6 +753,19 @@
           "alternates": [
             "scadenza"
           ]
+        },
+        "nl": {
+          "text": "de deadline",
+          "alternates": [
+            "deadline"
+          ]
+        },
+        "cs": "uzávěrka",
+        "pt": {
+          "text": "o prazo final",
+          "alternates": [
+            "prazo final"
+          ]
         }
       },
       "image": {
@@ -675,6 +821,19 @@
           "alternates": [
             "compito"
           ]
+        },
+        "nl": {
+          "text": "de taak",
+          "alternates": [
+            "taak"
+          ]
+        },
+        "cs": "úkol",
+        "pt": {
+          "text": "a tarefa",
+          "alternates": [
+            "tarefa"
+          ]
         }
       },
       "image": {
@@ -719,6 +878,19 @@
           "text": "l'esperienza",
           "alternates": [
             "esperienza"
+          ]
+        },
+        "nl": {
+          "text": "de ervaring",
+          "alternates": [
+            "ervaring"
+          ]
+        },
+        "cs": "zkušenost",
+        "pt": {
+          "text": "a experiência",
+          "alternates": [
+            "experiência"
           ]
         }
       },
@@ -768,6 +940,19 @@
           "alternates": [
             "colloquio di lavoro",
             "il colloquio"
+          ]
+        },
+        "nl": {
+          "text": "het interview",
+          "alternates": [
+            "interview"
+          ]
+        },
+        "cs": "interview",
+        "pt": {
+          "text": "a entrevista",
+          "alternates": [
+            "entrevista"
           ]
         }
       },
@@ -825,6 +1010,19 @@
           "alternates": [
             "curriculum",
             "il CV"
+          ]
+        },
+        "nl": {
+          "text": "het cv",
+          "alternates": [
+            "cv"
+          ]
+        },
+        "cs": "sívíčko",
+        "pt": {
+          "text": "o currículo",
+          "alternates": [
+            "currículo"
           ]
         }
       },
@@ -885,6 +1083,19 @@
             "competenza",
             "l'abilità"
           ]
+        },
+        "nl": {
+          "text": "de vaardigheid",
+          "alternates": [
+            "vaardigheid"
+          ]
+        },
+        "cs": "schopnost",
+        "pt": {
+          "text": "a habilidade",
+          "alternates": [
+            "habilidade"
+          ]
         }
       },
       "image": {
@@ -930,6 +1141,19 @@
           "text": "la promozione",
           "alternates": [
             "promozione"
+          ]
+        },
+        "nl": {
+          "text": "de promotie",
+          "alternates": [
+            "promotie"
+          ]
+        },
+        "cs": "povýšení",
+        "pt": {
+          "text": "a promoção",
+          "alternates": [
+            "promoção"
           ]
         }
       },
@@ -981,6 +1205,19 @@
             "ferie",
             "le vacanze"
           ]
+        },
+        "nl": {
+          "text": "de vakantie",
+          "alternates": [
+            "vakantie"
+          ]
+        },
+        "cs": "svátek",
+        "pt": {
+          "text": "as férias",
+          "alternates": [
+            "férias"
+          ]
         }
       },
       "image": {
@@ -1031,7 +1268,10 @@
           "alternates": [
             "presentare domanda"
           ]
-        }
+        },
+        "nl": "toepassen",
+        "cs": "přihlásit",
+        "pt": "aplicar"
       },
       "image": {
         "path": "images/to-apply.webp",
@@ -1100,7 +1340,10 @@
             "recruter"
           ]
         },
-        "it": "assumere"
+        "it": "assumere",
+        "nl": "aannemen",
+        "cs": "zaměstnat",
+        "pt": "contratar"
       },
       "image": {
         "path": "images/to-hire.webp",
@@ -1172,7 +1415,10 @@
             "renvoyer"
           ]
         },
-        "it": "licenziare"
+        "it": "licenziare",
+        "nl": "ontslaan",
+        "cs": "vyhodit",
+        "pt": "demitir"
       },
       "image": {
         "path": "images/to-fire.webp",
@@ -1236,7 +1482,10 @@
           ]
         },
         "fr": "démissionner",
-        "it": "dimettersi"
+        "it": "dimettersi",
+        "nl": "ontslag nemen",
+        "cs": "odstoupit",
+        "pt": "pedir demissão"
       },
       "image": {
         "path": "images/to-resign.webp",
@@ -1261,7 +1510,10 @@
         "de": "verdienen",
         "es": "ganar",
         "fr": "gagner",
-        "it": "guadagnare"
+        "it": "guadagnare",
+        "nl": "verdienen",
+        "cs": "vydělat",
+        "pt": "ganhar"
       },
       "examples": [
         {
@@ -1274,7 +1526,10 @@
             "de": "Sie verdient mehr als ihr Mann.",
             "es": "Ella gana más que su marido.",
             "fr": "Elle gagne plus que son mari.",
-            "it": "Lei guadagna più di suo marito."
+            "it": "Lei guadagna più di suo marito.",
+            "nl": "Ze verdient meer dan haar man.",
+            "cs": "Vydělává víc než její manžel.",
+            "pt": "Ela ganha mais do que o marido."
           }
         }
       ],
@@ -1318,6 +1573,19 @@
         },
         "it": {
           "text": "il cliente",
+          "alternates": [
+            "cliente"
+          ]
+        },
+        "nl": {
+          "text": "de klant",
+          "alternates": [
+            "klant"
+          ]
+        },
+        "cs": "klient",
+        "pt": {
+          "text": "o cliente",
           "alternates": [
             "cliente"
           ]
@@ -1365,6 +1633,19 @@
           "text": "il progetto",
           "alternates": [
             "progetto"
+          ]
+        },
+        "nl": {
+          "text": "het project",
+          "alternates": [
+            "project"
+          ]
+        },
+        "cs": "projekt",
+        "pt": {
+          "text": "o projeto",
+          "alternates": [
+            "projeto"
           ]
         }
       },
@@ -1418,6 +1699,19 @@
             "relazione",
             "la relazione"
           ]
+        },
+        "nl": {
+          "text": "de reportage",
+          "alternates": [
+            "reportage"
+          ]
+        },
+        "cs": "zpráva",
+        "pt": {
+          "text": "o relatório",
+          "alternates": [
+            "relatório"
+          ]
         }
       },
       "image": {
@@ -1460,6 +1754,19 @@
         },
         "it": {
           "text": "il documento",
+          "alternates": [
+            "documento"
+          ]
+        },
+        "nl": {
+          "text": "het document",
+          "alternates": [
+            "document"
+          ]
+        },
+        "cs": "dokument",
+        "pt": {
+          "text": "o documento",
           "alternates": [
             "documento"
           ]
@@ -1510,6 +1817,19 @@
           "alternates": [
             "pausa"
           ]
+        },
+        "nl": {
+          "text": "de pauze",
+          "alternates": [
+            "pauze"
+          ]
+        },
+        "cs": "přestávka",
+        "pt": {
+          "text": "a pausa",
+          "alternates": [
+            "pausa"
+          ]
         }
       },
       "image": {
@@ -1555,6 +1875,19 @@
           "alternates": [
             "carriera"
           ]
+        },
+        "nl": {
+          "text": "de carrière",
+          "alternates": [
+            "carrière"
+          ]
+        },
+        "cs": "kariéra",
+        "pt": {
+          "text": "a carreira",
+          "alternates": [
+            "carreira"
+          ]
         }
       },
       "image": {
@@ -1597,6 +1930,19 @@
         },
         "it": {
           "text": "il turno",
+          "alternates": [
+            "turno"
+          ]
+        },
+        "nl": {
+          "text": "de dienst",
+          "alternates": [
+            "dienst"
+          ]
+        },
+        "cs": "směna",
+        "pt": {
+          "text": "o turno",
           "alternates": [
             "turno"
           ]
@@ -1654,6 +2000,19 @@
             "dipartimento",
             "il dipartimento"
           ]
+        },
+        "nl": {
+          "text": "de afdeling",
+          "alternates": [
+            "afdeling"
+          ]
+        },
+        "cs": "oddělení",
+        "pt": {
+          "text": "o departamento",
+          "alternates": [
+            "departamento"
+          ]
         }
       },
       "image": {
@@ -1700,6 +2059,19 @@
           "text": "il posto di lavoro",
           "alternates": [
             "posto di lavoro"
+          ]
+        },
+        "nl": {
+          "text": "de werkplek",
+          "alternates": [
+            "werkplek"
+          ]
+        },
+        "cs": "pracoviště",
+        "pt": {
+          "text": "o local de trabalho",
+          "alternates": [
+            "local de trabalho"
           ]
         }
       },
@@ -1749,6 +2121,19 @@
             "professione",
             "mestiere",
             "il mestiere"
+          ]
+        },
+        "nl": {
+          "text": "het beroep",
+          "alternates": [
+            "beroep"
+          ]
+        },
+        "cs": "povolání",
+        "pt": {
+          "text": "a profissão",
+          "alternates": [
+            "profissão"
           ]
         }
       },
@@ -1800,7 +2185,10 @@
           "alternates": [
             "dirigere"
           ]
-        }
+        },
+        "nl": "leiden",
+        "cs": "spravovat",
+        "pt": "gerenciar"
       },
       "image": {
         "path": "images/to-manage.webp",
@@ -1869,7 +2257,10 @@
           ]
         },
         "fr": "planifier",
-        "it": "pianificare"
+        "it": "pianificare",
+        "nl": "plannen",
+        "cs": "plánovat",
+        "pt": "planejar"
       },
       "image": {
         "path": "images/to-plan.webp",
@@ -1943,7 +2334,10 @@
           "alternates": [
             "inviare"
           ]
-        }
+        },
+        "nl": "sturen",
+        "cs": "poslat",
+        "pt": "enviar"
       },
       "image": {
         "path": "images/to-send.webp",
@@ -2007,7 +2401,10 @@
         "de": "organisieren",
         "es": "organizar",
         "fr": "organiser",
-        "it": "organizzare"
+        "it": "organizzare",
+        "nl": "organiseren",
+        "cs": "srovnat",
+        "pt": "organizar"
       },
       "image": {
         "path": "images/to-organize.webp",
@@ -2076,7 +2473,10 @@
         },
         "es": "firmar",
         "fr": "signer",
-        "it": "firmare"
+        "it": "firmare",
+        "nl": "ondertekenen",
+        "cs": "podepsat",
+        "pt": "assinar"
       },
       "image": {
         "path": "images/to-sign.webp",
@@ -2150,7 +2550,10 @@
           ]
         },
         "fr": "prendre sa retraite",
-        "it": "andare in pensione"
+        "it": "andare in pensione",
+        "nl": "met pensioen gaan",
+        "cs": "jít do důchodu",
+        "pt": "aposentar-se"
       },
       "image": {
         "path": "images/to-retire.webp",

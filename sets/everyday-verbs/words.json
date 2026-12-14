@@ -52,7 +52,10 @@
         "de": "aufwachen",
         "es": "despertarse",
         "fr": "se réveiller",
-        "it": "svegliarsi"
+        "it": "svegliarsi",
+        "nl": "wakker worden",
+        "cs": "budit",
+        "pt": "acordar"
       },
       "image": {
         "path": "images/to-wake-up.webp",
@@ -116,7 +119,10 @@
         "de": "aufstehen",
         "es": "levantarse",
         "fr": "se lever",
-        "it": "alzarsi"
+        "it": "alzarsi",
+        "nl": "opstaan",
+        "cs": "vstát",
+        "pt": "levantar-se"
       },
       "image": {
         "path": "images/to-get-up.webp",
@@ -176,7 +182,10 @@
           "alternates": [
             "lavarsi"
           ]
-        }
+        },
+        "nl": "wassen",
+        "cs": "mýt",
+        "pt": "lavar"
       },
       "image": {
         "path": "images/to-wash.webp",
@@ -240,7 +249,10 @@
         "de": "sich anziehen",
         "es": "vestirse",
         "fr": "s'habiller",
-        "it": "vestirsi"
+        "it": "vestirsi",
+        "nl": "zich aankleden",
+        "cs": "natahovat",
+        "pt": "vestir-se"
       },
       "image": {
         "path": "images/to-get-dressed.webp",
@@ -265,7 +277,10 @@
         "de": "kochen",
         "es": "cocinar",
         "fr": "cuisiner",
-        "it": "cucinare"
+        "it": "cucinare",
+        "nl": "koken",
+        "cs": "vařit",
+        "pt": "cozinhar"
       },
       "image": {
         "path": "images/to-cook.webp",
@@ -290,7 +305,10 @@
         "de": "essen",
         "es": "comer",
         "fr": "manger",
-        "it": "mangiare"
+        "it": "mangiare",
+        "nl": "eten",
+        "cs": "jíst",
+        "pt": "comer"
       },
       "image": {
         "path": "images/to-eat.webp",
@@ -315,7 +333,10 @@
         "de": "trinken",
         "es": "beber",
         "fr": "boire",
-        "it": "bere"
+        "it": "bere",
+        "nl": "drinken",
+        "cs": "pít",
+        "pt": "beber"
       },
       "image": {
         "path": "images/to-drink.webp",
@@ -340,7 +361,10 @@
         "de": "arbeiten",
         "es": "trabajar",
         "fr": "travailler",
-        "it": "lavorare"
+        "it": "lavorare",
+        "nl": "werken",
+        "cs": "pracovat",
+        "pt": "trabalhar"
       },
       "image": {
         "path": "images/to-work.webp",
@@ -385,7 +409,10 @@
         },
         "es": "ir",
         "fr": "aller",
-        "it": "andare"
+        "it": "andare",
+        "nl": "gaan",
+        "cs": "jít",
+        "pt": "ir"
       },
       "image": {
         "path": "images/to-go.webp",
@@ -449,7 +476,10 @@
         "de": "kommen",
         "es": "venir",
         "fr": "venir",
-        "it": "venire"
+        "it": "venire",
+        "nl": "komen",
+        "cs": "přijít",
+        "pt": "vir"
       },
       "image": {
         "path": "images/to-come.webp",
@@ -499,7 +529,10 @@
           "alternates": [
             "andare via"
           ]
-        }
+        },
+        "nl": "vertrekken",
+        "cs": "nechat",
+        "pt": "ir embora"
       },
       "image": {
         "path": "images/to-leave.webp",
@@ -586,7 +619,10 @@
           "alternates": [
             "ritornare"
           ]
-        }
+        },
+        "nl": "terugkomen",
+        "cs": "vrátit",
+        "pt": "voltar"
       },
       "image": {
         "path": "images/to-come-back.webp",
@@ -650,7 +686,10 @@
         "de": "öffnen",
         "es": "abrir",
         "fr": "ouvrir",
-        "it": "aprire"
+        "it": "aprire",
+        "nl": "openen",
+        "cs": "otevírat",
+        "pt": "abrir"
       },
       "image": {
         "path": "images/to-open.webp",
@@ -719,7 +758,10 @@
         },
         "es": "cerrar",
         "fr": "fermer",
-        "it": "chiudere"
+        "it": "chiudere",
+        "nl": "sluiten",
+        "cs": "zavřít",
+        "pt": "fechar"
       },
       "image": {
         "path": "images/to-close.webp",
@@ -744,7 +786,10 @@
         "de": "warten",
         "es": "esperar",
         "fr": "attendre",
-        "it": "aspettare"
+        "it": "aspettare",
+        "nl": "wachten",
+        "cs": "čekat",
+        "pt": "esperar"
       },
       "examples": [
         {
@@ -757,7 +802,10 @@
             "de": "Ich warte am Eingang auf dich.",
             "es": "Te esperaré en la entrada.",
             "fr": "Je t'attendrai à l'entrée.",
-            "it": "Ti aspetterò all'ingresso."
+            "it": "Ti aspetterò all'ingresso.",
+            "nl": "Ik wacht op je bij de ingang.",
+            "cs": "Počkám na tebe u vchodu.",
+            "pt": "Vou esperar você na entrada."
           }
         }
       ],
@@ -833,7 +881,10 @@
           "alternates": [
             "telefonare"
           ]
-        }
+        },
+        "nl": "bellen",
+        "cs": "volat",
+        "pt": "chamar"
       },
       "image": {
         "path": "images/to-call.webp",
@@ -897,7 +948,10 @@
         "de": "helfen",
         "es": "ayudar",
         "fr": "aider",
-        "it": "aiutare"
+        "it": "aiutare",
+        "nl": "helpen",
+        "cs": "pomoct",
+        "pt": "ajudar"
       },
       "image": {
         "path": "images/to-help.webp",
@@ -966,7 +1020,10 @@
           ]
         },
         "fr": "comprendre",
-        "it": "capire"
+        "it": "capire",
+        "nl": "begrijpen",
+        "cs": "rozumět",
+        "pt": "entender"
       },
       "image": {
         "path": "images/to-understand.webp",
@@ -1016,7 +1073,10 @@
           "alternates": [
             "conoscere"
           ]
-        }
+        },
+        "nl": "weten",
+        "cs": "vědět",
+        "pt": "saber"
       },
       "image": {
         "path": "images/to-know.webp",
@@ -1074,7 +1134,10 @@
           "alternates": [
             "ricordarsi"
           ]
-        }
+        },
+        "nl": "zich herinneren",
+        "cs": "pamatovat",
+        "pt": "lembrar-se"
       },
       "image": {
         "path": "images/to-remember.webp",
@@ -1138,7 +1201,10 @@
         "de": "vergessen",
         "es": "olvidar",
         "fr": "oublier",
-        "it": "dimenticare"
+        "it": "dimenticare",
+        "nl": "vergeten",
+        "cs": "zapomenout",
+        "pt": "esquecer"
       },
       "image": {
         "path": "images/to-forget.webp",
@@ -1163,7 +1229,10 @@
         "de": "schlafen",
         "es": "dormir",
         "fr": "dormir",
-        "it": "dormire"
+        "it": "dormire",
+        "nl": "slapen",
+        "cs": "spát",
+        "pt": "dormir"
       },
       "image": {
         "path": "images/to-sleep.webp",
@@ -1213,7 +1282,10 @@
           "alternates": [
             "coricarsi"
           ]
-        }
+        },
+        "nl": "naar bed gaan",
+        "cs": "jít spát",
+        "pt": "ir para a cama"
       },
       "image": {
         "path": "images/to-go-to-bed.webp",
@@ -1243,7 +1315,10 @@
           ]
         },
         "fr": "être",
-        "it": "essere"
+        "it": "essere",
+        "nl": "zijn",
+        "cs": "být",
+        "pt": "ser"
       },
       "image": {
         "path": "images/to-be.webp",
@@ -1268,7 +1343,10 @@
         "de": "haben",
         "es": "tener",
         "fr": "avoir",
-        "it": "avere"
+        "it": "avere",
+        "nl": "hebben",
+        "cs": "mít",
+        "pt": "ter"
       },
       "image": {
         "path": "images/to-have.webp",
@@ -1337,7 +1415,10 @@
         },
         "es": "hacer",
         "fr": "faire",
-        "it": "fare"
+        "it": "fare",
+        "nl": "doen",
+        "cs": "dělat",
+        "pt": "fazer"
       },
       "image": {
         "path": "images/to-do.webp",
@@ -1401,7 +1482,10 @@
         "de": "sagen",
         "es": "decir",
         "fr": "dire",
-        "it": "dire"
+        "it": "dire",
+        "nl": "zeggen",
+        "cs": "říkat",
+        "pt": "dizer"
       },
       "image": {
         "path": "images/to-say.webp",
@@ -1465,7 +1549,10 @@
         "de": "sehen",
         "es": "ver",
         "fr": "voir",
-        "it": "vedere"
+        "it": "vedere",
+        "nl": "zien",
+        "cs": "vidět",
+        "pt": "ver"
       },
       "image": {
         "path": "images/to-see.webp",
@@ -1529,7 +1616,10 @@
         "de": "geben",
         "es": "dar",
         "fr": "donner",
-        "it": "dare"
+        "it": "dare",
+        "nl": "geven",
+        "cs": "dát",
+        "pt": "dar"
       },
       "image": {
         "path": "images/to-give.webp",
@@ -1598,7 +1688,10 @@
           ]
         },
         "fr": "prendre",
-        "it": "prendere"
+        "it": "prendere",
+        "nl": "nemen",
+        "cs": "brát",
+        "pt": "pegar"
       },
       "image": {
         "path": "images/to-take.webp",
@@ -1623,7 +1716,10 @@
         "de": "wollen",
         "es": "querer",
         "fr": "vouloir",
-        "it": "volere"
+        "it": "volere",
+        "nl": "willen",
+        "cs": "chtít",
+        "pt": "querer"
       },
       "image": {
         "path": "images/to-want.webp",
@@ -1648,7 +1744,10 @@
         "de": "brauchen",
         "es": "necesitar",
         "fr": "avoir besoin de",
-        "it": "aver bisogno di"
+        "it": "aver bisogno di",
+        "nl": "nodig hebben",
+        "cs": "potřebovat",
+        "pt": "precisar"
       },
       "image": {
         "path": "images/to-need.webp",
@@ -1712,7 +1811,10 @@
         "de": "denken",
         "es": "pensar",
         "fr": "penser",
-        "it": "pensare"
+        "it": "pensare",
+        "nl": "denken",
+        "cs": "myslet",
+        "pt": "pensar"
       },
       "image": {
         "path": "images/to-think.webp",
@@ -1776,7 +1878,10 @@
         "de": "finden",
         "es": "encontrar",
         "fr": "trouver",
-        "it": "trovare"
+        "it": "trovare",
+        "nl": "vinden",
+        "cs": "najít",
+        "pt": "encontrar"
       },
       "image": {
         "path": "images/to-find.webp",
@@ -1845,7 +1950,10 @@
           "alternates": [
             "domandare"
           ]
-        }
+        },
+        "nl": "vragen",
+        "cs": "zeptat se",
+        "pt": "perguntar"
       },
       "image": {
         "path": "images/to-ask.webp",
@@ -1914,7 +2022,10 @@
           ]
         },
         "fr": "répondre",
-        "it": "rispondere"
+        "it": "rispondere",
+        "nl": "antwoorden",
+        "cs": "odpovídat",
+        "pt": "responder"
       },
       "image": {
         "path": "images/to-answer.webp",
@@ -1993,7 +2104,10 @@
           "alternates": [
             "iniziare"
           ]
-        }
+        },
+        "nl": "beginnen",
+        "cs": "začínat",
+        "pt": "começar"
       },
       "image": {
         "path": "images/to-begin.webp",
@@ -2062,7 +2176,10 @@
         },
         "es": "sentarse",
         "fr": "s'asseoir",
-        "it": "sedersi"
+        "it": "sedersi",
+        "nl": "gaan zitten",
+        "cs": "sedat",
+        "pt": "sentar-se"
       },
       "image": {
         "path": "images/to-sit-down.webp",
@@ -2131,7 +2248,10 @@
         },
         "es": "traer",
         "fr": "apporter",
-        "it": "portare"
+        "it": "portare",
+        "nl": "brengen",
+        "cs": "přinést",
+        "pt": "trazer"
       },
       "image": {
         "path": "images/to-bring.webp",
@@ -2200,7 +2320,10 @@
         },
         "es": "poner",
         "fr": "mettre",
-        "it": "mettere"
+        "it": "mettere",
+        "nl": "zetten",
+        "cs": "dát",
+        "pt": "colocar"
       },
       "image": {
         "path": "images/to-put.webp",
@@ -2279,7 +2402,10 @@
           "alternates": [
             "utilizzare"
           ]
-        }
+        },
+        "nl": "gebruiken",
+        "cs": "používat",
+        "pt": "usar"
       },
       "image": {
         "path": "images/to-use.webp",
@@ -2343,7 +2469,10 @@
         "de": "bleiben",
         "es": "quedarse",
         "fr": "rester",
-        "it": "restare"
+        "it": "restare",
+        "nl": "blijven",
+        "cs": "zůstat",
+        "pt": "ficar"
       },
       "image": {
         "path": "images/to-stay.webp",

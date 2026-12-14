@@ -33,6 +33,19 @@
           "alternates": [
             "università"
           ]
+        },
+        "nl": {
+          "text": "de universiteit",
+          "alternates": [
+            "universiteit"
+          ]
+        },
+        "cs": "univerzita",
+        "pt": {
+          "text": "a universidade",
+          "alternates": [
+            "universidade"
+          ]
         }
       },
       "image": {
@@ -77,6 +90,19 @@
           "text": "lo studente",
           "alternates": [
             "studente"
+          ]
+        },
+        "nl": {
+          "text": "de student",
+          "alternates": [
+            "student"
+          ]
+        },
+        "cs": "student",
+        "pt": {
+          "text": "o estudante",
+          "alternates": [
+            "estudante"
           ]
         }
       },
@@ -126,6 +152,19 @@
           "text": "la lezione",
           "alternates": [
             "lezione"
+          ]
+        },
+        "nl": {
+          "text": "het college",
+          "alternates": [
+            "college"
+          ]
+        },
+        "cs": "přednáška",
+        "pt": {
+          "text": "a aula expositiva",
+          "alternates": [
+            "aula expositiva"
           ]
         }
       },
@@ -178,6 +217,19 @@
             "il professore",
             "professore"
           ]
+        },
+        "nl": {
+          "text": "de docent",
+          "alternates": [
+            "docent"
+          ]
+        },
+        "cs": "přednášející",
+        "pt": {
+          "text": "o docente",
+          "alternates": [
+            "docente"
+          ]
         }
       },
       "image": {
@@ -225,6 +277,19 @@
           "alternates": [
             "corso"
           ]
+        },
+        "nl": {
+          "text": "de cursus",
+          "alternates": [
+            "cursus"
+          ]
+        },
+        "cs": "kurz",
+        "pt": {
+          "text": "o curso",
+          "alternates": [
+            "curso"
+          ]
         }
       },
       "image": {
@@ -271,6 +336,19 @@
           "text": "la materia",
           "alternates": [
             "materia"
+          ]
+        },
+        "nl": {
+          "text": "het onderwerp",
+          "alternates": [
+            "onderwerp"
+          ]
+        },
+        "cs": "poddaný",
+        "pt": {
+          "text": "a disciplina",
+          "alternates": [
+            "disciplina"
           ]
         }
       },
@@ -336,6 +414,19 @@
             "il titolo di studio",
             "titolo di studio"
           ]
+        },
+        "nl": {
+          "text": "de graad",
+          "alternates": [
+            "graad"
+          ]
+        },
+        "cs": "stupeň",
+        "pt": {
+          "text": "o grau",
+          "alternates": [
+            "grau"
+          ]
         }
       },
       "image": {
@@ -383,6 +474,19 @@
             "le conoscenze",
             "conoscenze"
           ]
+        },
+        "nl": {
+          "text": "de kennis",
+          "alternates": [
+            "kennis"
+          ]
+        },
+        "cs": "vědomí",
+        "pt": {
+          "text": "o conhecimento",
+          "alternates": [
+            "conhecimento"
+          ]
         }
       },
       "image": {
@@ -427,6 +531,19 @@
           "text": "la ricerca",
           "alternates": [
             "ricerca"
+          ]
+        },
+        "nl": {
+          "text": "het onderzoek",
+          "alternates": [
+            "onderzoek"
+          ]
+        },
+        "cs": "výzkum",
+        "pt": {
+          "text": "a pesquisa",
+          "alternates": [
+            "pesquisa"
           ]
         }
       },
@@ -496,6 +613,19 @@
             "il tema",
             "tema"
           ]
+        },
+        "nl": {
+          "text": "het essay",
+          "alternates": [
+            "essay"
+          ]
+        },
+        "cs": "esej",
+        "pt": {
+          "text": "a redação",
+          "alternates": [
+            "redação"
+          ]
         }
       },
       "image": {
@@ -551,6 +681,19 @@
           "alternates": [
             "voto"
           ]
+        },
+        "nl": {
+          "text": "het cijfer",
+          "alternates": [
+            "cijfer"
+          ]
+        },
+        "cs": "marka",
+        "pt": {
+          "text": "a nota",
+          "alternates": [
+            "nota"
+          ]
         }
       },
       "examples": [
@@ -564,7 +707,10 @@
             "de": "Ich habe in der Prüfung eine gute Note bekommen.",
             "es": "Saqué una buena nota en el examen.",
             "fr": "J'ai eu une bonne note à l'examen.",
-            "it": "Ho preso un buon voto all'esame."
+            "it": "Ho preso un buon voto all'esame.",
+            "nl": "Ik heb een goed cijfer gehaald voor het examen.",
+            "cs": "Ze zkoušky jsem dostal dobrou známku.",
+            "pt": "Tirei uma boa nota na prova."
           }
         }
       ],
@@ -611,6 +757,19 @@
           "alternates": [
             "orario"
           ]
+        },
+        "nl": {
+          "text": "het rooster",
+          "alternates": [
+            "rooster"
+          ]
+        },
+        "cs": "harmonogram",
+        "pt": {
+          "text": "o horário",
+          "alternates": [
+            "horário"
+          ]
         }
       },
       "image": {
@@ -656,6 +815,19 @@
           "alternates": [
             "borsa di studio"
           ]
+        },
+        "nl": {
+          "text": "de beurs",
+          "alternates": [
+            "beurs"
+          ]
+        },
+        "cs": "stipendium",
+        "pt": {
+          "text": "a bolsa de estudos",
+          "alternates": [
+            "bolsa de estudos"
+          ]
         }
       },
       "image": {
@@ -698,6 +870,19 @@
         },
         "it": {
           "text": "la biblioteca",
+          "alternates": [
+            "biblioteca"
+          ]
+        },
+        "nl": {
+          "text": "de bibliotheek",
+          "alternates": [
+            "bibliotheek"
+          ]
+        },
+        "cs": "knihovna",
+        "pt": {
+          "text": "a biblioteca",
           "alternates": [
             "biblioteca"
           ]
@@ -746,7 +931,10 @@
         },
         "es": "estudiar",
         "fr": "étudier",
-        "it": "studiare"
+        "it": "studiare",
+        "nl": "studeren",
+        "cs": "studovat",
+        "pt": "estudar"
       },
       "image": {
         "path": "images/to-study.webp",
@@ -776,7 +964,10 @@
         "de": "bestehen",
         "es": "aprobar",
         "fr": "réussir",
-        "it": "superare"
+        "it": "superare",
+        "nl": "slagen",
+        "cs": "podat",
+        "pt": "passar"
       },
       "image": {
         "path": "images/to-pass.webp",
@@ -831,7 +1022,10 @@
           "alternates": [
             "non superare"
           ]
-        }
+        },
+        "nl": "zakken",
+        "cs": "selhávat",
+        "pt": "falhar"
       },
       "examples": [
         {
@@ -844,7 +1038,10 @@
             "de": "Wenn du nicht lernst, fällst du durch die Prüfung.",
             "es": "Si no estudias, suspenderás el examen.",
             "fr": "Si tu n'étudies pas, tu vas échouer à l'examen.",
-            "it": "Se non studi, non supererai l'esame."
+            "it": "Se non studi, non supererai l'esame.",
+            "nl": "Als je niet studeert, zak je voor het examen.",
+            "cs": "Když se nebudeš učit, u zkoušky neprojdeš.",
+            "pt": "Se você não estudar, vai ser reprovado na prova."
           }
         }
       ],
@@ -874,7 +1071,10 @@
         "de": "wiederholen",
         "es": "repasar",
         "fr": "réviser",
-        "it": "ripassare"
+        "it": "ripassare",
+        "nl": "herhalen",
+        "cs": "revidovat",
+        "pt": "revisar"
       },
       "image": {
         "path": "images/to-revise.webp",
@@ -935,7 +1135,10 @@
           "alternates": [
             "diplomarsi"
           ]
-        }
+        },
+        "nl": "afstuderen",
+        "cs": "promovat",
+        "pt": "formar-se"
       },
       "image": {
         "path": "images/to-graduate.webp",
@@ -975,7 +1178,10 @@
         "de": "verbessern",
         "es": "mejorar",
         "fr": "améliorer",
-        "it": "migliorare"
+        "it": "migliorare",
+        "nl": "verbeteren",
+        "cs": "zlepšovat",
+        "pt": "melhorar"
       },
       "image": {
         "path": "images/to-improve.webp",
@@ -1018,7 +1224,10 @@
         "de": "erklären",
         "es": "explicar",
         "fr": "expliquer",
-        "it": "spiegare"
+        "it": "spiegare",
+        "nl": "uitleggen",
+        "cs": "vysvětlit",
+        "pt": "explicar"
       },
       "image": {
         "path": "images/to-explain.webp",
@@ -1065,6 +1274,19 @@
           "alternates": [
             "professore"
           ]
+        },
+        "nl": {
+          "text": "de professor",
+          "alternates": [
+            "professor"
+          ]
+        },
+        "cs": "profesor",
+        "pt": {
+          "text": "o professor",
+          "alternates": [
+            "professor"
+          ]
         }
       },
       "image": {
@@ -1109,6 +1331,19 @@
           "text": "la facoltà",
           "alternates": [
             "facoltà"
+          ]
+        },
+        "nl": {
+          "text": "de faculteit",
+          "alternates": [
+            "faculteit"
+          ]
+        },
+        "cs": "fakulta",
+        "pt": {
+          "text": "a faculdade",
+          "alternates": [
+            "faculdade"
           ]
         }
       },
@@ -1170,6 +1405,19 @@
           "alternates": [
             "certificato"
           ]
+        },
+        "nl": {
+          "text": "het certificaat",
+          "alternates": [
+            "certificaat"
+          ]
+        },
+        "cs": "certifikát",
+        "pt": {
+          "text": "o certificado",
+          "alternates": [
+            "certificado"
+          ]
         }
       },
       "image": {
@@ -1220,6 +1468,19 @@
           "alternates": [
             "tasse universitarie"
           ]
+        },
+        "nl": {
+          "text": "de collegegeld",
+          "alternates": [
+            "collegegeld"
+          ]
+        },
+        "cs": "školné",
+        "pt": {
+          "text": "as mensalidades",
+          "alternates": [
+            "mensalidades"
+          ]
         }
       },
       "image": {
@@ -1262,6 +1523,19 @@
         },
         "it": {
           "text": "il campus",
+          "alternates": [
+            "campus"
+          ]
+        },
+        "nl": {
+          "text": "de campus",
+          "alternates": [
+            "campus"
+          ]
+        },
+        "cs": "kampus",
+        "pt": {
+          "text": "o campus",
           "alternates": [
             "campus"
           ]
@@ -1329,6 +1603,19 @@
           "alternates": [
             "tesi"
           ]
+        },
+        "nl": {
+          "text": "de scriptie",
+          "alternates": [
+            "scriptie"
+          ]
+        },
+        "cs": "diplomová práce",
+        "pt": {
+          "text": "a tese",
+          "alternates": [
+            "tese"
+          ]
         }
       },
       "image": {
@@ -1374,6 +1661,19 @@
           "alternates": [
             "seminario"
           ]
+        },
+        "nl": {
+          "text": "het seminar",
+          "alternates": [
+            "seminar"
+          ]
+        },
+        "cs": "seminář",
+        "pt": {
+          "text": "o seminário",
+          "alternates": [
+            "seminário"
+          ]
         }
       },
       "image": {
@@ -1418,6 +1718,19 @@
           "text": "la presentazione",
           "alternates": [
             "presentazione"
+          ]
+        },
+        "nl": {
+          "text": "de presentatie",
+          "alternates": [
+            "presentatie"
+          ]
+        },
+        "cs": "prezentace",
+        "pt": {
+          "text": "a apresentação",
+          "alternates": [
+            "apresentação"
           ]
         }
       },
@@ -1475,6 +1788,19 @@
             "istruzione",
             "educazione"
           ]
+        },
+        "nl": {
+          "text": "de opleiding",
+          "alternates": [
+            "opleiding"
+          ]
+        },
+        "cs": "vzdělávání",
+        "pt": {
+          "text": "a educação",
+          "alternates": [
+            "educação"
+          ]
         }
       },
       "image": {
@@ -1523,6 +1849,19 @@
           "text": "la laurea triennale",
           "alternates": [
             "laurea triennale"
+          ]
+        },
+        "nl": {
+          "text": "de bachelor",
+          "alternates": [
+            "bachelor"
+          ]
+        },
+        "cs": "bakalář",
+        "pt": {
+          "text": "o bacharelado",
+          "alternates": [
+            "bacharelado"
           ]
         }
       },
@@ -1573,6 +1912,19 @@
           "text": "la laurea magistrale",
           "alternates": [
             "laurea magistrale"
+          ]
+        },
+        "nl": {
+          "text": "de master",
+          "alternates": [
+            "master"
+          ]
+        },
+        "cs": "magistr",
+        "pt": {
+          "text": "o mestrado",
+          "alternates": [
+            "mestrado"
           ]
         }
       },
@@ -1630,7 +1982,10 @@
           "alternates": [
             "partecipare"
           ]
-        }
+        },
+        "nl": "bijwonen",
+        "cs": "zúčastnit se",
+        "pt": "assistir"
       },
       "image": {
         "path": "images/to-attend.webp",
@@ -1704,7 +2059,10 @@
           ]
         },
         "fr": "s'inscrire",
-        "it": "iscriversi"
+        "it": "iscriversi",
+        "nl": "zich inschrijven",
+        "cs": "připojit",
+        "pt": "matricular-se"
       },
       "image": {
         "path": "images/to-enrol.webp",
@@ -1783,7 +2141,10 @@
           "alternates": [
             "imparare a memoria"
           ]
-        }
+        },
+        "nl": "uit het hoofd leren",
+        "cs": "memorovat",
+        "pt": "memorizar"
       },
       "image": {
         "path": "images/to-memorize.webp",
@@ -1866,7 +2227,10 @@
           "alternates": [
             "praticare"
           ]
-        }
+        },
+        "nl": "oefenen",
+        "cs": "praktikovat",
+        "pt": "praticar"
       },
       "image": {
         "path": "images/to-practise.webp",
@@ -1938,7 +2302,10 @@
           "alternates": [
             "barare"
           ]
-        }
+        },
+        "nl": "spieken",
+        "cs": "podvádět",
+        "pt": "colar"
       },
       "image": {
         "path": "images/to-cheat.webp",
@@ -1963,7 +2330,10 @@
         "de": "akademisch",
         "es": "académico",
         "fr": "académique",
-        "it": "accademico"
+        "it": "accademico",
+        "nl": "academisch",
+        "cs": "akademický",
+        "pt": "acadêmico"
       },
       "image": {
         "path": "images/academic.webp",

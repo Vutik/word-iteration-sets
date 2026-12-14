@@ -18,7 +18,15 @@
         },
         "es": "lunes",
         "fr": "lundi",
-        "it": "lunedì"
+        "it": "lunedì",
+        "nl": "maandag",
+        "cs": "pondělí",
+        "pt": {
+          "text": "a segunda-feira",
+          "alternates": [
+            "segunda-feira"
+          ]
+        }
       },
       "examples": [
         {
@@ -31,7 +39,10 @@
             "de": "Am Montag ist das Geschäft geschlossen.",
             "es": "El lunes la tienda está cerrada.",
             "fr": "Le magasin est fermé le lundi.",
-            "it": "Il lunedì il negozio è chiuso."
+            "it": "Il lunedì il negozio è chiuso.",
+            "nl": "De winkel is maandag gesloten.",
+            "cs": "Obchod je v pondělí zavřený.",
+            "pt": "A loja está fechada na segunda-feira."
           }
         }
       ],
@@ -63,7 +74,15 @@
         },
         "es": "martes",
         "fr": "mardi",
-        "it": "martedì"
+        "it": "martedì",
+        "nl": "dinsdag",
+        "cs": "úterý",
+        "pt": {
+          "text": "a terça-feira",
+          "alternates": [
+            "terça-feira"
+          ]
+        }
       },
       "image": {
         "path": "images/tuesday.webp",
@@ -93,7 +112,15 @@
         },
         "es": "miércoles",
         "fr": "mercredi",
-        "it": "mercoledì"
+        "it": "mercoledì",
+        "nl": "woensdag",
+        "cs": "středa",
+        "pt": {
+          "text": "a quarta-feira",
+          "alternates": [
+            "quarta-feira"
+          ]
+        }
       },
       "image": {
         "path": "images/wednesday.webp",
@@ -123,7 +150,15 @@
         },
         "es": "jueves",
         "fr": "jeudi",
-        "it": "giovedì"
+        "it": "giovedì",
+        "nl": "donderdag",
+        "cs": "čtvrtek",
+        "pt": {
+          "text": "a quinta-feira",
+          "alternates": [
+            "quinta-feira"
+          ]
+        }
       },
       "image": {
         "path": "images/thursday.webp",
@@ -153,7 +188,15 @@
         },
         "es": "viernes",
         "fr": "vendredi",
-        "it": "venerdì"
+        "it": "venerdì",
+        "nl": "vrijdag",
+        "cs": "pátek",
+        "pt": {
+          "text": "a sexta-feira",
+          "alternates": [
+            "sexta-feira"
+          ]
+        }
       },
       "image": {
         "path": "images/friday.webp",
@@ -185,7 +228,15 @@
         },
         "es": "sábado",
         "fr": "samedi",
-        "it": "sabato"
+        "it": "sabato",
+        "nl": "zaterdag",
+        "cs": "sobota",
+        "pt": {
+          "text": "o sábado",
+          "alternates": [
+            "sábado"
+          ]
+        }
       },
       "image": {
         "path": "images/saturday.webp",
@@ -215,7 +266,15 @@
         },
         "es": "domingo",
         "fr": "dimanche",
-        "it": "domenica"
+        "it": "domenica",
+        "nl": "zondag",
+        "cs": "neděle",
+        "pt": {
+          "text": "o domingo",
+          "alternates": [
+            "domingo"
+          ]
+        }
       },
       "image": {
         "path": "images/sunday.webp",
@@ -245,7 +304,15 @@
         },
         "es": "enero",
         "fr": "janvier",
-        "it": "gennaio"
+        "it": "gennaio",
+        "nl": "januari",
+        "cs": "leden",
+        "pt": {
+          "text": "o janeiro",
+          "alternates": [
+            "janeiro"
+          ]
+        }
       },
       "image": {
         "path": "images/january.webp",
@@ -275,7 +342,15 @@
         },
         "es": "febrero",
         "fr": "février",
-        "it": "febbraio"
+        "it": "febbraio",
+        "nl": "februari",
+        "cs": "únor",
+        "pt": {
+          "text": "o fevereiro",
+          "alternates": [
+            "fevereiro"
+          ]
+        }
       },
       "image": {
         "path": "images/february.webp",
@@ -305,7 +380,10 @@
         },
         "es": "marzo",
         "fr": "mars",
-        "it": "marzo"
+        "it": "marzo",
+        "nl": "maart",
+        "cs": "pochod",
+        "pt": "março"
       },
       "image": {
         "path": "images/march.webp",
@@ -335,7 +413,15 @@
         },
         "es": "abril",
         "fr": "avril",
-        "it": "aprile"
+        "it": "aprile",
+        "nl": "april",
+        "cs": "duben",
+        "pt": {
+          "text": "o abril",
+          "alternates": [
+            "abril"
+          ]
+        }
       },
       "image": {
         "path": "images/april.webp",
@@ -365,7 +451,10 @@
         },
         "es": "mayo",
         "fr": "mai",
-        "it": "maggio"
+        "it": "maggio",
+        "nl": "mei",
+        "cs": "květen",
+        "pt": "maio"
       },
       "image": {
         "path": "images/may.webp",
@@ -395,7 +484,15 @@
         },
         "es": "junio",
         "fr": "juin",
-        "it": "giugno"
+        "it": "giugno",
+        "nl": "juni",
+        "cs": "červen",
+        "pt": {
+          "text": "o junho",
+          "alternates": [
+            "junho"
+          ]
+        }
       },
       "image": {
         "path": "images/june.webp",
@@ -425,7 +522,15 @@
         },
         "es": "julio",
         "fr": "juillet",
-        "it": "luglio"
+        "it": "luglio",
+        "nl": "juli",
+        "cs": "červenec",
+        "pt": {
+          "text": "o julho",
+          "alternates": [
+            "julho"
+          ]
+        }
       },
       "image": {
         "path": "images/july.webp",
@@ -455,7 +560,15 @@
         },
         "es": "agosto",
         "fr": "août",
-        "it": "agosto"
+        "it": "agosto",
+        "nl": "augustus",
+        "cs": "srpen",
+        "pt": {
+          "text": "o agosto",
+          "alternates": [
+            "agosto"
+          ]
+        }
       },
       "image": {
         "path": "images/august.webp",
@@ -485,7 +598,15 @@
         },
         "es": "septiembre",
         "fr": "septembre",
-        "it": "settembre"
+        "it": "settembre",
+        "nl": "september",
+        "cs": "září",
+        "pt": {
+          "text": "o setembro",
+          "alternates": [
+            "setembro"
+          ]
+        }
       },
       "image": {
         "path": "images/september.webp",
@@ -515,7 +636,15 @@
         },
         "es": "octubre",
         "fr": "octobre",
-        "it": "ottobre"
+        "it": "ottobre",
+        "nl": "oktober",
+        "cs": "říjen",
+        "pt": {
+          "text": "o outubro",
+          "alternates": [
+            "outubro"
+          ]
+        }
       },
       "image": {
         "path": "images/october.webp",
@@ -545,7 +674,15 @@
         },
         "es": "noviembre",
         "fr": "novembre",
-        "it": "novembre"
+        "it": "novembre",
+        "nl": "november",
+        "cs": "listopad",
+        "pt": {
+          "text": "o novembro",
+          "alternates": [
+            "novembro"
+          ]
+        }
       },
       "image": {
         "path": "images/november.webp",
@@ -575,7 +712,15 @@
         },
         "es": "diciembre",
         "fr": "décembre",
-        "it": "dicembre"
+        "it": "dicembre",
+        "nl": "december",
+        "cs": "prosinec",
+        "pt": {
+          "text": "o dezembro",
+          "alternates": [
+            "dezembro"
+          ]
+        }
       },
       "examples": [
         {
@@ -588,7 +733,10 @@
             "de": "Mein Geburtstag ist im Dezember.",
             "es": "Mi cumpleaños es en diciembre.",
             "fr": "Mon anniversaire est en décembre.",
-            "it": "Il mio compleanno è a dicembre."
+            "it": "Il mio compleanno è a dicembre.",
+            "nl": "Mijn verjaardag is in december.",
+            "cs": "Narozeniny mám v prosinci.",
+            "pt": "Meu aniversário é em dezembro."
           }
         }
       ],
@@ -635,6 +783,19 @@
           "alternates": [
             "settimana"
           ]
+        },
+        "nl": {
+          "text": "de week",
+          "alternates": [
+            "week"
+          ]
+        },
+        "cs": "týden",
+        "pt": {
+          "text": "a semana",
+          "alternates": [
+            "semana"
+          ]
         }
       },
       "image": {
@@ -679,6 +840,19 @@
           "text": "il mese",
           "alternates": [
             "mese"
+          ]
+        },
+        "nl": {
+          "text": "de maand",
+          "alternates": [
+            "maand"
+          ]
+        },
+        "cs": "měsíc",
+        "pt": {
+          "text": "o mês",
+          "alternates": [
+            "mês"
           ]
         }
       },
@@ -727,6 +901,19 @@
           "alternates": [
             "anno"
           ]
+        },
+        "nl": {
+          "text": "het jaar",
+          "alternates": [
+            "jaar"
+          ]
+        },
+        "cs": "rok",
+        "pt": {
+          "text": "o ano",
+          "alternates": [
+            "ano"
+          ]
         }
       },
       "image": {
@@ -774,6 +961,19 @@
             "il weekend",
             "weekend"
           ]
+        },
+        "nl": {
+          "text": "het weekend",
+          "alternates": [
+            "weekend"
+          ]
+        },
+        "cs": "víkend",
+        "pt": {
+          "text": "o fim de semana",
+          "alternates": [
+            "fim de semana"
+          ]
         }
       },
       "image": {
@@ -818,6 +1018,19 @@
           "text": "il giorno",
           "alternates": [
             "giorno"
+          ]
+        },
+        "nl": {
+          "text": "de dag",
+          "alternates": [
+            "dag"
+          ]
+        },
+        "cs": "den",
+        "pt": {
+          "text": "o dia",
+          "alternates": [
+            "dia"
           ]
         }
       },
@@ -869,6 +1082,19 @@
           "alternates": [
             "mattina"
           ]
+        },
+        "nl": {
+          "text": "de ochtend",
+          "alternates": [
+            "ochtend"
+          ]
+        },
+        "cs": "ráno",
+        "pt": {
+          "text": "a manhã",
+          "alternates": [
+            "manhã"
+          ]
         }
       },
       "image": {
@@ -913,6 +1139,19 @@
           "text": "la sera",
           "alternates": [
             "sera"
+          ]
+        },
+        "nl": {
+          "text": "de avond",
+          "alternates": [
+            "avond"
+          ]
+        },
+        "cs": "večer",
+        "pt": {
+          "text": "a noite",
+          "alternates": [
+            "noite"
           ]
         }
       },
@@ -959,6 +1198,19 @@
           "alternates": [
             "notte"
           ]
+        },
+        "nl": {
+          "text": "de nacht",
+          "alternates": [
+            "nacht"
+          ]
+        },
+        "cs": "noc",
+        "pt": {
+          "text": "a noite",
+          "alternates": [
+            "noite"
+          ]
         }
       },
       "image": {
@@ -1002,6 +1254,19 @@
           "alternates": [
             "mezzogiorno"
           ]
+        },
+        "nl": {
+          "text": "de middag",
+          "alternates": [
+            "middag"
+          ]
+        },
+        "cs": "poledne",
+        "pt": {
+          "text": "o meio-dia",
+          "alternates": [
+            "meio-dia"
+          ]
         }
       },
       "image": {
@@ -1041,6 +1306,19 @@
           "text": "la mezzanotte",
           "alternates": [
             "mezzanotte"
+          ]
+        },
+        "nl": {
+          "text": "de middernacht",
+          "alternates": [
+            "middernacht"
+          ]
+        },
+        "cs": "půlnoc",
+        "pt": {
+          "text": "a meia-noite",
+          "alternates": [
+            "meia-noite"
           ]
         }
       },
@@ -1087,6 +1365,19 @@
           "alternates": [
             "ora"
           ]
+        },
+        "nl": {
+          "text": "het uur",
+          "alternates": [
+            "uur"
+          ]
+        },
+        "cs": "hodina",
+        "pt": {
+          "text": "a hora",
+          "alternates": [
+            "hora"
+          ]
         }
       },
       "image": {
@@ -1129,6 +1420,19 @@
         },
         "it": {
           "text": "il minuto",
+          "alternates": [
+            "minuto"
+          ]
+        },
+        "nl": {
+          "text": "de minuut",
+          "alternates": [
+            "minuut"
+          ]
+        },
+        "cs": "minuta",
+        "pt": {
+          "text": "o minuto",
           "alternates": [
             "minuto"
           ]
@@ -1177,6 +1481,19 @@
           "alternates": [
             "secondo"
           ]
+        },
+        "nl": {
+          "text": "de seconde",
+          "alternates": [
+            "seconde"
+          ]
+        },
+        "cs": "sekunda",
+        "pt": {
+          "text": "o segundo",
+          "alternates": [
+            "segundo"
+          ]
         }
       },
       "image": {
@@ -1221,6 +1538,19 @@
           "text": "il calendario",
           "alternates": [
             "calendario"
+          ]
+        },
+        "nl": {
+          "text": "de kalender",
+          "alternates": [
+            "kalender"
+          ]
+        },
+        "cs": "kalendář",
+        "pt": {
+          "text": "o calendário",
+          "alternates": [
+            "calendário"
           ]
         }
       },
@@ -1267,6 +1597,19 @@
           "alternates": [
             "compleanno"
           ]
+        },
+        "nl": {
+          "text": "de verjaardag",
+          "alternates": [
+            "verjaardag"
+          ]
+        },
+        "cs": "narozeniny",
+        "pt": {
+          "text": "o aniversário",
+          "alternates": [
+            "aniversário"
+          ]
         }
       },
       "image": {
@@ -1312,6 +1655,19 @@
           "text": "il giorno feriale",
           "alternates": [
             "giorno feriale"
+          ]
+        },
+        "nl": {
+          "text": "de werkdag",
+          "alternates": [
+            "werkdag"
+          ]
+        },
+        "cs": "pracovní den",
+        "pt": {
+          "text": "o dia da semana",
+          "alternates": [
+            "dia da semana"
           ]
         }
       },
@@ -1362,6 +1718,19 @@
           "text": "il secolo",
           "alternates": [
             "secolo"
+          ]
+        },
+        "nl": {
+          "text": "de eeuw",
+          "alternates": [
+            "eeuw"
+          ]
+        },
+        "cs": "století",
+        "pt": {
+          "text": "o século",
+          "alternates": [
+            "século"
           ]
         }
       },

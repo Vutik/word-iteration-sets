@@ -60,6 +60,33 @@
       "words": 80825
     },
     {
+      "from": "en",
+      "to": "nl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/en-nl.zip",
+      "size": 4235076,
+      "sha256": "0799d47dcfc799c388743eda9cf05e3b0ebfbd8d14831a5da988d214d8063dcf",
+      "unpackedSize": 9711616,
+      "words": 74521
+    },
+    {
+      "from": "en",
+      "to": "cs",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/en-cs.zip",
+      "size": 3233904,
+      "sha256": "d61924bd3ae5750b90ffb6bfaf9b97e5708fe997b811717ac58e06a2d5f3c70b",
+      "unpackedSize": 7184384,
+      "words": 53606
+    },
+    {
+      "from": "en",
+      "to": "pt",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/en-pt.zip",
+      "size": 4105536,
+      "sha256": "4d3642dd156ae6b54548ffbfa464d423b97fb2d8cf4e338489c53ba758fa5787",
+      "unpackedSize": 9388032,
+      "words": 66497
+    },
+    {
       "from": "ru",
       "to": "en",
       "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/ru-en.zip",
@@ -112,6 +139,33 @@
       "sha256": "f3c7639f14046e10de420183a6f88b91e54473b19e57a4ba107ecf4732eb7d5c",
       "unpackedSize": 5255168,
       "words": 36786
+    },
+    {
+      "from": "ru",
+      "to": "nl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/ru-nl.zip",
+      "size": 1577852,
+      "sha256": "6ff614bad02d3d9e46346ab04beac1e275b027edacd31cf997a2e1e926174a75",
+      "unpackedSize": 4648960,
+      "words": 32202
+    },
+    {
+      "from": "ru",
+      "to": "cs",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/ru-cs.zip",
+      "size": 1657389,
+      "sha256": "f4b50bf43b81bb3b1dbb3c2306b64774f5e58c92a9b5050df59f96a176de2c43",
+      "unpackedSize": 4816896,
+      "words": 34604
+    },
+    {
+      "from": "ru",
+      "to": "pt",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/ru-pt.zip",
+      "size": 1680190,
+      "sha256": "be8cb9a067aebf7c9ad0de6ad3ec90aa7db6c4373f007709d292a87c1f9865c6",
+      "unpackedSize": 4956160,
+      "words": 34708
     },
     {
       "from": "pl",
@@ -168,6 +222,33 @@
       "words": 40211
     },
     {
+      "from": "pl",
+      "to": "nl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pl-nl.zip",
+      "size": 2505370,
+      "sha256": "8b9acdb41548a0c96a623abcdaf250ff383e9d92cd4b89fe88540bd29d9e532f",
+      "unpackedSize": 6352896,
+      "words": 32723
+    },
+    {
+      "from": "pl",
+      "to": "cs",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pl-cs.zip",
+      "size": 2695967,
+      "sha256": "b96588674e9eb40a5b17297d2272c5c228963488a8c4eeff5ec5af9b6a9cbb1e",
+      "unpackedSize": 6742016,
+      "words": 36569
+    },
+    {
+      "from": "pl",
+      "to": "pt",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pl-pt.zip",
+      "size": 2718762,
+      "sha256": "064e4255415794f65bdb522a4bc2e64c1eaf153fcb203d62c2634980216b4044",
+      "unpackedSize": 6934528,
+      "words": 35451
+    },
+    {
       "from": "de",
       "to": "en",
       "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/de-en.zip",
@@ -220,6 +301,33 @@
       "sha256": "95f923226dca7f61b2b10c924511f28b700a4438826ad98aab8a8a3a1a0228f7",
       "unpackedSize": 11767808,
       "words": 61905
+    },
+    {
+      "from": "de",
+      "to": "nl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/de-nl.zip",
+      "size": 4611511,
+      "sha256": "660ff6291b9baed9e2f7e91c97b708545479f1bf74490d8ff57a45499a7e767e",
+      "unpackedSize": 11161600,
+      "words": 61347
+    },
+    {
+      "from": "de",
+      "to": "cs",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/de-cs.zip",
+      "size": 4135617,
+      "sha256": "ddbdd79b96e49722e15ffcfe29aadb92988cbd4ef44869a87612b5d13c0f3560",
+      "unpackedSize": 9777152,
+      "words": 52897
+    },
+    {
+      "from": "de",
+      "to": "pt",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/de-pt.zip",
+      "size": 4328178,
+      "sha256": "7c0315a162be5cabd51cad48d57f466d58735bf4199f118f2f9f61c8c29e09df",
+      "unpackedSize": 10301440,
+      "words": 54679
     },
     {
       "from": "es",
@@ -276,6 +384,33 @@
       "words": 23069
     },
     {
+      "from": "es",
+      "to": "nl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/es-nl.zip",
+      "size": 1870335,
+      "sha256": "34c66d5034001903781f6cac1da572c2498614493287771cce9c50912d9db9e2",
+      "unpackedSize": 4542464,
+      "words": 37376
+    },
+    {
+      "from": "es",
+      "to": "cs",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/es-cs.zip",
+      "size": 1120719,
+      "sha256": "e8ac94e2a31bb8f56488f06ddd6cbb2f2263f9c4a07256313c1006988ec20fa8",
+      "unpackedSize": 2609152,
+      "words": 18344
+    },
+    {
+      "from": "es",
+      "to": "pt",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/es-pt.zip",
+      "size": 1360646,
+      "sha256": "79ac7fb9ec52bd4b50ae4ceabfb2750b6eff62b4200aad9622773ec11f156ade",
+      "unpackedSize": 3244032,
+      "words": 24774
+    },
+    {
       "from": "fr",
       "to": "en",
       "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/fr-en.zip",
@@ -330,6 +465,33 @@
       "words": 86318
     },
     {
+      "from": "fr",
+      "to": "nl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/fr-nl.zip",
+      "size": 3044107,
+      "sha256": "c3a9993b59ba467e95fdb43f95d49f96e4967f58f52ce542ac5a4b661dc0c16f",
+      "unpackedSize": 7090176,
+      "words": 61523
+    },
+    {
+      "from": "fr",
+      "to": "cs",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/fr-cs.zip",
+      "size": 2398280,
+      "sha256": "da144cc3d97eee34356275b1d88c3a346f8f298a3d5873c1ae72b2ae0e206220",
+      "unpackedSize": 5541888,
+      "words": 47108
+    },
+    {
+      "from": "fr",
+      "to": "pt",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/fr-pt.zip",
+      "size": 2826071,
+      "sha256": "9ebc278f02f9147aec15a43a82592549c6f18ceab8a39fccc505a592bbbc8061",
+      "unpackedSize": 6615040,
+      "words": 57726
+    },
+    {
       "from": "it",
       "to": "en",
       "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/it-en.zip",
@@ -382,6 +544,276 @@
       "sha256": "75d36fde5ee220c708b0af5428ae8d8b14067b5eb0ca7cdc6984a9f5464848dc",
       "unpackedSize": 7880704,
       "words": 78945
+    },
+    {
+      "from": "it",
+      "to": "nl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/it-nl.zip",
+      "size": 1077444,
+      "sha256": "dc4a21b629c18a60fc05870d37c48e8243c4bc6799c35a3b4da9762bfd7001b0",
+      "unpackedSize": 2699264,
+      "words": 24171
+    },
+    {
+      "from": "it",
+      "to": "cs",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/it-cs.zip",
+      "size": 992264,
+      "sha256": "d198891361aacb9635ebb324e4224a6ffa4de23efd975bba12649688f42805ed",
+      "unpackedSize": 2445312,
+      "words": 21766
+    },
+    {
+      "from": "it",
+      "to": "pt",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/it-pt.zip",
+      "size": 1106356,
+      "sha256": "7b9ce8b36f3f1be5bf754fd71ae498e9ed1df2fd161d87604772e8d1d0451bfd",
+      "unpackedSize": 2801664,
+      "words": 25184
+    },
+    {
+      "from": "nl",
+      "to": "en",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/nl-en.zip",
+      "size": 3403729,
+      "sha256": "964aa599eb512706b5d37a3660ce6189f1fd4bcac9f3c61e63f9d36db9f1c624",
+      "unpackedSize": 7942144,
+      "words": 75057
+    },
+    {
+      "from": "nl",
+      "to": "ru",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/nl-ru.zip",
+      "size": 1792826,
+      "sha256": "957a6d820f308de283f0f506ad834cfdd1acbccb3cc51627f8edd78cef134c18",
+      "unpackedSize": 4435968,
+      "words": 34399
+    },
+    {
+      "from": "nl",
+      "to": "pl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/nl-pl.zip",
+      "size": 1586223,
+      "sha256": "6f01daa1090a6ef0028277f983af83a24fbe1cca8c0b69f2099f28851ded2d5a",
+      "unpackedSize": 3661824,
+      "words": 31243
+    },
+    {
+      "from": "nl",
+      "to": "de",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/nl-de.zip",
+      "size": 2381781,
+      "sha256": "ecee7afed78fa9714a06753fa4e964759b180279b4b225a9da637e110c40ef8b",
+      "unpackedSize": 5599232,
+      "words": 48859
+    },
+    {
+      "from": "nl",
+      "to": "es",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/nl-es.zip",
+      "size": 2113393,
+      "sha256": "9a71c5877a179db6a330899086d1659a8e35277971b9007d896ae169031f5624",
+      "unpackedSize": 4730880,
+      "words": 42127
+    },
+    {
+      "from": "nl",
+      "to": "fr",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/nl-fr.zip",
+      "size": 2756927,
+      "sha256": "88f1362371801e6adaac4950548dda2e262b01afd24a4f59d3c62db37304e737",
+      "unpackedSize": 6582272,
+      "words": 59847
+    },
+    {
+      "from": "nl",
+      "to": "it",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/nl-it.zip",
+      "size": 1648640,
+      "sha256": "2ecae065bf8dd23bce298be0237729153c133b27d1015aae0b718239987813bf",
+      "unpackedSize": 3911680,
+      "words": 33275
+    },
+    {
+      "from": "nl",
+      "to": "cs",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/nl-cs.zip",
+      "size": 1371941,
+      "sha256": "db0229bb46f80a4edcba13c4057ac255f70b7841884c0a85201f114785e3d705",
+      "unpackedSize": 3158016,
+      "words": 27106
+    },
+    {
+      "from": "nl",
+      "to": "pt",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/nl-pt.zip",
+      "size": 1579108,
+      "sha256": "9440c1424dd7ea2df174d0787612aaa497d568f1c5599d7197d4bec003f50115",
+      "unpackedSize": 3702784,
+      "words": 31746
+    },
+    {
+      "from": "cs",
+      "to": "en",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/cs-en.zip",
+      "size": 1938476,
+      "sha256": "136ac0b9e6aba2440fe63cefcc9e6fe9fff5031b69e266971881e55b298da05a",
+      "unpackedSize": 4448256,
+      "words": 48734
+    },
+    {
+      "from": "cs",
+      "to": "ru",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/cs-ru.zip",
+      "size": 1241422,
+      "sha256": "5092faa574eddee4bbbb028026e669db5fa5b5040fa0930e694de89f6cb439ea",
+      "unpackedSize": 3014656,
+      "words": 28363
+    },
+    {
+      "from": "cs",
+      "to": "pl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/cs-pl.zip",
+      "size": 1206421,
+      "sha256": "9c5fbb91010eb4a3d6ad8970b973c63c2256890acf34ad86eddd18e370d079d1",
+      "unpackedSize": 2760704,
+      "words": 29760
+    },
+    {
+      "from": "cs",
+      "to": "de",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/cs-de.zip",
+      "size": 1491149,
+      "sha256": "5ae516f18f34acd4861110209eb13f2e591bf4d777e85ea2889d1a2131b60fc0",
+      "unpackedSize": 3325952,
+      "words": 35333
+    },
+    {
+      "from": "cs",
+      "to": "es",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/cs-es.zip",
+      "size": 910491,
+      "sha256": "6eed5a8e1dd354d54910c3575d04126c90e059cdbc437d3c00a3107d30a076ef",
+      "unpackedSize": 2043904,
+      "words": 20787
+    },
+    {
+      "from": "cs",
+      "to": "fr",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/cs-fr.zip",
+      "size": 1400238,
+      "sha256": "b14375ccf08c043eb63fe15f8e27cec44b0ec8fa4b470661eb011400f0168da1",
+      "unpackedSize": 3149824,
+      "words": 33461
+    },
+    {
+      "from": "cs",
+      "to": "it",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/cs-it.zip",
+      "size": 871567,
+      "sha256": "9386549f3fe70aa02da699c73fc3d989f8749416e1f27d22d11cb83e6511b9ac",
+      "unpackedSize": 1937408,
+      "words": 19959
+    },
+    {
+      "from": "cs",
+      "to": "nl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/cs-nl.zip",
+      "size": 865744,
+      "sha256": "c50509fb9cfd0456ff906ec083d4301bb795bc27a812b34d0810b4600a91856d",
+      "unpackedSize": 1974272,
+      "words": 19886
+    },
+    {
+      "from": "cs",
+      "to": "pt",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/cs-pt.zip",
+      "size": 865370,
+      "sha256": "6daf5d501847c3d65873d76b33ac33c957aca704d64b132e2f63221243de7a59",
+      "unpackedSize": 1990656,
+      "words": 20133
+    },
+    {
+      "from": "pt",
+      "to": "en",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pt-en.zip",
+      "size": 2251410,
+      "sha256": "b30f95a8dfd7c929cdcf6db982c477432c3fb3c641b6127a3c0c6039eadcdd6c",
+      "unpackedSize": 5791744,
+      "words": 66802
+    },
+    {
+      "from": "pt",
+      "to": "ru",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pt-ru.zip",
+      "size": 816849,
+      "sha256": "e5a3627649141851431dab1bb3aa64622ff8d6918043acc96f294c9a419d9110",
+      "unpackedSize": 2027520,
+      "words": 20489
+    },
+    {
+      "from": "pt",
+      "to": "pl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pt-pl.zip",
+      "size": 638893,
+      "sha256": "603b2f17582fb5c0e4262f0a5ef6f801816ffe8fd029353603bc552f4ae8253b",
+      "unpackedSize": 1437696,
+      "words": 16007
+    },
+    {
+      "from": "pt",
+      "to": "de",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pt-de.zip",
+      "size": 1130548,
+      "sha256": "ed3938192ec3c59e48ac43b40ba80925107efc0beb37b685bfc6c72bb2b1532e",
+      "unpackedSize": 2654208,
+      "words": 28993
+    },
+    {
+      "from": "pt",
+      "to": "es",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pt-es.zip",
+      "size": 700360,
+      "sha256": "e00c3fa6d59867390559c815252400bca997366a74059327ed794c84ad766e04",
+      "unpackedSize": 1626112,
+      "words": 18874
+    },
+    {
+      "from": "pt",
+      "to": "fr",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pt-fr.zip",
+      "size": 1292727,
+      "sha256": "e489824e388c73edf0a24a4085fc793e88002dbb89813c9632411f307b84e859",
+      "unpackedSize": 3133440,
+      "words": 35483
+    },
+    {
+      "from": "pt",
+      "to": "it",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pt-it.zip",
+      "size": 568916,
+      "sha256": "aa27bcc7f4d5e8cc4caf77b8e18b9439733f30537b9eab4ff086dff6e9efffa9",
+      "unpackedSize": 1282048,
+      "words": 14365
+    },
+    {
+      "from": "pt",
+      "to": "nl",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pt-nl.zip",
+      "size": 557755,
+      "sha256": "6d056eac1b7205144e3019f49bd2c07f66d77f09a0f0a7762d3912c1483f86bb",
+      "unpackedSize": 1241088,
+      "words": 13823
+    },
+    {
+      "from": "pt",
+      "to": "cs",
+      "url": "https://github.com/vutik/word-iteration-sets/releases/download/dictionaries-2026-06/pt-cs.zip",
+      "size": 463947,
+      "sha256": "018b0d28c9b9b49426d51b5690e73b1955999b3de004e78cb8c8afa9de1f4185",
+      "unpackedSize": 1019904,
+      "words": 11105
     }
   ]
 }

@@ -13,7 +13,10 @@
         "de": "glücklich",
         "es": "feliz",
         "fr": "heureux",
-        "it": "felice"
+        "it": "felice",
+        "nl": "gelukkig",
+        "cs": "šťastný",
+        "pt": "feliz"
       },
       "image": {
         "path": "images/happy.webp",
@@ -43,7 +46,10 @@
         "de": "traurig",
         "es": "triste",
         "fr": "triste",
-        "it": "triste"
+        "it": "triste",
+        "nl": "verdrietig",
+        "cs": "smutný",
+        "pt": "triste"
       },
       "image": {
         "path": "images/sad.webp",
@@ -98,7 +104,10 @@
             "fâché"
           ]
         },
-        "it": "arrabbiato"
+        "it": "arrabbiato",
+        "nl": "boos",
+        "cs": "zlostný",
+        "pt": "zangado"
       },
       "image": {
         "path": "images/angry.webp",
@@ -133,7 +142,10 @@
         "de": "müde",
         "es": "cansado",
         "fr": "fatigué",
-        "it": "stanco"
+        "it": "stanco",
+        "nl": "moe",
+        "cs": "unavený",
+        "pt": "cansado"
       },
       "examples": [
         {
@@ -146,7 +158,10 @@
             "de": "Ich bin zu müde, um heute Abend auszugehen.",
             "es": "Estoy demasiado cansado para salir esta noche.",
             "fr": "Je suis trop fatigué pour sortir ce soir.",
-            "it": "Sono troppo stanco per uscire stasera."
+            "it": "Sono troppo stanco per uscire stasera.",
+            "nl": "Ik ben te moe om vanavond uit te gaan.",
+            "cs": "Dnes večer jsem příliš unavený, abych šel ven.",
+            "pt": "Estou cansado demais para sair esta noite."
           }
         }
       ],
@@ -178,7 +193,10 @@
         "de": "gelangweilt",
         "es": "aburrido",
         "fr": "ennuyé",
-        "it": "annoiato"
+        "it": "annoiato",
+        "nl": "verveeld",
+        "cs": "znuděný",
+        "pt": "entediado"
       },
       "image": {
         "path": "images/bored.webp",
@@ -221,7 +239,10 @@
             "apeuré"
           ]
         },
-        "it": "spaventato"
+        "it": "spaventato",
+        "nl": "bang",
+        "cs": "vystrašený",
+        "pt": "assustado"
       },
       "image": {
         "path": "images/scared.webp",
@@ -251,7 +272,10 @@
         "de": "überrascht",
         "es": "sorprendido",
         "fr": "surpris",
-        "it": "sorpreso"
+        "it": "sorpreso",
+        "nl": "verrast",
+        "cs": "překvapený",
+        "pt": "surpreso"
       },
       "image": {
         "path": "images/surprised.webp",
@@ -296,7 +320,10 @@
           "alternates": [
             "agitato"
           ]
-        }
+        },
+        "nl": "nerveus",
+        "cs": "nervózní",
+        "pt": "nervoso"
       },
       "image": {
         "path": "images/nervous.webp",
@@ -326,7 +353,10 @@
         "de": "besorgt",
         "es": "preocupado",
         "fr": "inquiet",
-        "it": "preoccupato"
+        "it": "preoccupato",
+        "nl": "ongerust",
+        "cs": "znepokojený",
+        "pt": "preocupado"
       },
       "image": {
         "path": "images/worried.webp",
@@ -361,7 +391,10 @@
           "alternates": [
             "tranquillo"
           ]
-        }
+        },
+        "nl": "kalm",
+        "cs": "klidný",
+        "pt": "calmo"
       },
       "image": {
         "path": "images/calm.webp",
@@ -396,7 +429,10 @@
           "alternates": [
             "solitario"
           ]
-        }
+        },
+        "nl": "eenzaam",
+        "cs": "osamělý",
+        "pt": "solitário"
       },
       "image": {
         "path": "images/lonely.webp",
@@ -426,7 +462,10 @@
           "alternates": [
             "fiero"
           ]
-        }
+        },
+        "nl": "trots",
+        "cs": "hrdý",
+        "pt": "orgulhoso"
       },
       "image": {
         "path": "images/proud.webp",
@@ -466,7 +505,10 @@
           "alternates": [
             "lieto"
           ]
-        }
+        },
+        "nl": "blij",
+        "cs": "šťastný",
+        "pt": "contente"
       },
       "image": {
         "path": "images/glad.webp",
@@ -510,6 +552,19 @@
           "text": "l'amore",
           "alternates": [
             "amore"
+          ]
+        },
+        "nl": {
+          "text": "de liefde",
+          "alternates": [
+            "liefde"
+          ]
+        },
+        "cs": "láska",
+        "pt": {
+          "text": "o amor",
+          "alternates": [
+            "amor"
           ]
         }
       },
@@ -557,6 +612,19 @@
           "alternates": [
             "paura"
           ]
+        },
+        "nl": {
+          "text": "de angst",
+          "alternates": [
+            "angst"
+          ]
+        },
+        "cs": "strach",
+        "pt": {
+          "text": "o medo",
+          "alternates": [
+            "medo"
+          ]
         }
       },
       "image": {
@@ -602,6 +670,19 @@
           "alternates": [
             "gioia"
           ]
+        },
+        "nl": {
+          "text": "de vreugde",
+          "alternates": [
+            "vreugde"
+          ]
+        },
+        "cs": "radost",
+        "pt": {
+          "text": "a alegria",
+          "alternates": [
+            "alegria"
+          ]
         }
       },
       "image": {
@@ -632,7 +713,10 @@
           ]
         },
         "fr": "rire",
-        "it": "ridere"
+        "it": "ridere",
+        "nl": "lachen",
+        "cs": "smát",
+        "pt": "rir"
       },
       "image": {
         "path": "images/to-laugh.webp",
@@ -657,7 +741,10 @@
         "de": "weinen",
         "es": "llorar",
         "fr": "pleurer",
-        "it": "piangere"
+        "it": "piangere",
+        "nl": "huilen",
+        "cs": "plakat",
+        "pt": "chorar"
       },
       "image": {
         "path": "images/to-cry.webp",
@@ -687,7 +774,10 @@
         "de": "lächeln",
         "es": "sonreír",
         "fr": "sourire",
-        "it": "sorridere"
+        "it": "sorridere",
+        "nl": "glimlachen",
+        "cs": "usmát",
+        "pt": "sorrir"
       },
       "image": {
         "path": "images/to-smile.webp",
@@ -722,7 +812,10 @@
         "de": "sich Sorgen machen",
         "es": "preocuparse",
         "fr": "s'inquiéter",
-        "it": "preoccuparsi"
+        "it": "preoccuparsi",
+        "nl": "zich zorgen maken",
+        "cs": "znepokojovat",
+        "pt": "preocupar-se"
       },
       "image": {
         "path": "images/to-worry.webp",
@@ -747,7 +840,10 @@
         "de": "enttäuscht",
         "es": "decepcionado",
         "fr": "déçu",
-        "it": "deluso"
+        "it": "deluso",
+        "nl": "teleurgesteld",
+        "cs": "zklamaný",
+        "pt": "decepcionado"
       },
       "image": {
         "path": "images/disappointed.webp",
@@ -777,7 +873,10 @@
           "alternates": [
             "riconoscente"
           ]
-        }
+        },
+        "nl": "dankbaar",
+        "cs": "vděčný",
+        "pt": "grato"
       },
       "image": {
         "path": "images/grateful.webp",
@@ -802,7 +901,10 @@
         "de": "verlegen",
         "es": "avergonzado",
         "fr": "gêné",
-        "it": "imbarazzato"
+        "it": "imbarazzato",
+        "nl": "beschaamd",
+        "cs": "odkládat",
+        "pt": "envergonhado"
       },
       "image": {
         "path": "images/embarrassed.webp",
@@ -832,7 +934,10 @@
         "de": "entspannt",
         "es": "relajado",
         "fr": "détendu",
-        "it": "rilassato"
+        "it": "rilassato",
+        "nl": "ontspannen",
+        "cs": "uvolněný",
+        "pt": "relaxado"
       },
       "image": {
         "path": "images/relaxed.webp",
@@ -857,7 +962,10 @@
         "de": "verwirrt",
         "es": "confundido",
         "fr": "confus",
-        "it": "confuso"
+        "it": "confuso",
+        "nl": "verward",
+        "cs": "zmatený",
+        "pt": "confuso"
       },
       "image": {
         "path": "images/confused.webp",
@@ -882,7 +990,10 @@
         "de": "verliebt",
         "es": "enamorado",
         "fr": "amoureux",
-        "it": "innamorato"
+        "it": "innamorato",
+        "nl": "verliefd",
+        "cs": "zamilovaný",
+        "pt": "apaixonado"
       },
       "image": {
         "path": "images/in-love.webp",
@@ -926,6 +1037,19 @@
           "text": "la felicità",
           "alternates": [
             "felicità"
+          ]
+        },
+        "nl": {
+          "text": "het geluk",
+          "alternates": [
+            "geluk"
+          ]
+        },
+        "cs": "štěstí",
+        "pt": {
+          "text": "a felicidade",
+          "alternates": [
+            "felicidade"
           ]
         }
       },
@@ -981,6 +1105,19 @@
           "text": "la tristezza",
           "alternates": [
             "tristezza"
+          ]
+        },
+        "nl": {
+          "text": "het verdriet",
+          "alternates": [
+            "verdriet"
+          ]
+        },
+        "cs": "smutek",
+        "pt": {
+          "text": "a tristeza",
+          "alternates": [
+            "tristeza"
           ]
         }
       },
@@ -1048,6 +1185,19 @@
             "ira",
             "l'ira"
           ]
+        },
+        "nl": {
+          "text": "de woede",
+          "alternates": [
+            "woede"
+          ]
+        },
+        "cs": "hněv",
+        "pt": {
+          "text": "a raiva",
+          "alternates": [
+            "raiva"
+          ]
         }
       },
       "image": {
@@ -1092,6 +1242,19 @@
           "text": "la speranza",
           "alternates": [
             "speranza"
+          ]
+        },
+        "nl": {
+          "text": "de hoop",
+          "alternates": [
+            "hoop"
+          ]
+        },
+        "cs": "naděje",
+        "pt": {
+          "text": "a esperança",
+          "alternates": [
+            "esperança"
           ]
         }
       },
@@ -1153,6 +1316,19 @@
           "alternates": [
             "sorpresa"
           ]
+        },
+        "nl": {
+          "text": "de verrassing",
+          "alternates": [
+            "verrassing"
+          ]
+        },
+        "cs": "překvapení",
+        "pt": {
+          "text": "a surpresa",
+          "alternates": [
+            "surpresa"
+          ]
         }
       },
       "image": {
@@ -1202,6 +1378,19 @@
           "alternates": [
             "umore"
           ]
+        },
+        "nl": {
+          "text": "de stemming",
+          "alternates": [
+            "stemming"
+          ]
+        },
+        "cs": "nálada",
+        "pt": {
+          "text": "o humor",
+          "alternates": [
+            "humor"
+          ]
         }
       },
       "image": {
@@ -1247,6 +1436,19 @@
           "alternates": [
             "sentimento"
           ]
+        },
+        "nl": {
+          "text": "het gevoel",
+          "alternates": [
+            "gevoel"
+          ]
+        },
+        "cs": "cit",
+        "pt": {
+          "text": "a sensação",
+          "alternates": [
+            "sensação"
+          ]
         }
       },
       "image": {
@@ -1277,7 +1479,10 @@
             "haïr"
           ]
         },
-        "it": "odiare"
+        "it": "odiare",
+        "nl": "haten",
+        "cs": "nenávidět",
+        "pt": "odeiar"
       },
       "image": {
         "path": "images/to-hate.webp",
@@ -1302,7 +1507,10 @@
         "de": "hoffen",
         "es": "esperar",
         "fr": "espérer",
-        "it": "sperare"
+        "it": "sperare",
+        "nl": "hopen",
+        "cs": "doufat",
+        "pt": "esperar"
       },
       "image": {
         "path": "images/to-hope.webp",
@@ -1358,7 +1566,10 @@
             "apprécier"
           ]
         },
-        "it": "godersi"
+        "it": "godersi",
+        "nl": "genieten",
+        "cs": "těšit",
+        "pt": "aproveitar"
       },
       "image": {
         "path": "images/to-enjoy.webp",

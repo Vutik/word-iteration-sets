@@ -34,6 +34,19 @@
           "alternates": [
             "scuola"
           ]
+        },
+        "nl": {
+          "text": "de school",
+          "alternates": [
+            "school"
+          ]
+        },
+        "cs": "škola",
+        "pt": {
+          "text": "a escola",
+          "alternates": [
+            "escola"
+          ]
         }
       },
       "image": {
@@ -82,6 +95,19 @@
             "insegnante",
             "il maestro",
             "il professore"
+          ]
+        },
+        "nl": {
+          "text": "de leraar",
+          "alternates": [
+            "leraar"
+          ]
+        },
+        "cs": "učitel",
+        "pt": {
+          "text": "o professor",
+          "alternates": [
+            "professor"
           ]
         }
       },
@@ -133,6 +159,19 @@
             "alunno",
             "lo studente"
           ]
+        },
+        "nl": {
+          "text": "de leerling",
+          "alternates": [
+            "leerling"
+          ]
+        },
+        "cs": "zornice",
+        "pt": {
+          "text": "a pupila",
+          "alternates": [
+            "pupila"
+          ]
         }
       },
       "image": {
@@ -180,6 +219,19 @@
           "text": "la lezione",
           "alternates": [
             "lezione"
+          ]
+        },
+        "nl": {
+          "text": "de les",
+          "alternates": [
+            "les"
+          ]
+        },
+        "cs": "lekce",
+        "pt": {
+          "text": "a lição",
+          "alternates": [
+            "lição"
           ]
         }
       },
@@ -234,6 +286,19 @@
           "alternates": [
             "compiti"
           ]
+        },
+        "nl": {
+          "text": "het huiswerk",
+          "alternates": [
+            "huiswerk"
+          ]
+        },
+        "cs": "domácí úkol",
+        "pt": {
+          "text": "a lição de casa",
+          "alternates": [
+            "lição de casa"
+          ]
         }
       },
       "examples": [
@@ -247,7 +312,10 @@
             "de": "Hast du deine Hausaufgaben gemacht?",
             "es": "¿Hiciste los deberes?",
             "fr": "Tu as fait tes devoirs ?",
-            "it": "Hai fatto i compiti?"
+            "it": "Hai fatto i compiti?",
+            "nl": "Heb je je huiswerk gedaan?",
+            "cs": "Udělal jsi domácí úkol?",
+            "pt": "Você fez sua lição de casa?"
           }
         }
       ],
@@ -294,6 +362,19 @@
           "alternates": [
             "libro"
           ]
+        },
+        "nl": {
+          "text": "het boek",
+          "alternates": [
+            "boek"
+          ]
+        },
+        "cs": "kniha",
+        "pt": {
+          "text": "o livro",
+          "alternates": [
+            "livro"
+          ]
         }
       },
       "image": {
@@ -338,6 +419,19 @@
           "text": "il quaderno",
           "alternates": [
             "quaderno"
+          ]
+        },
+        "nl": {
+          "text": "het schrift",
+          "alternates": [
+            "schrift"
+          ]
+        },
+        "cs": "zápisník",
+        "pt": {
+          "text": "o caderno",
+          "alternates": [
+            "caderno"
           ]
         }
       },
@@ -387,6 +481,19 @@
           "alternates": [
             "penna"
           ]
+        },
+        "nl": {
+          "text": "de pen",
+          "alternates": [
+            "pen"
+          ]
+        },
+        "cs": "pero",
+        "pt": {
+          "text": "a caneta",
+          "alternates": [
+            "caneta"
+          ]
         }
       },
       "image": {
@@ -431,6 +538,19 @@
           "text": "la matita",
           "alternates": [
             "matita"
+          ]
+        },
+        "nl": {
+          "text": "het potlood",
+          "alternates": [
+            "potlood"
+          ]
+        },
+        "cs": "tužka",
+        "pt": {
+          "text": "o lápis",
+          "alternates": [
+            "lápis"
           ]
         }
       },
@@ -496,6 +616,19 @@
             "banco",
             "la scrivania"
           ]
+        },
+        "nl": {
+          "text": "de schoolbank",
+          "alternates": [
+            "schoolbank"
+          ]
+        },
+        "cs": "psací stůl",
+        "pt": {
+          "text": "a escrivaninha",
+          "alternates": [
+            "escrivaninha"
+          ]
         }
       },
       "image": {
@@ -540,6 +673,19 @@
           "text": "la lavagna",
           "alternates": [
             "lavagna"
+          ]
+        },
+        "nl": {
+          "text": "het bord",
+          "alternates": [
+            "bord"
+          ]
+        },
+        "cs": "deska",
+        "pt": {
+          "text": "o quadro",
+          "alternates": [
+            "quadro"
           ]
         }
       },
@@ -586,6 +732,19 @@
           "alternates": [
             "dizionario"
           ]
+        },
+        "nl": {
+          "text": "het woordenboek",
+          "alternates": [
+            "woordenboek"
+          ]
+        },
+        "cs": "slovník",
+        "pt": {
+          "text": "o dicionário",
+          "alternates": [
+            "dicionário"
+          ]
         }
       },
       "image": {
@@ -631,6 +790,19 @@
           "text": "l'esame",
           "alternates": [
             "esame"
+          ]
+        },
+        "nl": {
+          "text": "het examen",
+          "alternates": [
+            "examen"
+          ]
+        },
+        "cs": "zkouška",
+        "pt": {
+          "text": "a prova",
+          "alternates": [
+            "prova"
           ]
         }
       },
@@ -679,6 +851,19 @@
           "alternates": [
             "errore",
             "lo sbaglio"
+          ]
+        },
+        "nl": {
+          "text": "de fout",
+          "alternates": [
+            "fout"
+          ]
+        },
+        "cs": "chyba",
+        "pt": {
+          "text": "o erro",
+          "alternates": [
+            "erro"
           ]
         }
       },
@@ -732,6 +917,19 @@
           "alternates": [
             "matematica"
           ]
+        },
+        "nl": {
+          "text": "de wiskunde",
+          "alternates": [
+            "wiskunde"
+          ]
+        },
+        "cs": "matika",
+        "pt": {
+          "text": "a matemática",
+          "alternates": [
+            "matemática"
+          ]
         }
       },
       "image": {
@@ -777,6 +975,19 @@
           "alternates": [
             "storia"
           ]
+        },
+        "nl": {
+          "text": "de geschiedenis",
+          "alternates": [
+            "geschiedenis"
+          ]
+        },
+        "cs": "historie",
+        "pt": {
+          "text": "a história",
+          "alternates": [
+            "história"
+          ]
         }
       },
       "image": {
@@ -821,6 +1032,19 @@
         },
         "it": {
           "text": "la geografia",
+          "alternates": [
+            "geografia"
+          ]
+        },
+        "nl": {
+          "text": "de geografie",
+          "alternates": [
+            "geografie"
+          ]
+        },
+        "cs": "zeměpis",
+        "pt": {
+          "text": "a geografia",
           "alternates": [
             "geografia"
           ]
@@ -874,7 +1098,10 @@
           "alternates": [
             "studiare"
           ]
-        }
+        },
+        "nl": "leren",
+        "cs": "učit",
+        "pt": "aprender"
       },
       "image": {
         "path": "images/to-learn.webp",
@@ -899,7 +1126,10 @@
         "de": "lesen",
         "es": "leer",
         "fr": "lire",
-        "it": "leggere"
+        "it": "leggere",
+        "nl": "lezen",
+        "cs": "číst",
+        "pt": "ler"
       },
       "image": {
         "path": "images/to-read.webp",
@@ -924,7 +1154,10 @@
         "de": "schreiben",
         "es": "escribir",
         "fr": "écrire",
-        "it": "scrivere"
+        "it": "scrivere",
+        "nl": "schrijven",
+        "cs": "psát",
+        "pt": "escrever"
       },
       "image": {
         "path": "images/to-write.webp",
@@ -990,6 +1223,19 @@
             "aula",
             "classe"
           ]
+        },
+        "nl": {
+          "text": "de klaslokaal",
+          "alternates": [
+            "klaslokaal"
+          ]
+        },
+        "cs": "třída",
+        "pt": {
+          "text": "a sala de aula",
+          "alternates": [
+            "sala de aula"
+          ]
         }
       },
       "image": {
@@ -1039,6 +1285,19 @@
             "libro di testo",
             "manuale"
           ]
+        },
+        "nl": {
+          "text": "het leerboek",
+          "alternates": [
+            "leerboek"
+          ]
+        },
+        "cs": "učebnice",
+        "pt": {
+          "text": "o livro didático",
+          "alternates": [
+            "livro didático"
+          ]
         }
       },
       "image": {
@@ -1083,6 +1342,19 @@
           "text": "il righello",
           "alternates": [
             "righello"
+          ]
+        },
+        "nl": {
+          "text": "de liniaal",
+          "alternates": [
+            "liniaal"
+          ]
+        },
+        "cs": "pravítko",
+        "pt": {
+          "text": "a régua",
+          "alternates": [
+            "régua"
           ]
         }
       },
@@ -1136,6 +1408,19 @@
           "alternates": [
             "gomma"
           ]
+        },
+        "nl": {
+          "text": "de gum",
+          "alternates": [
+            "gum"
+          ]
+        },
+        "cs": "guma",
+        "pt": {
+          "text": "o borracha",
+          "alternates": [
+            "borracha"
+          ]
         }
       },
       "image": {
@@ -1180,6 +1465,19 @@
           "text": "le forbici",
           "alternates": [
             "forbici"
+          ]
+        },
+        "nl": {
+          "text": "de schaar",
+          "alternates": [
+            "schaar"
+          ]
+        },
+        "cs": "nůžky",
+        "pt": {
+          "text": "a tesoura",
+          "alternates": [
+            "tesoura"
           ]
         }
       },
@@ -1226,6 +1524,19 @@
           "alternates": [
             "carta"
           ]
+        },
+        "nl": {
+          "text": "het papier",
+          "alternates": [
+            "papier"
+          ]
+        },
+        "cs": "papír",
+        "pt": {
+          "text": "o papel",
+          "alternates": [
+            "papel"
+          ]
         }
       },
       "image": {
@@ -1270,6 +1581,19 @@
           "text": "la pagina",
           "alternates": [
             "pagina"
+          ]
+        },
+        "nl": {
+          "text": "de pagina",
+          "alternates": [
+            "pagina"
+          ]
+        },
+        "cs": "strana",
+        "pt": {
+          "text": "a página",
+          "alternates": [
+            "página"
           ]
         }
       },
@@ -1318,6 +1642,19 @@
           "alternates": [
             "frase"
           ]
+        },
+        "nl": {
+          "text": "de zin",
+          "alternates": [
+            "zin"
+          ]
+        },
+        "cs": "věta",
+        "pt": {
+          "text": "a frase",
+          "alternates": [
+            "frase"
+          ]
         }
       },
       "image": {
@@ -1362,6 +1699,19 @@
           "text": "la parola",
           "alternates": [
             "parola"
+          ]
+        },
+        "nl": {
+          "text": "het woord",
+          "alternates": [
+            "woord"
+          ]
+        },
+        "cs": "slovo",
+        "pt": {
+          "text": "a palavra",
+          "alternates": [
+            "palavra"
           ]
         }
       },
@@ -1413,6 +1763,19 @@
           "alternates": [
             "lettera"
           ]
+        },
+        "nl": {
+          "text": "de brief",
+          "alternates": [
+            "brief"
+          ]
+        },
+        "cs": "dopis",
+        "pt": {
+          "text": "a letra",
+          "alternates": [
+            "letra"
+          ]
         }
       },
       "image": {
@@ -1458,6 +1821,19 @@
           "alternates": [
             "domanda"
           ]
+        },
+        "nl": {
+          "text": "de vraag",
+          "alternates": [
+            "vraag"
+          ]
+        },
+        "cs": "otázka",
+        "pt": {
+          "text": "a pergunta",
+          "alternates": [
+            "pergunta"
+          ]
         }
       },
       "image": {
@@ -1502,6 +1878,19 @@
           "text": "la risposta",
           "alternates": [
             "risposta"
+          ]
+        },
+        "nl": {
+          "text": "het antwoord",
+          "alternates": [
+            "antwoord"
+          ]
+        },
+        "cs": "odpověď",
+        "pt": {
+          "text": "a resposta",
+          "alternates": [
+            "resposta"
           ]
         }
       },
@@ -1574,6 +1963,19 @@
             "verifica",
             "test"
           ]
+        },
+        "nl": {
+          "text": "de test",
+          "alternates": [
+            "test"
+          ]
+        },
+        "cs": "zkouška",
+        "pt": {
+          "text": "o teste",
+          "alternates": [
+            "teste"
+          ]
         }
       },
       "image": {
@@ -1630,6 +2032,19 @@
             "ricreazione",
             "intervallo"
           ]
+        },
+        "nl": {
+          "text": "de pauze",
+          "alternates": [
+            "pauze"
+          ]
+        },
+        "cs": "přestávka",
+        "pt": {
+          "text": "a pausa",
+          "alternates": [
+            "pausa"
+          ]
         }
       },
       "image": {
@@ -1675,6 +2090,19 @@
           "alternates": [
             "fisica"
           ]
+        },
+        "nl": {
+          "text": "de natuurkunde",
+          "alternates": [
+            "natuurkunde"
+          ]
+        },
+        "cs": "fyzika",
+        "pt": {
+          "text": "a física",
+          "alternates": [
+            "física"
+          ]
         }
       },
       "image": {
@@ -1717,6 +2145,19 @@
         },
         "it": {
           "text": "la biologia",
+          "alternates": [
+            "biologia"
+          ]
+        },
+        "nl": {
+          "text": "de biologie",
+          "alternates": [
+            "biologie"
+          ]
+        },
+        "cs": "biologie",
+        "pt": {
+          "text": "a biologia",
           "alternates": [
             "biologia"
           ]
@@ -1784,7 +2225,10 @@
         "de": "wiederholen",
         "es": "repetir",
         "fr": "répéter",
-        "it": "ripetere"
+        "it": "ripetere",
+        "nl": "herhalen",
+        "cs": "opakovat",
+        "pt": "repetir"
       },
       "image": {
         "path": "images/to-repeat.webp",
@@ -1853,7 +2297,10 @@
         },
         "es": "contar",
         "fr": "compter",
-        "it": "contare"
+        "it": "contare",
+        "nl": "tellen",
+        "cs": "počítat",
+        "pt": "contar"
       },
       "image": {
         "path": "images/to-count.webp",

@@ -43,6 +43,19 @@
           "alternates": [
             "relazione"
           ]
+        },
+        "nl": {
+          "text": "de relatie",
+          "alternates": [
+            "relatie"
+          ]
+        },
+        "cs": "vztah",
+        "pt": {
+          "text": "a relação",
+          "alternates": [
+            "relação"
+          ]
         }
       },
       "image": {
@@ -87,6 +100,19 @@
           "text": "l'amicizia",
           "alternates": [
             "amicizia"
+          ]
+        },
+        "nl": {
+          "text": "de vriendschap",
+          "alternates": [
+            "vriendschap"
+          ]
+        },
+        "cs": "přátelství",
+        "pt": {
+          "text": "a amizade",
+          "alternates": [
+            "amizade"
           ]
         }
       },
@@ -156,6 +182,19 @@
             "l'amica",
             "amica"
           ]
+        },
+        "nl": {
+          "text": "de vriend",
+          "alternates": [
+            "vriend"
+          ]
+        },
+        "cs": "přítel",
+        "pt": {
+          "text": "o amigo",
+          "alternates": [
+            "amigo"
+          ]
         }
       },
       "image": {
@@ -200,6 +239,19 @@
           "text": "il conoscente",
           "alternates": [
             "conoscente"
+          ]
+        },
+        "nl": {
+          "text": "de kennis",
+          "alternates": [
+            "kennis"
+          ]
+        },
+        "cs": "známý",
+        "pt": {
+          "text": "o conhecido",
+          "alternates": [
+            "conhecido"
           ]
         }
       },
@@ -249,6 +301,19 @@
           "alternates": [
             "vicino"
           ]
+        },
+        "nl": {
+          "text": "de buurman",
+          "alternates": [
+            "buurman"
+          ]
+        },
+        "cs": "soused",
+        "pt": {
+          "text": "o vizinho",
+          "alternates": [
+            "vizinho"
+          ]
         }
       },
       "image": {
@@ -294,6 +359,19 @@
           "alternates": [
             "partner",
             "il compagno"
+          ]
+        },
+        "nl": {
+          "text": "de partner",
+          "alternates": [
+            "partner"
+          ]
+        },
+        "cs": "partner",
+        "pt": {
+          "text": "o parceiro",
+          "alternates": [
+            "parceiro"
           ]
         }
       },
@@ -344,6 +422,19 @@
           "alternates": [
             "ragazzo"
           ]
+        },
+        "nl": {
+          "text": "de vriend",
+          "alternates": [
+            "vriend"
+          ]
+        },
+        "cs": "přítel",
+        "pt": {
+          "text": "o namorado",
+          "alternates": [
+            "namorado"
+          ]
         }
       },
       "image": {
@@ -392,6 +483,19 @@
           "text": "la ragazza",
           "alternates": [
             "ragazza"
+          ]
+        },
+        "nl": {
+          "text": "de vriendin",
+          "alternates": [
+            "vriendin"
+          ]
+        },
+        "cs": "přítelkyně",
+        "pt": {
+          "text": "a namorada",
+          "alternates": [
+            "namorada"
           ]
         }
       },
@@ -445,6 +549,19 @@
             "le nozze",
             "nozze"
           ]
+        },
+        "nl": {
+          "text": "de bruiloft",
+          "alternates": [
+            "bruiloft"
+          ]
+        },
+        "cs": "svatba",
+        "pt": {
+          "text": "o casamento",
+          "alternates": [
+            "casamento"
+          ]
         }
       },
       "image": {
@@ -490,6 +607,19 @@
           "alternates": [
             "matrimonio"
           ]
+        },
+        "nl": {
+          "text": "het huwelijk",
+          "alternates": [
+            "huwelijk"
+          ]
+        },
+        "cs": "manželství",
+        "pt": {
+          "text": "o casamento",
+          "alternates": [
+            "casamento"
+          ]
         }
       },
       "image": {
@@ -534,6 +664,19 @@
           "text": "il divorzio",
           "alternates": [
             "divorzio"
+          ]
+        },
+        "nl": {
+          "text": "de echtscheiding",
+          "alternates": [
+            "echtscheiding"
+          ]
+        },
+        "cs": "rozvod",
+        "pt": {
+          "text": "o divórcio",
+          "alternates": [
+            "divórcio"
           ]
         }
       },
@@ -595,6 +738,19 @@
             "lite",
             "la discussione"
           ]
+        },
+        "nl": {
+          "text": "het argument",
+          "alternates": [
+            "argument"
+          ]
+        },
+        "cs": "argument",
+        "pt": {
+          "text": "o argumento",
+          "alternates": [
+            "argumento"
+          ]
         }
       },
       "image": {
@@ -639,6 +795,19 @@
           "text": "la fiducia",
           "alternates": [
             "fiducia"
+          ]
+        },
+        "nl": {
+          "text": "het vertrouwen",
+          "alternates": [
+            "vertrouwen"
+          ]
+        },
+        "cs": "důvěra",
+        "pt": {
+          "text": "a confiança",
+          "alternates": [
+            "confiança"
           ]
         }
       },
@@ -695,7 +864,10 @@
           "alternates": [
             "conoscere"
           ]
-        }
+        },
+        "nl": "ontmoeten",
+        "cs": "potkávat",
+        "pt": "encontrar-se"
       },
       "image": {
         "path": "images/to-meet.webp",
@@ -735,7 +907,10 @@
         "de": "heiraten",
         "es": "casarse",
         "fr": "se marier",
-        "it": "sposarsi"
+        "it": "sposarsi",
+        "nl": "trouwen",
+        "cs": "oženit se",
+        "pt": "casar-se"
       },
       "examples": [
         {
@@ -748,7 +923,10 @@
             "de": "Sie haben letzten Sommer geheiratet.",
             "es": "Se casaron el verano pasado.",
             "fr": "Ils se sont mariés l'été dernier.",
-            "it": "Si sono sposati l'estate scorsa."
+            "it": "Si sono sposati l'estate scorsa.",
+            "nl": "Ze trouwden afgelopen zomer.",
+            "cs": "Vzali se loni v létě.",
+            "pt": "Eles se casaram no verão passado."
           }
         }
       ],
@@ -801,7 +979,10 @@
         "de": "sich verlieben",
         "es": "enamorarse",
         "fr": "tomber amoureux",
-        "it": "innamorarsi"
+        "it": "innamorarsi",
+        "nl": "verliefd worden",
+        "cs": "zamilovat",
+        "pt": "se apaixonar"
       },
       "image": {
         "path": "images/to-fall-in-love.webp",
@@ -869,7 +1050,10 @@
           "alternates": [
             "rompere"
           ]
-        }
+        },
+        "nl": "uit elkaar gaan",
+        "cs": "rozejít se",
+        "pt": "terminar"
       },
       "image": {
         "path": "images/to-break-up.webp",
@@ -902,7 +1086,10 @@
         "de": "sich verstehen",
         "es": "llevarse bien",
         "fr": "s'entendre",
-        "it": "andare d'accordo"
+        "it": "andare d'accordo",
+        "nl": "overweg kunnen",
+        "cs": "nastoupit",
+        "pt": "dar-se bem"
       },
       "image": {
         "path": "images/to-get-on.webp",
@@ -952,7 +1139,10 @@
           "alternates": [
             "discutere"
           ]
-        }
+        },
+        "nl": "ruziën",
+        "cs": "argumentovat",
+        "pt": "argumentar"
       },
       "image": {
         "path": "images/to-argue.webp",
@@ -1021,7 +1211,10 @@
           "alternates": [
             "chiedere scusa"
           ]
-        }
+        },
+        "nl": "zich verontschuldigen",
+        "cs": "omlouvat",
+        "pt": "pedir desculpas"
       },
       "image": {
         "path": "images/to-apologise.webp",
@@ -1090,7 +1283,10 @@
         },
         "es": "perdonar",
         "fr": "pardonner",
-        "it": "perdonare"
+        "it": "perdonare",
+        "nl": "vergeven",
+        "cs": "odpouštět",
+        "pt": "perdoar"
       },
       "image": {
         "path": "images/to-forgive.webp",
@@ -1115,7 +1311,10 @@
         "de": "vertrauen",
         "es": "confiar",
         "fr": "faire confiance",
-        "it": "fidarsi"
+        "it": "fidarsi",
+        "nl": "vertrouwen",
+        "cs": "důvěřovat",
+        "pt": "confiar"
       },
       "image": {
         "path": "images/to-trust.webp",
@@ -1166,7 +1365,10 @@
         "de": "unterstützen",
         "es": "apoyar",
         "fr": "soutenir",
-        "it": "sostenere"
+        "it": "sostenere",
+        "nl": "ondersteunen",
+        "cs": "podpírat",
+        "pt": "apoiar"
       },
       "image": {
         "path": "images/to-support.webp",
@@ -1210,6 +1412,19 @@
           "text": "la coppia",
           "alternates": [
             "coppia"
+          ]
+        },
+        "nl": {
+          "text": "het stel",
+          "alternates": [
+            "stel"
+          ]
+        },
+        "cs": "pár",
+        "pt": {
+          "text": "o casal",
+          "alternates": [
+            "casal"
           ]
         }
       },
@@ -1258,6 +1473,19 @@
           "alternates": [
             "appuntamento"
           ]
+        },
+        "nl": {
+          "text": "de dadel",
+          "alternates": [
+            "dadel"
+          ]
+        },
+        "cs": "datum",
+        "pt": {
+          "text": "a data",
+          "alternates": [
+            "data"
+          ]
         }
       },
       "image": {
@@ -1302,6 +1530,19 @@
           "text": "il bacio",
           "alternates": [
             "bacio"
+          ]
+        },
+        "nl": {
+          "text": "de kus",
+          "alternates": [
+            "kus"
+          ]
+        },
+        "cs": "polibek",
+        "pt": {
+          "text": "o beijo",
+          "alternates": [
+            "beijo"
           ]
         }
       },
@@ -1360,6 +1601,19 @@
           "alternates": [
             "abbraccio"
           ]
+        },
+        "nl": {
+          "text": "de knuffel",
+          "alternates": [
+            "knuffel"
+          ]
+        },
+        "cs": "objetí",
+        "pt": {
+          "text": "o abraço",
+          "alternates": [
+            "abraço"
+          ]
         }
       },
       "image": {
@@ -1406,6 +1660,19 @@
           "text": "il rispetto",
           "alternates": [
             "rispetto"
+          ]
+        },
+        "nl": {
+          "text": "het respect",
+          "alternates": [
+            "respect"
+          ]
+        },
+        "cs": "respekt",
+        "pt": {
+          "text": "o respeito",
+          "alternates": [
+            "respeito"
           ]
         }
       },
@@ -1467,6 +1734,19 @@
           "alternates": [
             "segreto"
           ]
+        },
+        "nl": {
+          "text": "het geheim",
+          "alternates": [
+            "geheim"
+          ]
+        },
+        "cs": "tajemství",
+        "pt": {
+          "text": "o segredo",
+          "alternates": [
+            "segredo"
+          ]
         }
       },
       "image": {
@@ -1514,6 +1794,19 @@
           "alternates": [
             "consiglio"
           ]
+        },
+        "nl": {
+          "text": "het advies",
+          "alternates": [
+            "advies"
+          ]
+        },
+        "cs": "rada",
+        "pt": {
+          "text": "o conselho",
+          "alternates": [
+            "conselho"
+          ]
         }
       },
       "image": {
@@ -1559,6 +1852,19 @@
           "alternates": [
             "solitudine"
           ]
+        },
+        "nl": {
+          "text": "de eenzaamheid",
+          "alternates": [
+            "eenzaamheid"
+          ]
+        },
+        "cs": "osamělost",
+        "pt": {
+          "text": "a solidão",
+          "alternates": [
+            "solidão"
+          ]
         }
       },
       "image": {
@@ -1603,6 +1909,19 @@
           "text": "l'ospite",
           "alternates": [
             "ospite"
+          ]
+        },
+        "nl": {
+          "text": "de gast",
+          "alternates": [
+            "gast"
+          ]
+        },
+        "cs": "host",
+        "pt": {
+          "text": "o convidado",
+          "alternates": [
+            "convidado"
           ]
         }
       },
@@ -1673,7 +1992,10 @@
             "câliner"
           ]
         },
-        "it": "abbracciare"
+        "it": "abbracciare",
+        "nl": "knuffelen",
+        "cs": "obejmout",
+        "pt": "abraçar"
       },
       "image": {
         "path": "images/to-hug.webp",
@@ -1737,7 +2059,10 @@
         "de": "küssen",
         "es": "besar",
         "fr": "embrasser",
-        "it": "baciare"
+        "it": "baciare",
+        "nl": "kussen",
+        "cs": "líbat",
+        "pt": "beijar"
       },
       "image": {
         "path": "images/to-kiss.webp",
@@ -1790,7 +2115,10 @@
           "alternates": [
             "sentire la mancanza di"
           ]
-        }
+        },
+        "nl": "missen",
+        "cs": "postrádat",
+        "pt": "sentir falta de alguém"
       },
       "image": {
         "path": "images/to-miss-someone.webp",
@@ -1854,7 +2182,10 @@
         "de": "einladen",
         "es": "invitar",
         "fr": "inviter",
-        "it": "invitare"
+        "it": "invitare",
+        "nl": "uitnodigen",
+        "cs": "pozvat",
+        "pt": "convidar"
       },
       "image": {
         "path": "images/to-invite.webp",
@@ -1918,7 +2249,10 @@
         "de": "versprechen",
         "es": "prometer",
         "fr": "promettre",
-        "it": "promettere"
+        "it": "promettere",
+        "nl": "beloven",
+        "cs": "slibovat",
+        "pt": "prometer"
       },
       "image": {
         "path": "images/to-promise.webp",
@@ -1948,7 +2282,10 @@
         },
         "es": "respetar",
         "fr": "respecter",
-        "it": "rispettare"
+        "it": "rispettare",
+        "nl": "respecteren",
+        "cs": "respektovat",
+        "pt": "respeitar"
       },
       "image": {
         "path": "images/to-respect.webp",
@@ -2012,7 +2349,10 @@
         "de": "teilen",
         "es": "compartir",
         "fr": "partager",
-        "it": "condividere"
+        "it": "condividere",
+        "nl": "delen",
+        "cs": "sdílet",
+        "pt": "compartilhar"
       },
       "image": {
         "path": "images/to-share.webp",
@@ -2042,7 +2382,10 @@
           ]
         },
         "fr": "flirter",
-        "it": "flirtare"
+        "it": "flirtare",
+        "nl": "flirten",
+        "cs": "flirtovat",
+        "pt": "flertar"
       },
       "image": {
         "path": "images/to-flirt.webp",
@@ -2072,7 +2415,10 @@
           ]
         },
         "fr": "fiancé",
-        "it": "fidanzato"
+        "it": "fidanzato",
+        "nl": "verloofd",
+        "cs": "zasnoubená",
+        "pt": "noivo"
       },
       "image": {
         "path": "images/engaged.webp",
@@ -2097,7 +2443,10 @@
         "de": "geschieden",
         "es": "divorciado",
         "fr": "divorcé",
-        "it": "divorziato"
+        "it": "divorziato",
+        "nl": "gescheiden",
+        "cs": "rozvedený",
+        "pt": "divorciado"
       },
       "image": {
         "path": "images/divorced.webp",
@@ -2132,7 +2481,10 @@
           "alternates": [
             "stretto"
           ]
-        }
+        },
+        "nl": "dichtbij",
+        "cs": "blízký",
+        "pt": "fechar"
       },
       "image": {
         "path": "images/close-adjective.webp",

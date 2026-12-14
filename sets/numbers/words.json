@@ -18,7 +18,10 @@
         "de": "null",
         "es": "cero",
         "fr": "zéro",
-        "it": "zero"
+        "it": "zero",
+        "nl": "nul",
+        "cs": "nula",
+        "pt": "zero"
       },
       "image": {
         "path": "images/zero.webp",
@@ -48,7 +51,10 @@
         },
         "es": "uno",
         "fr": "un",
-        "it": "uno"
+        "it": "uno",
+        "nl": "één",
+        "cs": "jeden",
+        "pt": "um"
       },
       "image": {
         "path": "images/one.webp",
@@ -73,7 +79,10 @@
         "de": "zwei",
         "es": "dos",
         "fr": "deux",
-        "it": "due"
+        "it": "due",
+        "nl": "twee",
+        "cs": "dva",
+        "pt": "dois"
       },
       "image": {
         "path": "images/two.webp",
@@ -98,7 +107,10 @@
         "de": "drei",
         "es": "tres",
         "fr": "trois",
-        "it": "tre"
+        "it": "tre",
+        "nl": "drie",
+        "cs": "tři",
+        "pt": "três"
       },
       "image": {
         "path": "images/three.webp",
@@ -123,7 +135,10 @@
         "de": "vier",
         "es": "cuatro",
         "fr": "quatre",
-        "it": "quattro"
+        "it": "quattro",
+        "nl": "vier",
+        "cs": "čtyři",
+        "pt": "quatro"
       },
       "image": {
         "path": "images/four.webp",
@@ -148,7 +163,10 @@
         "de": "fünf",
         "es": "cinco",
         "fr": "cinq",
-        "it": "cinque"
+        "it": "cinque",
+        "nl": "vijf",
+        "cs": "pět",
+        "pt": "cinco"
       },
       "image": {
         "path": "images/five.webp",
@@ -173,7 +191,10 @@
         "de": "sechs",
         "es": "seis",
         "fr": "six",
-        "it": "sei"
+        "it": "sei",
+        "nl": "zes",
+        "cs": "šest",
+        "pt": "seis"
       },
       "image": {
         "path": "images/six.webp",
@@ -198,7 +219,10 @@
         "de": "sieben",
         "es": "siete",
         "fr": "sept",
-        "it": "sette"
+        "it": "sette",
+        "nl": "zeven",
+        "cs": "sedm",
+        "pt": "sete"
       },
       "image": {
         "path": "images/seven.webp",
@@ -223,7 +247,10 @@
         "de": "acht",
         "es": "ocho",
         "fr": "huit",
-        "it": "otto"
+        "it": "otto",
+        "nl": "acht",
+        "cs": "osm",
+        "pt": "oito"
       },
       "image": {
         "path": "images/eight.webp",
@@ -248,7 +275,10 @@
         "de": "neun",
         "es": "nueve",
         "fr": "neuf",
-        "it": "nove"
+        "it": "nove",
+        "nl": "negen",
+        "cs": "devět",
+        "pt": "nove"
       },
       "image": {
         "path": "images/nine.webp",
@@ -273,7 +303,10 @@
         "de": "zehn",
         "es": "diez",
         "fr": "dix",
-        "it": "dieci"
+        "it": "dieci",
+        "nl": "tien",
+        "cs": "deset",
+        "pt": "dez"
       },
       "image": {
         "path": "images/ten.webp",
@@ -298,7 +331,10 @@
         "de": "elf",
         "es": "once",
         "fr": "onze",
-        "it": "undici"
+        "it": "undici",
+        "nl": "elf",
+        "cs": "jedenáct",
+        "pt": "onze"
       },
       "image": {
         "path": "images/eleven.webp",
@@ -323,7 +359,10 @@
         "de": "zwölf",
         "es": "doce",
         "fr": "douze",
-        "it": "dodici"
+        "it": "dodici",
+        "nl": "twaalf",
+        "cs": "dvanáct",
+        "pt": "doze"
       },
       "image": {
         "path": "images/twelve.webp",
@@ -348,7 +387,10 @@
         "de": "fünfzehn",
         "es": "quince",
         "fr": "quinze",
-        "it": "quindici"
+        "it": "quindici",
+        "nl": "vijftien",
+        "cs": "patnáct",
+        "pt": "quinze"
       },
       "image": {
         "path": "images/fifteen.webp",
@@ -373,7 +415,10 @@
         "de": "zwanzig",
         "es": "veinte",
         "fr": "vingt",
-        "it": "venti"
+        "it": "venti",
+        "nl": "twintig",
+        "cs": "dvacet",
+        "pt": "vinte"
       },
       "image": {
         "path": "images/twenty.webp",
@@ -398,7 +443,10 @@
         "de": "dreißig",
         "es": "treinta",
         "fr": "trente",
-        "it": "trenta"
+        "it": "trenta",
+        "nl": "dertig",
+        "cs": "třicet",
+        "pt": "trinta"
       },
       "image": {
         "path": "images/thirty.webp",
@@ -423,7 +471,10 @@
         "de": "vierzig",
         "es": "cuarenta",
         "fr": "quarante",
-        "it": "quaranta"
+        "it": "quaranta",
+        "nl": "veertig",
+        "cs": "čtyřicet",
+        "pt": "quarenta"
       },
       "image": {
         "path": "images/forty.webp",
@@ -448,7 +499,10 @@
         "de": "fünfzig",
         "es": "cincuenta",
         "fr": "cinquante",
-        "it": "cinquanta"
+        "it": "cinquanta",
+        "nl": "vijftig",
+        "cs": "padesát",
+        "pt": "cinquenta"
       },
       "image": {
         "path": "images/fifty.webp",
@@ -481,7 +535,10 @@
         },
         "es": "cien",
         "fr": "cent",
-        "it": "cento"
+        "it": "cento",
+        "nl": "honderd",
+        "cs": "sto",
+        "pt": "cem"
       },
       "examples": [
         {
@@ -494,7 +551,10 @@
             "de": "Ich habe hundert Fotos von der Reise.",
             "es": "Tengo cien fotos del viaje.",
             "fr": "J'ai cent photos du voyage.",
-            "it": "Ho cento foto del viaggio."
+            "it": "Ho cento foto del viaggio.",
+            "nl": "Ik heb honderd foto's van de reis.",
+            "cs": "Mám z výletu sto fotek.",
+            "pt": "Tenho cem fotos da viagem."
           }
         }
       ],
@@ -529,7 +589,10 @@
         },
         "es": "mil",
         "fr": "mille",
-        "it": "mille"
+        "it": "mille",
+        "nl": "duizend",
+        "cs": "tisíc",
+        "pt": "mil"
       },
       "image": {
         "path": "images/a-thousand.webp",
@@ -554,7 +617,10 @@
         "de": "dreizehn",
         "es": "trece",
         "fr": "treize",
-        "it": "tredici"
+        "it": "tredici",
+        "nl": "dertien",
+        "cs": "třináct",
+        "pt": "treze"
       },
       "image": {
         "path": "images/thirteen.webp",
@@ -579,7 +645,10 @@
         "de": "vierzehn",
         "es": "catorce",
         "fr": "quatorze",
-        "it": "quattordici"
+        "it": "quattordici",
+        "nl": "veertien",
+        "cs": "čtrnáct",
+        "pt": "catorze"
       },
       "image": {
         "path": "images/fourteen.webp",
@@ -604,7 +673,10 @@
         "de": "sechzehn",
         "es": "dieciséis",
         "fr": "seize",
-        "it": "sedici"
+        "it": "sedici",
+        "nl": "zestien",
+        "cs": "šestnáct",
+        "pt": "dezesseis"
       },
       "image": {
         "path": "images/sixteen.webp",
@@ -629,7 +701,10 @@
         "de": "siebzehn",
         "es": "diecisiete",
         "fr": "dix-sept",
-        "it": "diciassette"
+        "it": "diciassette",
+        "nl": "zeventien",
+        "cs": "sedmnáct",
+        "pt": "dezessete"
       },
       "image": {
         "path": "images/seventeen.webp",
@@ -654,7 +729,10 @@
         "de": "achtzehn",
         "es": "dieciocho",
         "fr": "dix-huit",
-        "it": "diciotto"
+        "it": "diciotto",
+        "nl": "achttien",
+        "cs": "osmnáct",
+        "pt": "dezoito"
       },
       "image": {
         "path": "images/eighteen.webp",
@@ -679,7 +757,10 @@
         "de": "neunzehn",
         "es": "diecinueve",
         "fr": "dix-neuf",
-        "it": "diciannove"
+        "it": "diciannove",
+        "nl": "negentien",
+        "cs": "devatenáct",
+        "pt": "dezenove"
       },
       "image": {
         "path": "images/nineteen.webp",
@@ -704,7 +785,10 @@
         "de": "sechzig",
         "es": "sesenta",
         "fr": "soixante",
-        "it": "sessanta"
+        "it": "sessanta",
+        "nl": "zestig",
+        "cs": "šedesát",
+        "pt": "sessenta"
       },
       "image": {
         "path": "images/sixty.webp",
@@ -734,7 +818,10 @@
             "septante"
           ]
         },
-        "it": "settanta"
+        "it": "settanta",
+        "nl": "zeventig",
+        "cs": "sedmdesát",
+        "pt": "setenta"
       },
       "image": {
         "path": "images/seventy.webp",
@@ -764,7 +851,10 @@
             "huitante"
           ]
         },
-        "it": "ottanta"
+        "it": "ottanta",
+        "nl": "tachtig",
+        "cs": "osmdesát",
+        "pt": "oitenta"
       },
       "image": {
         "path": "images/eighty.webp",
@@ -794,7 +884,10 @@
             "nonante"
           ]
         },
-        "it": "novanta"
+        "it": "novanta",
+        "nl": "negentig",
+        "cs": "devadesát",
+        "pt": "noventa"
       },
       "image": {
         "path": "images/ninety.webp",
@@ -819,7 +912,10 @@
         "de": "erste",
         "es": "primero",
         "fr": "premier",
-        "it": "primo"
+        "it": "primo",
+        "nl": "eerst",
+        "cs": "první",
+        "pt": "primeiro"
       },
       "image": {
         "path": "images/first-numeral.webp",
@@ -849,7 +945,10 @@
             "second"
           ]
         },
-        "it": "secondo"
+        "it": "secondo",
+        "nl": "de seconde",
+        "cs": "druhý",
+        "pt": "segundo"
       },
       "image": {
         "path": "images/second-numeral.webp",
@@ -874,7 +973,10 @@
         "de": "dritte",
         "es": "tercero",
         "fr": "troisième",
-        "it": "terzo"
+        "it": "terzo",
+        "nl": "derde",
+        "cs": "třetí",
+        "pt": "terceiro"
       },
       "image": {
         "path": "images/third-numeral.webp",
@@ -899,7 +1001,10 @@
         "de": "vierte",
         "es": "cuarto",
         "fr": "quatrième",
-        "it": "quarto"
+        "it": "quarto",
+        "nl": "vierde",
+        "cs": "čtvrtý",
+        "pt": "quarto"
       },
       "image": {
         "path": "images/fourth-numeral.webp",
@@ -924,7 +1029,10 @@
         "de": "fünfte",
         "es": "quinto",
         "fr": "cinquième",
-        "it": "quinto"
+        "it": "quinto",
+        "nl": "vijfde",
+        "cs": "pátý",
+        "pt": "quinto"
       },
       "image": {
         "path": "images/fifth.webp",
@@ -949,7 +1057,10 @@
         "de": "die Hälfte",
         "es": "la mitad",
         "fr": "la moitié",
-        "it": "la metà"
+        "it": "la metà",
+        "nl": "half",
+        "cs": "polovina",
+        "pt": "metade"
       },
       "image": {
         "path": "images/half-numeral.webp",
@@ -977,7 +1088,10 @@
         "de": "eine Million",
         "es": "un millón",
         "fr": "un million",
-        "it": "un milione"
+        "it": "un milione",
+        "nl": "een miljoen",
+        "cs": "milión",
+        "pt": "um milhão"
       },
       "image": {
         "path": "images/a-million.webp",
@@ -1032,6 +1146,19 @@
           "alternates": [
             "numero"
           ]
+        },
+        "nl": {
+          "text": "het getal",
+          "alternates": [
+            "getal"
+          ]
+        },
+        "cs": "číslo",
+        "pt": {
+          "text": "o número",
+          "alternates": [
+            "número"
+          ]
         }
       },
       "image": {
@@ -1076,6 +1203,19 @@
           "text": "la dozzina",
           "alternates": [
             "dozzina"
+          ]
+        },
+        "nl": {
+          "text": "het dozijn",
+          "alternates": [
+            "dozijn"
+          ]
+        },
+        "cs": "tucet",
+        "pt": {
+          "text": "a dúzia",
+          "alternates": [
+            "dúzia"
           ]
         }
       },

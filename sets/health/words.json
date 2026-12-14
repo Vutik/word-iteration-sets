@@ -33,6 +33,19 @@
           "alternates": [
             "salute"
           ]
+        },
+        "nl": {
+          "text": "de gezondheid",
+          "alternates": [
+            "gezondheid"
+          ]
+        },
+        "cs": "zdraví",
+        "pt": {
+          "text": "a saúde",
+          "alternates": [
+            "saúde"
+          ]
         }
       },
       "image": {
@@ -77,6 +90,19 @@
           "text": "la malattia",
           "alternates": [
             "malattia"
+          ]
+        },
+        "nl": {
+          "text": "de ziekte",
+          "alternates": [
+            "ziekte"
+          ]
+        },
+        "cs": "nemoc",
+        "pt": {
+          "text": "a doença",
+          "alternates": [
+            "doença"
           ]
         }
       },
@@ -123,6 +149,19 @@
           "alternates": [
             "dolore"
           ]
+        },
+        "nl": {
+          "text": "de pijn",
+          "alternates": [
+            "pijn"
+          ]
+        },
+        "cs": "bolest",
+        "pt": {
+          "text": "a dor",
+          "alternates": [
+            "dor"
+          ]
         }
       },
       "image": {
@@ -167,6 +206,19 @@
           "text": "il mal di testa",
           "alternates": [
             "mal di testa"
+          ]
+        },
+        "nl": {
+          "text": "de hoofdpijn",
+          "alternates": [
+            "hoofdpijn"
+          ]
+        },
+        "cs": "bolest hlavy",
+        "pt": {
+          "text": "a dor de cabeça",
+          "alternates": [
+            "dor de cabeça"
           ]
         }
       },
@@ -213,6 +265,19 @@
           "alternates": [
             "raffreddore"
           ]
+        },
+        "nl": {
+          "text": "de verkoudheid",
+          "alternates": [
+            "verkoudheid"
+          ]
+        },
+        "cs": "nachlazení",
+        "pt": {
+          "text": "o resfriado",
+          "alternates": [
+            "resfriado"
+          ]
         }
       },
       "image": {
@@ -258,7 +323,15 @@
           "alternates": [
             "influenza"
           ]
-        }
+        },
+        "nl": {
+          "text": "de griep",
+          "alternates": [
+            "griep"
+          ]
+        },
+        "cs": "chřipka",
+        "pt": "gripe"
       },
       "image": {
         "path": "images/flu.webp",
@@ -316,6 +389,19 @@
           "alternates": [
             "febbre"
           ]
+        },
+        "nl": {
+          "text": "de koorts",
+          "alternates": [
+            "koorts"
+          ]
+        },
+        "cs": "horečka",
+        "pt": {
+          "text": "a febre",
+          "alternates": [
+            "febre"
+          ]
         }
       },
       "image": {
@@ -358,6 +444,19 @@
         },
         "it": {
           "text": "la tosse",
+          "alternates": [
+            "tosse"
+          ]
+        },
+        "nl": {
+          "text": "de hoest",
+          "alternates": [
+            "hoest"
+          ]
+        },
+        "cs": "kašel",
+        "pt": {
+          "text": "a tosse",
           "alternates": [
             "tosse"
           ]
@@ -417,6 +516,19 @@
             "medicina",
             "la medicina"
           ]
+        },
+        "nl": {
+          "text": "het medicijn",
+          "alternates": [
+            "medicijn"
+          ]
+        },
+        "cs": "lékařství",
+        "pt": {
+          "text": "o remédio",
+          "alternates": [
+            "remédio"
+          ]
         }
       },
       "image": {
@@ -469,6 +581,19 @@
             "compressa",
             "la compressa"
           ]
+        },
+        "nl": {
+          "text": "de pil",
+          "alternates": [
+            "pil"
+          ]
+        },
+        "cs": "pilulka",
+        "pt": {
+          "text": "a pílula",
+          "alternates": [
+            "pílula"
+          ]
         }
       },
       "image": {
@@ -517,6 +642,19 @@
           "alternates": [
             "farmacia"
           ]
+        },
+        "nl": {
+          "text": "de apotheek",
+          "alternates": [
+            "apotheek"
+          ]
+        },
+        "cs": "farmacie",
+        "pt": {
+          "text": "a farmácia",
+          "alternates": [
+            "farmácia"
+          ]
         }
       },
       "image": {
@@ -561,6 +699,19 @@
           "text": "l'ospedale",
           "alternates": [
             "ospedale"
+          ]
+        },
+        "nl": {
+          "text": "het ziekenhuis",
+          "alternates": [
+            "ziekenhuis"
+          ]
+        },
+        "cs": "nemocnice",
+        "pt": {
+          "text": "o hospital",
+          "alternates": [
+            "hospital"
           ]
         }
       },
@@ -617,6 +768,19 @@
           "alternates": [
             "appuntamento"
           ]
+        },
+        "nl": {
+          "text": "de afspraak",
+          "alternates": [
+            "afspraak"
+          ]
+        },
+        "cs": "schůzka",
+        "pt": {
+          "text": "a consulta",
+          "alternates": [
+            "consulta"
+          ]
         }
       },
       "examples": [
@@ -630,7 +794,10 @@
             "de": "Ich möchte einen Termin beim Arzt vereinbaren.",
             "es": "Quisiera pedir cita con el médico.",
             "fr": "Je voudrais prendre rendez-vous chez le médecin.",
-            "it": "Vorrei prendere un appuntamento dal medico."
+            "it": "Vorrei prendere un appuntamento dal medico.",
+            "nl": "Ik wil graag een afspraak maken bij de dokter.",
+            "cs": "Chtěl bych se objednat k lékaři.",
+            "pt": "Eu gostaria de marcar uma consulta com o médico."
           }
         }
       ],
@@ -677,6 +844,19 @@
           "alternates": [
             "ricetta"
           ]
+        },
+        "nl": {
+          "text": "het recept",
+          "alternates": [
+            "recept"
+          ]
+        },
+        "cs": "předpis",
+        "pt": {
+          "text": "a receita",
+          "alternates": [
+            "receita"
+          ]
         }
       },
       "image": {
@@ -705,7 +885,10 @@
         "de": "krank",
         "es": "enfermo",
         "fr": "malade",
-        "it": "malato"
+        "it": "malato",
+        "nl": "ziek",
+        "cs": "nemocný",
+        "pt": "doente"
       },
       "image": {
         "path": "images/ill.webp",
@@ -735,7 +918,10 @@
           ]
         },
         "fr": "en bonne santé",
-        "it": "sano"
+        "it": "sano",
+        "nl": "gezond",
+        "cs": "zdravý",
+        "pt": "saudável"
       },
       "image": {
         "path": "images/healthy.webp",
@@ -775,7 +961,10 @@
           "alternates": [
             "fare male"
           ]
-        }
+        },
+        "nl": "pijn doen",
+        "cs": "bolet",
+        "pt": "doer"
       },
       "image": {
         "path": "images/to-hurt.webp",
@@ -805,7 +994,10 @@
         "de": "sich fühlen",
         "es": "sentirse",
         "fr": "se sentir",
-        "it": "sentirsi"
+        "it": "sentirsi",
+        "nl": "voelen",
+        "cs": "cítit",
+        "pt": "sentir"
       },
       "image": {
         "path": "images/to-feel.webp",
@@ -835,7 +1027,10 @@
           "alternates": [
             "riposare"
           ]
-        }
+        },
+        "nl": "rusten",
+        "cs": "odpočívat",
+        "pt": "descansar"
       },
       "image": {
         "path": "images/to-rest.webp",
@@ -914,7 +1109,10 @@
             "se rétablir"
           ]
         },
-        "it": "guarire"
+        "it": "guarire",
+        "nl": "herstellen",
+        "cs": "zotavit",
+        "pt": "recuperar"
       },
       "image": {
         "path": "images/to-recover.webp",
@@ -958,6 +1156,14 @@
           "text": "il paziente",
           "alternates": [
             "paziente"
+          ]
+        },
+        "nl": "geduldig",
+        "cs": "pacient",
+        "pt": {
+          "text": "o paciente",
+          "alternates": [
+            "paciente"
           ]
         }
       },
@@ -1021,6 +1227,19 @@
           "alternates": [
             "ambulanza"
           ]
+        },
+        "nl": {
+          "text": "de ambulance",
+          "alternates": [
+            "ambulance"
+          ]
+        },
+        "cs": "sanitka",
+        "pt": {
+          "text": "a ambulância",
+          "alternates": [
+            "ambulância"
+          ]
         }
       },
       "image": {
@@ -1073,6 +1292,19 @@
             "infortunio",
             "lesione"
           ]
+        },
+        "nl": {
+          "text": "de blessure",
+          "alternates": [
+            "blessure"
+          ]
+        },
+        "cs": "zranění",
+        "pt": {
+          "text": "a lesão",
+          "alternates": [
+            "lesão"
+          ]
         }
       },
       "image": {
@@ -1120,6 +1352,19 @@
           "alternates": [
             "ferita"
           ]
+        },
+        "nl": {
+          "text": "de wond",
+          "alternates": [
+            "wond"
+          ]
+        },
+        "cs": "rána",
+        "pt": {
+          "text": "a ferida",
+          "alternates": [
+            "ferida"
+          ]
         }
       },
       "image": {
@@ -1155,6 +1400,19 @@
         },
         "it": {
           "text": "il sangue",
+          "alternates": [
+            "sangue"
+          ]
+        },
+        "nl": {
+          "text": "het bloed",
+          "alternates": [
+            "bloed"
+          ]
+        },
+        "cs": "krev",
+        "pt": {
+          "text": "o sangue",
           "alternates": [
             "sangue"
           ]
@@ -1220,6 +1478,19 @@
           "alternates": [
             "benda"
           ]
+        },
+        "nl": {
+          "text": "het verband",
+          "alternates": [
+            "verband"
+          ]
+        },
+        "cs": "obvaz",
+        "pt": {
+          "text": "a bandagem",
+          "alternates": [
+            "bandagem"
+          ]
         }
       },
       "image": {
@@ -1275,6 +1546,19 @@
           "alternates": [
             "termometro"
           ]
+        },
+        "nl": {
+          "text": "de thermometer",
+          "alternates": [
+            "thermometer"
+          ]
+        },
+        "cs": "teploměr",
+        "pt": {
+          "text": "o termômetro",
+          "alternates": [
+            "termômetro"
+          ]
         }
       },
       "image": {
@@ -1319,6 +1603,19 @@
           "text": "il mal di gola",
           "alternates": [
             "mal di gola"
+          ]
+        },
+        "nl": {
+          "text": "de keelpijn",
+          "alternates": [
+            "keelpijn"
+          ]
+        },
+        "cs": "bolest v krku",
+        "pt": {
+          "text": "a dor de garganta",
+          "alternates": [
+            "dor de garganta"
           ]
         }
       },
@@ -1366,6 +1663,19 @@
           "text": "il mal di denti",
           "alternates": [
             "mal di denti"
+          ]
+        },
+        "nl": {
+          "text": "de tandpijn",
+          "alternates": [
+            "tandpijn"
+          ]
+        },
+        "cs": "bolest zubů",
+        "pt": {
+          "text": "a dor de dente",
+          "alternates": [
+            "dor de dente"
           ]
         }
       },
@@ -1418,6 +1728,19 @@
             "mal di pancia",
             "mal di stomaco"
           ]
+        },
+        "nl": {
+          "text": "de maagpijn",
+          "alternates": [
+            "maagpijn"
+          ]
+        },
+        "cs": "bolest břicha",
+        "pt": {
+          "text": "a dor de estômago",
+          "alternates": [
+            "dor de estômago"
+          ]
         }
       },
       "image": {
@@ -1462,6 +1785,19 @@
           "text": "l'allergia",
           "alternates": [
             "allergia"
+          ]
+        },
+        "nl": {
+          "text": "de allergie",
+          "alternates": [
+            "allergie"
+          ]
+        },
+        "cs": "alergie",
+        "pt": {
+          "text": "a alergia",
+          "alternates": [
+            "alergia"
           ]
         }
       },
@@ -1509,6 +1845,19 @@
             "la cura",
             "trattamento",
             "cura"
+          ]
+        },
+        "nl": {
+          "text": "de behandeling",
+          "alternates": [
+            "behandeling"
+          ]
+        },
+        "cs": "zacházení",
+        "pt": {
+          "text": "o tratamento",
+          "alternates": [
+            "tratamento"
           ]
         }
       },
@@ -1558,6 +1907,19 @@
             "l'intervento",
             "operazione",
             "intervento"
+          ]
+        },
+        "nl": {
+          "text": "de operatie",
+          "alternates": [
+            "operatie"
+          ]
+        },
+        "cs": "operace",
+        "pt": {
+          "text": "a operação",
+          "alternates": [
+            "operação"
           ]
         }
       },
@@ -1614,6 +1976,19 @@
           "alternates": [
             "vaccino"
           ]
+        },
+        "nl": {
+          "text": "het vaccin",
+          "alternates": [
+            "vaccin"
+          ]
+        },
+        "cs": "vakcína",
+        "pt": {
+          "text": "a vacina",
+          "alternates": [
+            "vacina"
+          ]
         }
       },
       "image": {
@@ -1659,6 +2034,19 @@
           "alternates": [
             "dieta"
           ]
+        },
+        "nl": {
+          "text": "het dieet",
+          "alternates": [
+            "dieet"
+          ]
+        },
+        "cs": "dieta",
+        "pt": {
+          "text": "a dieta",
+          "alternates": [
+            "dieta"
+          ]
         }
       },
       "image": {
@@ -1684,7 +2072,10 @@
         "de": "husten",
         "es": "toser",
         "fr": "tousser",
-        "it": "tossire"
+        "it": "tossire",
+        "nl": "hoesten",
+        "cs": "kašlat",
+        "pt": "tossir"
       },
       "image": {
         "path": "images/to-cough.webp",
@@ -1748,7 +2139,10 @@
         "de": "niesen",
         "es": "estornudar",
         "fr": "éternuer",
-        "it": "starnutire"
+        "it": "starnutire",
+        "nl": "niezen",
+        "cs": "kýchat",
+        "pt": "espirrar"
       },
       "image": {
         "path": "images/to-sneeze.webp",
@@ -1822,7 +2216,10 @@
           "alternates": [
             "trattare"
           ]
-        }
+        },
+        "nl": "behandelen",
+        "cs": "zacházet",
+        "pt": "tratar"
       },
       "image": {
         "path": "images/to-treat.webp",
@@ -1901,7 +2298,10 @@
           "alternates": [
             "prendere un farmaco"
           ]
-        }
+        },
+        "nl": "medicijnen innemen",
+        "cs": "brát léky",
+        "pt": "tomar remédio"
       },
       "image": {
         "path": "images/to-take-medicine.webp",
@@ -1970,7 +2370,10 @@
             "s'enrhumer"
           ]
         },
-        "it": "raffreddarsi"
+        "it": "raffreddarsi",
+        "nl": "verkouden worden",
+        "cs": "nachladit",
+        "pt": "pegar um resfriado"
       },
       "image": {
         "path": "images/to-catch-a-cold.webp",

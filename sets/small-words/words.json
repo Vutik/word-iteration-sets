@@ -13,7 +13,10 @@
         "de": "ja",
         "es": "sí",
         "fr": "oui",
-        "it": "sì"
+        "it": "sì",
+        "nl": "ja",
+        "cs": "ano",
+        "pt": "sim"
       },
       "image": {
         "path": "images/yes.webp",
@@ -38,7 +41,10 @@
         "de": "nein",
         "es": "no",
         "fr": "non",
-        "it": "no"
+        "it": "no",
+        "nl": "geen",
+        "cs": "ne",
+        "pt": "não"
       },
       "image": {
         "path": "images/no.webp",
@@ -69,7 +75,10 @@
             "ne pas"
           ]
         },
-        "it": "non"
+        "it": "non",
+        "nl": "niet",
+        "cs": "ne",
+        "pt": "não"
       },
       "image": {
         "path": "images/not.webp",
@@ -94,7 +103,10 @@
         "de": "sehr",
         "es": "muy",
         "fr": "très",
-        "it": "molto"
+        "it": "molto",
+        "nl": "heel",
+        "cs": "velmi",
+        "pt": "muito"
       },
       "image": {
         "path": "images/very.webp",
@@ -130,7 +142,10 @@
         "de": "zu",
         "es": "demasiado",
         "fr": "trop",
-        "it": "troppo"
+        "it": "troppo",
+        "nl": "te",
+        "cs": "příliš",
+        "pt": "também"
       },
       "image": {
         "path": "images/too.webp",
@@ -190,7 +205,10 @@
           "alternates": [
             "piuttosto"
           ]
-        }
+        },
+        "nl": "behoorlijk",
+        "cs": "naprosto",
+        "pt": "bastante"
       },
       "image": {
         "path": "images/quite.webp",
@@ -218,7 +236,10 @@
         "de": "fast",
         "es": "casi",
         "fr": "presque",
-        "it": "quasi"
+        "it": "quasi",
+        "nl": "bijna",
+        "cs": "skoro",
+        "pt": "quase"
       },
       "image": {
         "path": "images/almost.webp",
@@ -283,7 +304,10 @@
             "soltanto",
             "solamente"
           ]
-        }
+        },
+        "nl": "alleen",
+        "cs": "jen",
+        "pt": "apenas"
       },
       "image": {
         "path": "images/only-adverb.webp",
@@ -324,7 +348,10 @@
             "persino",
             "anche"
           ]
-        }
+        },
+        "nl": "zelfs",
+        "cs": "dokonce",
+        "pt": "mesmo"
       },
       "image": {
         "path": "images/even.webp",
@@ -364,7 +391,10 @@
         "de": "mehr",
         "es": "más",
         "fr": "plus",
-        "it": "più"
+        "it": "più",
+        "nl": "meer",
+        "cs": "víc",
+        "pt": "mais"
       },
       "image": {
         "path": "images/more.webp",
@@ -402,7 +432,10 @@
         "de": "weniger",
         "es": "menos",
         "fr": "moins",
-        "it": "meno"
+        "it": "meno",
+        "nl": "minder",
+        "cs": "méně",
+        "pt": "menos"
       },
       "image": {
         "path": "images/less.webp",
@@ -461,7 +494,10 @@
           "alternates": [
             "il più"
           ]
-        }
+        },
+        "nl": "meest",
+        "cs": "nejvíce",
+        "pt": "mais"
       },
       "image": {
         "path": "images/most.webp",
@@ -511,7 +547,10 @@
           "alternates": [
             "tanto"
           ]
-        }
+        },
+        "nl": "veel",
+        "cs": "mnoho",
+        "pt": "muito"
       },
       "image": {
         "path": "images/much-determiner.webp",
@@ -568,7 +607,10 @@
             "molte",
             "tanti"
           ]
-        }
+        },
+        "nl": "veel",
+        "cs": "mnoho",
+        "pt": "muitos"
       },
       "image": {
         "path": "images/many.webp",
@@ -623,7 +665,10 @@
           "alternates": [
             "un poco"
           ]
-        }
+        },
+        "nl": "een beetje",
+        "cs": "malý",
+        "pt": "um pouco"
       },
       "image": {
         "path": "images/a-little-determiner.webp",
@@ -684,7 +729,10 @@
             "pochi",
             "poche"
           ]
-        }
+        },
+        "nl": "weinig",
+        "cs": "malý",
+        "pt": "pouco"
       },
       "image": {
         "path": "images/little-determiner.webp",
@@ -729,7 +777,10 @@
           "alternates": [
             "diversi"
           ]
-        }
+        },
+        "nl": "meerdere",
+        "cs": "několik",
+        "pt": "vários"
       },
       "image": {
         "path": "images/several-determiner.webp",
@@ -787,7 +838,10 @@
           "alternates": [
             "basta"
           ]
-        }
+        },
+        "nl": "genoeg",
+        "cs": "dost",
+        "pt": "suficiente"
       },
       "image": {
         "path": "images/enough-adverb.webp",
@@ -838,7 +892,10 @@
             "comme ça"
           ]
         },
-        "it": "così"
+        "it": "così",
+        "nl": "zoals dit",
+        "cs": "tak",
+        "pt": "assim"
       },
       "image": {
         "path": "images/like-this.webp",
@@ -889,7 +946,10 @@
           ]
         },
         "fr": "peut-être",
-        "it": "forse"
+        "it": "forse",
+        "nl": "misschien",
+        "cs": "možná",
+        "pt": "talvez"
       },
       "image": {
         "path": "images/maybe.webp",
@@ -947,7 +1007,10 @@
           "alternates": [
             "veramente"
           ]
-        }
+        },
+        "nl": "echt",
+        "cs": "skutečně",
+        "pt": "realmente"
       },
       "image": {
         "path": "images/really.webp",
@@ -1005,7 +1068,10 @@
           "alternates": [
             "proprio"
           ]
-        }
+        },
+        "nl": "precies",
+        "cs": "přesně",
+        "pt": "exatamente"
       },
       "image": {
         "path": "images/exactly.webp",
@@ -1074,7 +1140,10 @@
             "più o meno",
             "all'incirca"
           ]
-        }
+        },
+        "nl": "ongeveer",
+        "cs": "přibližně",
+        "pt": "aproximadamente"
       },
       "image": {
         "path": "images/approximately.webp",
@@ -1114,7 +1183,10 @@
           ]
         },
         "fr": "ensemble",
-        "it": "insieme"
+        "it": "insieme",
+        "nl": "samen",
+        "cs": "spolu",
+        "pt": "juntos"
       },
       "image": {
         "path": "images/together.webp",
@@ -1185,7 +1257,10 @@
             "da sola",
             "solo"
           ]
-        }
+        },
+        "nl": "alleen",
+        "cs": "sám",
+        "pt": "sozinho"
       },
       "image": {
         "path": "images/alone-adverb.webp",
@@ -1210,7 +1285,10 @@
         "de": "gut",
         "es": "bien",
         "fr": "bien",
-        "it": "bene"
+        "it": "bene",
+        "nl": "goed",
+        "cs": "dobře",
+        "pt": "bem"
       },
       "image": {
         "path": "images/well.webp",
@@ -1235,7 +1313,10 @@
         "de": "schlecht",
         "es": "mal",
         "fr": "mal",
-        "it": "male"
+        "it": "male",
+        "nl": "slecht",
+        "cs": "špatně",
+        "pt": "mal"
       },
       "image": {
         "path": "images/badly.webp",
@@ -1270,7 +1351,10 @@
           "alternates": [
             "per piacere"
           ]
-        }
+        },
+        "nl": "alsjeblieft",
+        "cs": "prosím",
+        "pt": "por favor"
       },
       "image": {
         "path": "images/please.webp",
@@ -1318,7 +1402,10 @@
         },
         "es": "gracias",
         "fr": "merci",
-        "it": "grazie"
+        "it": "grazie",
+        "nl": "bedankt",
+        "cs": "děkuji",
+        "pt": "obrigado"
       },
       "image": {
         "path": "images/thank-you.webp",
@@ -1382,7 +1469,10 @@
             "scusa",
             "mi scusi"
           ]
-        }
+        },
+        "nl": "pardon",
+        "cs": "promiňte",
+        "pt": "com licença"
       },
       "image": {
         "path": "images/excuse-me.webp",
@@ -1452,7 +1542,10 @@
             "d'accordo",
             "ok"
           ]
-        }
+        },
+        "nl": "oké",
+        "cs": "dobře",
+        "pt": "ok"
       },
       "image": {
         "path": "images/okay.webp",
@@ -1508,7 +1601,10 @@
             "voilà"
           ]
         },
-        "it": "ecco"
+        "it": "ecco",
+        "nl": "hier is",
+        "cs": "skutečně",
+        "pt": "aqui está"
       },
       "image": {
         "path": "images/here-is.webp",

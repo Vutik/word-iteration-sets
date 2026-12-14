@@ -33,6 +33,19 @@
           "alternates": [
             "pane"
           ]
+        },
+        "nl": {
+          "text": "het brood",
+          "alternates": [
+            "brood"
+          ]
+        },
+        "cs": "chléb",
+        "pt": {
+          "text": "o pão",
+          "alternates": [
+            "pão"
+          ]
         }
       },
       "image": {
@@ -88,6 +101,19 @@
           "alternates": [
             "burro"
           ]
+        },
+        "nl": {
+          "text": "de boter",
+          "alternates": [
+            "boter"
+          ]
+        },
+        "cs": "máslo",
+        "pt": {
+          "text": "o manteiga",
+          "alternates": [
+            "manteiga"
+          ]
         }
       },
       "image": {
@@ -132,6 +158,19 @@
           "text": "il formaggio",
           "alternates": [
             "formaggio"
+          ]
+        },
+        "nl": {
+          "text": "de kaas",
+          "alternates": [
+            "kaas"
+          ]
+        },
+        "cs": "sýr",
+        "pt": {
+          "text": "o queijo",
+          "alternates": [
+            "queijo"
           ]
         }
       },
@@ -178,6 +217,19 @@
           "alternates": [
             "uovo"
           ]
+        },
+        "nl": {
+          "text": "het ei",
+          "alternates": [
+            "ei"
+          ]
+        },
+        "cs": "vejce",
+        "pt": {
+          "text": "o ovo",
+          "alternates": [
+            "ovo"
+          ]
         }
       },
       "image": {
@@ -220,6 +272,19 @@
         },
         "it": {
           "text": "la carne",
+          "alternates": [
+            "carne"
+          ]
+        },
+        "nl": {
+          "text": "het vlees",
+          "alternates": [
+            "vlees"
+          ]
+        },
+        "cs": "maso",
+        "pt": {
+          "text": "a carne",
           "alternates": [
             "carne"
           ]
@@ -275,6 +340,19 @@
           "alternates": [
             "pollo"
           ]
+        },
+        "nl": {
+          "text": "de kip",
+          "alternates": [
+            "kip"
+          ]
+        },
+        "cs": "kuře",
+        "pt": {
+          "text": "o frango",
+          "alternates": [
+            "frango"
+          ]
         }
       },
       "image": {
@@ -320,6 +398,19 @@
           "alternates": [
             "pesce"
           ]
+        },
+        "nl": {
+          "text": "de vis",
+          "alternates": [
+            "vis"
+          ]
+        },
+        "cs": "ryba",
+        "pt": {
+          "text": "o peixe",
+          "alternates": [
+            "peixe"
+          ]
         }
       },
       "image": {
@@ -364,6 +455,19 @@
           "text": "il riso",
           "alternates": [
             "riso"
+          ]
+        },
+        "nl": {
+          "text": "de rijst",
+          "alternates": [
+            "rijst"
+          ]
+        },
+        "cs": "rýže",
+        "pt": {
+          "text": "o arroz",
+          "alternates": [
+            "arroz"
           ]
         }
       },
@@ -417,6 +521,19 @@
           "alternates": [
             "patata"
           ]
+        },
+        "nl": {
+          "text": "de aardappel",
+          "alternates": [
+            "aardappel"
+          ]
+        },
+        "cs": "brambor",
+        "pt": {
+          "text": "a batata",
+          "alternates": [
+            "batata"
+          ]
         }
       },
       "image": {
@@ -464,6 +581,19 @@
             "minestra",
             "la minestra"
           ]
+        },
+        "nl": {
+          "text": "de soep",
+          "alternates": [
+            "soep"
+          ]
+        },
+        "cs": "polévka",
+        "pt": {
+          "text": "a sopa",
+          "alternates": [
+            "sopa"
+          ]
         }
       },
       "examples": [
@@ -477,7 +607,10 @@
             "de": "Die Suppe ist zu heiß.",
             "es": "La sopa está demasiado caliente.",
             "fr": "La soupe est trop chaude.",
-            "it": "La zuppa è troppo calda."
+            "it": "La zuppa è troppo calda.",
+            "nl": "De soep is te heet.",
+            "cs": "Polévka je moc horká.",
+            "pt": "A sopa está muito quente."
           }
         }
       ],
@@ -524,6 +657,19 @@
           "alternates": [
             "insalata"
           ]
+        },
+        "nl": {
+          "text": "de salade",
+          "alternates": [
+            "salade"
+          ]
+        },
+        "cs": "salát",
+        "pt": {
+          "text": "a salada",
+          "alternates": [
+            "salada"
+          ]
         }
       },
       "image": {
@@ -568,6 +714,19 @@
           "text": "lo zucchero",
           "alternates": [
             "zucchero"
+          ]
+        },
+        "nl": {
+          "text": "de suiker",
+          "alternates": [
+            "suiker"
+          ]
+        },
+        "cs": "cukr",
+        "pt": {
+          "text": "o açúcar",
+          "alternates": [
+            "açúcar"
           ]
         }
       },
@@ -614,6 +773,19 @@
           "alternates": [
             "sale"
           ]
+        },
+        "nl": {
+          "text": "het zout",
+          "alternates": [
+            "zout"
+          ]
+        },
+        "cs": "sůl",
+        "pt": {
+          "text": "o sal",
+          "alternates": [
+            "sal"
+          ]
         }
       },
       "image": {
@@ -658,6 +830,19 @@
           "text": "l'acqua",
           "alternates": [
             "acqua"
+          ]
+        },
+        "nl": {
+          "text": "het water",
+          "alternates": [
+            "water"
+          ]
+        },
+        "cs": "voda",
+        "pt": {
+          "text": "a água",
+          "alternates": [
+            "água"
           ]
         }
       },
@@ -704,6 +889,19 @@
           "alternates": [
             "latte"
           ]
+        },
+        "nl": {
+          "text": "de melk",
+          "alternates": [
+            "melk"
+          ]
+        },
+        "cs": "mléko",
+        "pt": {
+          "text": "o leite",
+          "alternates": [
+            "leite"
+          ]
         }
       },
       "image": {
@@ -749,6 +947,19 @@
           "alternates": [
             "caffè"
           ]
+        },
+        "nl": {
+          "text": "de koffie",
+          "alternates": [
+            "koffie"
+          ]
+        },
+        "cs": "káva",
+        "pt": {
+          "text": "o café",
+          "alternates": [
+            "café"
+          ]
         }
       },
       "image": {
@@ -793,6 +1004,19 @@
           "text": "il tè",
           "alternates": [
             "tè"
+          ]
+        },
+        "nl": {
+          "text": "de thee",
+          "alternates": [
+            "thee"
+          ]
+        },
+        "cs": "čaj",
+        "pt": {
+          "text": "o chá",
+          "alternates": [
+            "chá"
           ]
         }
       },
@@ -841,6 +1065,19 @@
           "alternates": [
             "succo"
           ]
+        },
+        "nl": {
+          "text": "het sap",
+          "alternates": [
+            "sap"
+          ]
+        },
+        "cs": "džus",
+        "pt": {
+          "text": "o suco",
+          "alternates": [
+            "suco"
+          ]
         }
       },
       "image": {
@@ -885,6 +1122,19 @@
           "text": "la birra",
           "alternates": [
             "birra"
+          ]
+        },
+        "nl": {
+          "text": "het bier",
+          "alternates": [
+            "bier"
+          ]
+        },
+        "cs": "pivo",
+        "pt": {
+          "text": "a cerveja",
+          "alternates": [
+            "cerveja"
           ]
         }
       },
@@ -931,6 +1181,19 @@
           "alternates": [
             "vino"
           ]
+        },
+        "nl": {
+          "text": "de wijn",
+          "alternates": [
+            "wijn"
+          ]
+        },
+        "cs": "víno",
+        "pt": {
+          "text": "o vinho",
+          "alternates": [
+            "vinho"
+          ]
         }
       },
       "image": {
@@ -975,6 +1238,19 @@
           "text": "la colazione",
           "alternates": [
             "colazione"
+          ]
+        },
+        "nl": {
+          "text": "het ontbijt",
+          "alternates": [
+            "ontbijt"
+          ]
+        },
+        "cs": "snídaně",
+        "pt": {
+          "text": "o café da manhã",
+          "alternates": [
+            "café da manhã"
           ]
         }
       },
@@ -1028,6 +1304,19 @@
           "alternates": [
             "pranzo"
           ]
+        },
+        "nl": {
+          "text": "de lunch",
+          "alternates": [
+            "lunch"
+          ]
+        },
+        "cs": "oběd",
+        "pt": {
+          "text": "o almoço",
+          "alternates": [
+            "almoço"
+          ]
         }
       },
       "image": {
@@ -1076,6 +1365,19 @@
           "alternates": [
             "cena"
           ]
+        },
+        "nl": {
+          "text": "het avondeten",
+          "alternates": [
+            "avondeten"
+          ]
+        },
+        "cs": "večeře",
+        "pt": {
+          "text": "o jantar",
+          "alternates": [
+            "jantar"
+          ]
         }
       },
       "examples": [
@@ -1089,7 +1391,10 @@
             "de": "Wir essen um sieben Uhr zu Abend.",
             "es": "Cenamos a las siete.",
             "fr": "Nous dînons à sept heures.",
-            "it": "Ceniamo alle sette."
+            "it": "Ceniamo alle sette.",
+            "nl": "We dineren om zeven uur.",
+            "cs": "Večeříme v sedm.",
+            "pt": "Jantamos às sete."
           }
         }
       ],
@@ -1138,6 +1443,19 @@
             "verdura",
             "ortaggio"
           ]
+        },
+        "nl": {
+          "text": "de groente",
+          "alternates": [
+            "groente"
+          ]
+        },
+        "cs": "zelenina",
+        "pt": {
+          "text": "o legume",
+          "alternates": [
+            "legume"
+          ]
         }
       },
       "image": {
@@ -1184,6 +1502,19 @@
           "text": "la frutta",
           "alternates": [
             "frutta"
+          ]
+        },
+        "nl": {
+          "text": "het fruit",
+          "alternates": [
+            "fruit"
+          ]
+        },
+        "cs": "ovoce",
+        "pt": {
+          "text": "a fruta",
+          "alternates": [
+            "fruta"
           ]
         }
       },
@@ -1240,6 +1571,19 @@
           "alternates": [
             "pomodoro"
           ]
+        },
+        "nl": {
+          "text": "de tomaat",
+          "alternates": [
+            "tomaat"
+          ]
+        },
+        "cs": "rajče",
+        "pt": {
+          "text": "o tomate",
+          "alternates": [
+            "tomate"
+          ]
         }
       },
       "image": {
@@ -1284,6 +1628,19 @@
           "text": "la cipolla",
           "alternates": [
             "cipolla"
+          ]
+        },
+        "nl": {
+          "text": "de ui",
+          "alternates": [
+            "ui"
+          ]
+        },
+        "cs": "cibule",
+        "pt": {
+          "text": "a cebola",
+          "alternates": [
+            "cebola"
           ]
         }
       },
@@ -1332,6 +1689,19 @@
           "alternates": [
             "carota"
           ]
+        },
+        "nl": {
+          "text": "de wortel",
+          "alternates": [
+            "wortel"
+          ]
+        },
+        "cs": "mrkev",
+        "pt": {
+          "text": "a cenoura",
+          "alternates": [
+            "cenoura"
+          ]
         }
       },
       "image": {
@@ -1376,6 +1746,19 @@
           "text": "il cetriolo",
           "alternates": [
             "cetriolo"
+          ]
+        },
+        "nl": {
+          "text": "de komkommer",
+          "alternates": [
+            "komkommer"
+          ]
+        },
+        "cs": "okurka",
+        "pt": {
+          "text": "a pepino",
+          "alternates": [
+            "pepino"
           ]
         }
       },
@@ -1434,6 +1817,19 @@
           "alternates": [
             "pasta"
           ]
+        },
+        "nl": {
+          "text": "de pasta",
+          "alternates": [
+            "pasta"
+          ]
+        },
+        "cs": "těstoviny",
+        "pt": {
+          "text": "a massa",
+          "alternates": [
+            "massa"
+          ]
         }
       },
       "image": {
@@ -1489,6 +1885,19 @@
           "alternates": [
             "salsiccia"
           ]
+        },
+        "nl": {
+          "text": "de worst",
+          "alternates": [
+            "worst"
+          ]
+        },
+        "cs": "klobása",
+        "pt": {
+          "text": "a salsicha",
+          "alternates": [
+            "salsicha"
+          ]
         }
       },
       "image": {
@@ -1533,6 +1942,19 @@
           "text": "il prosciutto",
           "alternates": [
             "prosciutto"
+          ]
+        },
+        "nl": {
+          "text": "de ham",
+          "alternates": [
+            "ham"
+          ]
+        },
+        "cs": "šunka",
+        "pt": {
+          "text": "o presunto",
+          "alternates": [
+            "presunto"
           ]
         }
       },
@@ -1595,6 +2017,19 @@
             "panino",
             "sandwich"
           ]
+        },
+        "nl": {
+          "text": "de sandwich",
+          "alternates": [
+            "sandwich"
+          ]
+        },
+        "cs": "sendvič",
+        "pt": {
+          "text": "o sanduíche",
+          "alternates": [
+            "sanduíche"
+          ]
         }
       },
       "image": {
@@ -1637,6 +2072,19 @@
         },
         "it": {
           "text": "la pizza",
+          "alternates": [
+            "pizza"
+          ]
+        },
+        "nl": {
+          "text": "de pizza",
+          "alternates": [
+            "pizza"
+          ]
+        },
+        "cs": "pizza",
+        "pt": {
+          "text": "a pizza",
           "alternates": [
             "pizza"
           ]
@@ -1694,6 +2142,19 @@
           "alternates": [
             "torta"
           ]
+        },
+        "nl": {
+          "text": "de taart",
+          "alternates": [
+            "taart"
+          ]
+        },
+        "cs": "dort",
+        "pt": {
+          "text": "o bolo",
+          "alternates": [
+            "bolo"
+          ]
         }
       },
       "image": {
@@ -1738,6 +2199,19 @@
           "text": "il cioccolato",
           "alternates": [
             "cioccolato"
+          ]
+        },
+        "nl": {
+          "text": "de chocolade",
+          "alternates": [
+            "chocolade"
+          ]
+        },
+        "cs": "čokoláda",
+        "pt": {
+          "text": "o chocolate",
+          "alternates": [
+            "chocolate"
           ]
         }
       },
@@ -1784,6 +2258,19 @@
           "alternates": [
             "gelato"
           ]
+        },
+        "nl": {
+          "text": "het ijs",
+          "alternates": [
+            "ijs"
+          ]
+        },
+        "cs": "zmrzlina",
+        "pt": {
+          "text": "o sorvete",
+          "alternates": [
+            "sorvete"
+          ]
         }
       },
       "image": {
@@ -1828,6 +2315,19 @@
           "text": "il miele",
           "alternates": [
             "miele"
+          ]
+        },
+        "nl": {
+          "text": "de honing",
+          "alternates": [
+            "honing"
+          ]
+        },
+        "cs": "med",
+        "pt": {
+          "text": "o mel",
+          "alternates": [
+            "mel"
           ]
         }
       },
@@ -1879,6 +2379,19 @@
           "alternates": [
             "olio"
           ]
+        },
+        "nl": {
+          "text": "de olie",
+          "alternates": [
+            "olie"
+          ]
+        },
+        "cs": "olej",
+        "pt": {
+          "text": "o óleo",
+          "alternates": [
+            "óleo"
+          ]
         }
       },
       "image": {
@@ -1923,6 +2436,19 @@
           "text": "il pepe",
           "alternates": [
             "pepe"
+          ]
+        },
+        "nl": {
+          "text": "de peper",
+          "alternates": [
+            "peper"
+          ]
+        },
+        "cs": "pepř",
+        "pt": {
+          "text": "o pimenta",
+          "alternates": [
+            "pimenta"
           ]
         }
       },
@@ -1970,6 +2496,19 @@
           "text": "lo yogurt",
           "alternates": [
             "yogurt"
+          ]
+        },
+        "nl": {
+          "text": "de yoghurt",
+          "alternates": [
+            "yoghurt"
+          ]
+        },
+        "cs": "jogurt",
+        "pt": {
+          "text": "o iogurte",
+          "alternates": [
+            "iogurte"
           ]
         }
       },
@@ -2029,6 +2568,19 @@
             "la confettura",
             "marmellata",
             "confettura"
+          ]
+        },
+        "nl": {
+          "text": "de jam",
+          "alternates": [
+            "jam"
+          ]
+        },
+        "cs": "džem",
+        "pt": {
+          "text": "a geleia",
+          "alternates": [
+            "geleia"
           ]
         }
       },

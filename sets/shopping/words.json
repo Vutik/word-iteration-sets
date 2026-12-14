@@ -38,6 +38,19 @@
           "alternates": [
             "negozio"
           ]
+        },
+        "nl": {
+          "text": "de winkel",
+          "alternates": [
+            "winkel"
+          ]
+        },
+        "cs": "obchod",
+        "pt": {
+          "text": "a loja",
+          "alternates": [
+            "loja"
+          ]
         }
       },
       "image": {
@@ -82,6 +95,19 @@
           "text": "il supermercato",
           "alternates": [
             "supermercato"
+          ]
+        },
+        "nl": {
+          "text": "de supermarkt",
+          "alternates": [
+            "supermarkt"
+          ]
+        },
+        "cs": "supermarket",
+        "pt": {
+          "text": "o supermercado",
+          "alternates": [
+            "supermercado"
           ]
         }
       },
@@ -133,6 +159,19 @@
           "alternates": [
             "mercato"
           ]
+        },
+        "nl": {
+          "text": "de markt",
+          "alternates": [
+            "markt"
+          ]
+        },
+        "cs": "trh",
+        "pt": {
+          "text": "o mercado",
+          "alternates": [
+            "mercado"
+          ]
         }
       },
       "image": {
@@ -178,6 +217,19 @@
           "alternates": [
             "prezzo"
           ]
+        },
+        "nl": {
+          "text": "de prijs",
+          "alternates": [
+            "prijs"
+          ]
+        },
+        "cs": "cena",
+        "pt": {
+          "text": "o preço",
+          "alternates": [
+            "preço"
+          ]
         }
       },
       "examples": [
@@ -191,7 +243,10 @@
             "de": "Was kostet diese Jacke?",
             "es": "¿Cuánto cuesta esta chaqueta?",
             "fr": "Combien coûte cette veste ?",
-            "it": "Quanto costa questa giacca?"
+            "it": "Quanto costa questa giacca?",
+            "nl": "Wat is de prijs van deze jas?",
+            "cs": "Kolik stojí tahle bunda?",
+            "pt": "Quanto custa esta jaqueta?"
           }
         }
       ],
@@ -239,6 +294,19 @@
             "soldi",
             "il denaro"
           ]
+        },
+        "nl": {
+          "text": "het geld",
+          "alternates": [
+            "geld"
+          ]
+        },
+        "cs": "peníze",
+        "pt": {
+          "text": "o dinheiro",
+          "alternates": [
+            "dinheiro"
+          ]
         }
       },
       "image": {
@@ -285,6 +353,14 @@
           "alternates": [
             "contanti"
           ]
+        },
+        "nl": "contant geld",
+        "cs": "hotovost",
+        "pt": {
+          "text": "o dinheiro",
+          "alternates": [
+            "dinheiro"
+          ]
         }
       },
       "image": {
@@ -329,6 +405,19 @@
           "text": "la carta",
           "alternates": [
             "carta"
+          ]
+        },
+        "nl": {
+          "text": "de kaart",
+          "alternates": [
+            "kaart"
+          ]
+        },
+        "cs": "karta",
+        "pt": {
+          "text": "o cartão",
+          "alternates": [
+            "cartão"
           ]
         }
       },
@@ -378,6 +467,19 @@
           "alternates": [
             "scontrino",
             "la ricevuta"
+          ]
+        },
+        "nl": {
+          "text": "de kassabon",
+          "alternates": [
+            "kassabon"
+          ]
+        },
+        "cs": "kvitance",
+        "pt": {
+          "text": "o recibo",
+          "alternates": [
+            "recibo"
           ]
         }
       },
@@ -430,6 +532,19 @@
           "alternates": [
             "resto"
           ]
+        },
+        "nl": {
+          "text": "het wisselgeld",
+          "alternates": [
+            "wisselgeld"
+          ]
+        },
+        "cs": "drobné",
+        "pt": {
+          "text": "a mudança",
+          "alternates": [
+            "mudança"
+          ]
         }
       },
       "image": {
@@ -481,6 +596,19 @@
           "alternates": [
             "sconto"
           ]
+        },
+        "nl": {
+          "text": "de korting",
+          "alternates": [
+            "korting"
+          ]
+        },
+        "cs": "sleva",
+        "pt": {
+          "text": "o desconto",
+          "alternates": [
+            "desconto"
+          ]
         }
       },
       "image": {
@@ -527,6 +655,19 @@
           "alternates": [
             "saldi"
           ]
+        },
+        "nl": {
+          "text": "de uitverkoop",
+          "alternates": [
+            "uitverkoop"
+          ]
+        },
+        "cs": "prodej",
+        "pt": {
+          "text": "a venda",
+          "alternates": [
+            "venda"
+          ]
         }
       },
       "image": {
@@ -572,6 +713,19 @@
           "alternates": [
             "taglia",
             "la misura"
+          ]
+        },
+        "nl": {
+          "text": "de maat",
+          "alternates": [
+            "maat"
+          ]
+        },
+        "cs": "rozměr",
+        "pt": {
+          "text": "o tamanho",
+          "alternates": [
+            "tamanho"
           ]
         }
       },
@@ -623,6 +777,19 @@
           "alternates": [
             "camerino"
           ]
+        },
+        "nl": {
+          "text": "het pashokje",
+          "alternates": [
+            "pashokje"
+          ]
+        },
+        "cs": "šatna",
+        "pt": {
+          "text": "o provador",
+          "alternates": [
+            "provador"
+          ]
         }
       },
       "image": {
@@ -667,6 +834,19 @@
           "text": "la cassa",
           "alternates": [
             "cassa"
+          ]
+        },
+        "nl": {
+          "text": "de kassa",
+          "alternates": [
+            "kassa"
+          ]
+        },
+        "cs": "pokladna",
+        "pt": {
+          "text": "o caixa",
+          "alternates": [
+            "caixa"
           ]
         }
       },
@@ -730,6 +910,19 @@
             "borsa",
             "il sacchetto"
           ]
+        },
+        "nl": {
+          "text": "de tas",
+          "alternates": [
+            "tas"
+          ]
+        },
+        "cs": "taška",
+        "pt": {
+          "text": "a sacola",
+          "alternates": [
+            "sacola"
+          ]
         }
       },
       "image": {
@@ -760,7 +953,10 @@
             "pas cher"
           ]
         },
-        "it": "economico"
+        "it": "economico",
+        "nl": "goedkoop",
+        "cs": "levný",
+        "pt": "barato"
       },
       "image": {
         "path": "images/cheap.webp",
@@ -785,7 +981,10 @@
         "de": "teuer",
         "es": "caro",
         "fr": "cher",
-        "it": "caro"
+        "it": "caro",
+        "nl": "duur",
+        "cs": "drahý",
+        "pt": "caro"
       },
       "image": {
         "path": "images/expensive.webp",
@@ -849,7 +1048,10 @@
         "de": "kaufen",
         "es": "comprar",
         "fr": "acheter",
-        "it": "comprare"
+        "it": "comprare",
+        "nl": "kopen",
+        "cs": "kupovat",
+        "pt": "comprar"
       },
       "image": {
         "path": "images/to-buy.webp",
@@ -918,7 +1120,10 @@
         },
         "es": "pagar",
         "fr": "payer",
-        "it": "pagare"
+        "it": "pagare",
+        "nl": "betalen",
+        "cs": "platit",
+        "pt": "pagar"
       },
       "image": {
         "path": "images/to-pay.webp",
@@ -982,7 +1187,10 @@
         "de": "anprobieren",
         "es": "probarse",
         "fr": "essayer",
-        "it": "provare"
+        "it": "provare",
+        "nl": "passen",
+        "cs": "zkoušet",
+        "pt": "experimentar"
       },
       "image": {
         "path": "images/to-try-on.webp",
@@ -1007,7 +1215,10 @@
         "de": "kosten",
         "es": "costar",
         "fr": "coûter",
-        "it": "costare"
+        "it": "costare",
+        "nl": "kosten",
+        "cs": "stát",
+        "pt": "custar"
       },
       "image": {
         "path": "images/to-cost.webp",
@@ -1067,6 +1278,19 @@
           "alternates": [
             "cliente"
           ]
+        },
+        "nl": {
+          "text": "de klant",
+          "alternates": [
+            "klant"
+          ]
+        },
+        "cs": "zákazník",
+        "pt": {
+          "text": "o cliente",
+          "alternates": [
+            "cliente"
+          ]
         }
       },
       "image": {
@@ -1111,6 +1335,19 @@
           "text": "il cestino",
           "alternates": [
             "cestino"
+          ]
+        },
+        "nl": {
+          "text": "de mand",
+          "alternates": [
+            "mand"
+          ]
+        },
+        "cs": "koš",
+        "pt": {
+          "text": "a cesta",
+          "alternates": [
+            "cesta"
           ]
         }
       },
@@ -1157,6 +1394,19 @@
           "alternates": [
             "carrello"
           ]
+        },
+        "nl": {
+          "text": "het winkelwagentje",
+          "alternates": [
+            "winkelwagentje"
+          ]
+        },
+        "cs": "trolej",
+        "pt": {
+          "text": "o carrinho de compras",
+          "alternates": [
+            "carrinho de compras"
+          ]
         }
       },
       "image": {
@@ -1201,6 +1451,19 @@
           "text": "la lista della spesa",
           "alternates": [
             "lista della spesa"
+          ]
+        },
+        "nl": {
+          "text": "de boodschappenlijst",
+          "alternates": [
+            "boodschappenlijst"
+          ]
+        },
+        "cs": "nákupní seznam",
+        "pt": {
+          "text": "a lista de compras",
+          "alternates": [
+            "lista de compras"
           ]
         }
       },
@@ -1259,6 +1522,19 @@
             "panificio",
             "panetteria"
           ]
+        },
+        "nl": {
+          "text": "de bakkerij",
+          "alternates": [
+            "bakkerij"
+          ]
+        },
+        "cs": "pekárna",
+        "pt": {
+          "text": "a padaria",
+          "alternates": [
+            "padaria"
+          ]
         }
       },
       "image": {
@@ -1303,6 +1579,19 @@
           "text": "il centro commerciale",
           "alternates": [
             "centro commerciale"
+          ]
+        },
+        "nl": {
+          "text": "het winkelcentrum",
+          "alternates": [
+            "winkelcentrum"
+          ]
+        },
+        "cs": "obchodní centrum",
+        "pt": {
+          "text": "o centro comercial",
+          "alternates": [
+            "centro comercial"
           ]
         }
       },
@@ -1366,6 +1655,19 @@
           "alternates": [
             "prodotto"
           ]
+        },
+        "nl": {
+          "text": "het product",
+          "alternates": [
+            "product"
+          ]
+        },
+        "cs": "výrobek",
+        "pt": {
+          "text": "o produto",
+          "alternates": [
+            "produto"
+          ]
         }
       },
       "image": {
@@ -1421,6 +1723,19 @@
           "alternates": [
             "marca"
           ]
+        },
+        "nl": {
+          "text": "het merk",
+          "alternates": [
+            "merk"
+          ]
+        },
+        "cs": "značka",
+        "pt": {
+          "text": "a marca",
+          "alternates": [
+            "marca"
+          ]
         }
       },
       "image": {
@@ -1472,6 +1787,19 @@
             "fila",
             "coda"
           ]
+        },
+        "nl": {
+          "text": "de wachtrij",
+          "alternates": [
+            "wachtrij"
+          ]
+        },
+        "cs": "fronta",
+        "pt": {
+          "text": "a fila",
+          "alternates": [
+            "fila"
+          ]
         }
       },
       "image": {
@@ -1516,6 +1844,19 @@
           "text": "la bottiglia",
           "alternates": [
             "bottiglia"
+          ]
+        },
+        "nl": {
+          "text": "de fles",
+          "alternates": [
+            "fles"
+          ]
+        },
+        "cs": "láhev",
+        "pt": {
+          "text": "a garrafa",
+          "alternates": [
+            "garrafa"
           ]
         }
       },
@@ -1580,6 +1921,19 @@
             "la confezione",
             "pacchetto",
             "confezione"
+          ]
+        },
+        "nl": {
+          "text": "het pakje",
+          "alternates": [
+            "pakje"
+          ]
+        },
+        "cs": "balíček",
+        "pt": {
+          "text": "o pacote",
+          "alternates": [
+            "pacote"
           ]
         }
       },
@@ -1649,6 +2003,19 @@
             "chilo",
             "chilogrammo"
           ]
+        },
+        "nl": {
+          "text": "de kilo",
+          "alternates": [
+            "kilo"
+          ]
+        },
+        "cs": "kilo",
+        "pt": {
+          "text": "o quilo",
+          "alternates": [
+            "quilo"
+          ]
         }
       },
       "image": {
@@ -1698,6 +2065,19 @@
           "text": "il regalo",
           "alternates": [
             "regalo"
+          ]
+        },
+        "nl": {
+          "text": "het cadeau",
+          "alternates": [
+            "cadeau"
+          ]
+        },
+        "cs": "dárek",
+        "pt": {
+          "text": "o presente",
+          "alternates": [
+            "presente"
           ]
         }
       },
@@ -1763,7 +2143,10 @@
         "de": "verkaufen",
         "es": "vender",
         "fr": "vendre",
-        "it": "vendere"
+        "it": "vendere",
+        "nl": "verkopen",
+        "cs": "prodat",
+        "pt": "vender"
       },
       "image": {
         "path": "images/to-sell.webp",
@@ -1832,7 +2215,10 @@
         },
         "es": "elegir",
         "fr": "choisir",
-        "it": "scegliere"
+        "it": "scegliere",
+        "nl": "kiezen",
+        "cs": "volit",
+        "pt": "escolher"
       },
       "image": {
         "path": "images/to-choose.webp",
@@ -1857,7 +2243,10 @@
         "de": "suchen",
         "es": "buscar",
         "fr": "chercher",
-        "it": "cercare"
+        "it": "cercare",
+        "nl": "zoeken",
+        "cs": "hledat",
+        "pt": "procurar"
       },
       "image": {
         "path": "images/to-look-for.webp",
@@ -1902,7 +2291,10 @@
           "alternates": [
             "gratuito"
           ]
-        }
+        },
+        "nl": "gratis",
+        "cs": "svobodný",
+        "pt": "grátis"
       },
       "image": {
         "path": "images/free.webp",

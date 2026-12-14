@@ -34,6 +34,19 @@
           "alternates": [
             "mela"
           ]
+        },
+        "nl": {
+          "text": "de appel",
+          "alternates": [
+            "appel"
+          ]
+        },
+        "cs": "jablko",
+        "pt": {
+          "text": "a maçã",
+          "alternates": [
+            "maçã"
+          ]
         }
       },
       "examples": [
@@ -47,7 +60,10 @@
             "de": "Ich esse jeden Tag einen Apfel.",
             "es": "Como una manzana todos los días.",
             "fr": "Je mange une pomme tous les jours.",
-            "it": "Mangio una mela ogni giorno."
+            "it": "Mangio una mela ogni giorno.",
+            "nl": "Ik eet elke dag een appel.",
+            "cs": "Každý den jím jablko.",
+            "pt": "Eu como uma maçã todo dia."
           }
         }
       ],
@@ -97,6 +113,19 @@
           "alternates": [
             "banana"
           ]
+        },
+        "nl": {
+          "text": "de banaan",
+          "alternates": [
+            "banaan"
+          ]
+        },
+        "cs": "banán",
+        "pt": {
+          "text": "a banana",
+          "alternates": [
+            "banana"
+          ]
         }
       },
       "image": {
@@ -140,6 +169,19 @@
         },
         "it": {
           "text": "la pera",
+          "alternates": [
+            "pera"
+          ]
+        },
+        "nl": {
+          "text": "de peer",
+          "alternates": [
+            "peer"
+          ]
+        },
+        "cs": "hruška",
+        "pt": {
+          "text": "a pera",
           "alternates": [
             "pera"
           ]
@@ -191,6 +233,19 @@
           "alternates": [
             "arancia"
           ]
+        },
+        "nl": {
+          "text": "de sinaasappel",
+          "alternates": [
+            "sinaasappel"
+          ]
+        },
+        "cs": "pomeranč",
+        "pt": {
+          "text": "a laranja",
+          "alternates": [
+            "laranja"
+          ]
         }
       },
       "examples": [
@@ -204,7 +259,10 @@
             "de": "Möchtest du etwas Orangensaft?",
             "es": "¿Quieres un poco de zumo de naranja?",
             "fr": "Tu veux du jus d'orange ?",
-            "it": "Vuoi del succo d'arancia?"
+            "it": "Vuoi del succo d'arancia?",
+            "nl": "Wil je wat sinaasappelsap?",
+            "cs": "Dáš si pomerančový džus?",
+            "pt": "Você quer um suco de laranja?"
           }
         }
       ],
@@ -251,6 +309,19 @@
           "text": "il limone",
           "alternates": [
             "limone"
+          ]
+        },
+        "nl": {
+          "text": "de citroen",
+          "alternates": [
+            "citroen"
+          ]
+        },
+        "cs": "citrón",
+        "pt": {
+          "text": "o limão",
+          "alternates": [
+            "limão"
           ]
         }
       },
@@ -299,6 +370,19 @@
           "text": "l'uva",
           "alternates": [
             "uva"
+          ]
+        },
+        "nl": {
+          "text": "de druiven",
+          "alternates": [
+            "druiven"
+          ]
+        },
+        "cs": "hrozen",
+        "pt": {
+          "text": "as uvas",
+          "alternates": [
+            "uvas"
           ]
         }
       },
@@ -361,6 +445,19 @@
           "alternates": [
             "ciliegia"
           ]
+        },
+        "nl": {
+          "text": "de kers",
+          "alternates": [
+            "kers"
+          ]
+        },
+        "cs": "třešně",
+        "pt": {
+          "text": "a cereja",
+          "alternates": [
+            "cereja"
+          ]
         }
       },
       "image": {
@@ -407,6 +504,19 @@
           "alternates": [
             "fragola"
           ]
+        },
+        "nl": {
+          "text": "de aardbei",
+          "alternates": [
+            "aardbei"
+          ]
+        },
+        "cs": "jahoda",
+        "pt": {
+          "text": "a morango",
+          "alternates": [
+            "morango"
+          ]
         }
       },
       "examples": [
@@ -420,7 +530,10 @@
             "de": "Erdbeeren sind im Juni am besten.",
             "es": "Las fresas están mejores en junio.",
             "fr": "Les fraises sont meilleures en juin.",
-            "it": "Le fragole sono più buone a giugno."
+            "it": "Le fragole sono più buone a giugno.",
+            "nl": "Aardbeien zijn het beste in juni.",
+            "cs": "Jahody jsou nejlepší v červnu.",
+            "pt": "Os morangos são melhores em junho."
           }
         }
       ],
@@ -467,6 +580,19 @@
           "text": "la prugna",
           "alternates": [
             "prugna"
+          ]
+        },
+        "nl": {
+          "text": "de pruim",
+          "alternates": [
+            "pruim"
+          ]
+        },
+        "cs": "švestka",
+        "pt": {
+          "text": "a ameixa",
+          "alternates": [
+            "ameixa"
           ]
         }
       },
@@ -516,6 +642,19 @@
           "alternates": [
             "pesca"
           ]
+        },
+        "nl": {
+          "text": "de perzik",
+          "alternates": [
+            "perzik"
+          ]
+        },
+        "cs": "broskev",
+        "pt": {
+          "text": "a pêssego",
+          "alternates": [
+            "pêssego"
+          ]
         }
       },
       "image": {
@@ -564,6 +703,19 @@
             "cocomero",
             "il cocomero"
           ]
+        },
+        "nl": {
+          "text": "de watermeloen",
+          "alternates": [
+            "watermeloen"
+          ]
+        },
+        "cs": "vodní meloun",
+        "pt": {
+          "text": "a melancia",
+          "alternates": [
+            "melancia"
+          ]
         }
       },
       "image": {
@@ -609,6 +761,19 @@
           "text": "l'ananas",
           "alternates": [
             "ananas"
+          ]
+        },
+        "nl": {
+          "text": "de ananas",
+          "alternates": [
+            "ananas"
+          ]
+        },
+        "cs": "ananas",
+        "pt": {
+          "text": "o abacaxi",
+          "alternates": [
+            "abacaxi"
           ]
         }
       },
@@ -658,6 +823,19 @@
           "alternates": [
             "mandarino"
           ]
+        },
+        "nl": {
+          "text": "de mandarijn",
+          "alternates": [
+            "mandarijn"
+          ]
+        },
+        "cs": "mandarinka",
+        "pt": {
+          "text": "o tangerina",
+          "alternates": [
+            "tangerina"
+          ]
         }
       },
       "image": {
@@ -703,6 +881,19 @@
           "alternates": [
             "albicocca"
           ]
+        },
+        "nl": {
+          "text": "de abrikoos",
+          "alternates": [
+            "abrikoos"
+          ]
+        },
+        "cs": "meruňka",
+        "pt": {
+          "text": "o damasco",
+          "alternates": [
+            "damasco"
+          ]
         }
       },
       "image": {
@@ -747,6 +938,19 @@
           "text": "il lampone",
           "alternates": [
             "lampone"
+          ]
+        },
+        "nl": {
+          "text": "de framboos",
+          "alternates": [
+            "framboos"
+          ]
+        },
+        "cs": "malina",
+        "pt": {
+          "text": "a framboesa",
+          "alternates": [
+            "framboesa"
           ]
         }
       },
@@ -798,6 +1002,19 @@
           "alternates": [
             "mirtillo"
           ]
+        },
+        "nl": {
+          "text": "de bosbes",
+          "alternates": [
+            "bosbes"
+          ]
+        },
+        "cs": "borůvka",
+        "pt": {
+          "text": "a mirtilo",
+          "alternates": [
+            "mirtilo"
+          ]
         }
       },
       "image": {
@@ -843,6 +1060,19 @@
           "alternates": [
             "mora"
           ]
+        },
+        "nl": {
+          "text": "de braam",
+          "alternates": [
+            "braam"
+          ]
+        },
+        "cs": "ostružina",
+        "pt": {
+          "text": "a amora",
+          "alternates": [
+            "amora"
+          ]
         }
       },
       "image": {
@@ -885,6 +1115,19 @@
         },
         "it": {
           "text": "il kiwi",
+          "alternates": [
+            "kiwi"
+          ]
+        },
+        "nl": {
+          "text": "de kiwi",
+          "alternates": [
+            "kiwi"
+          ]
+        },
+        "cs": "kivi",
+        "pt": {
+          "text": "o kiwi",
           "alternates": [
             "kiwi"
           ]
@@ -933,6 +1176,19 @@
           "alternates": [
             "mango"
           ]
+        },
+        "nl": {
+          "text": "de mango",
+          "alternates": [
+            "mango"
+          ]
+        },
+        "cs": "mango",
+        "pt": {
+          "text": "o manga",
+          "alternates": [
+            "manga"
+          ]
         }
       },
       "image": {
@@ -979,6 +1235,19 @@
             "noce di cocco",
             "il cocco"
           ]
+        },
+        "nl": {
+          "text": "de kokosnoot",
+          "alternates": [
+            "kokosnoot"
+          ]
+        },
+        "cs": "kokosový ořech",
+        "pt": {
+          "text": "a coco",
+          "alternates": [
+            "coco"
+          ]
         }
       },
       "image": {
@@ -1023,6 +1292,19 @@
           "text": "il pompelmo",
           "alternates": [
             "pompelmo"
+          ]
+        },
+        "nl": {
+          "text": "de grapefruit",
+          "alternates": [
+            "grapefruit"
+          ]
+        },
+        "cs": "grapefruit",
+        "pt": {
+          "text": "a toranja",
+          "alternates": [
+            "toranja"
           ]
         }
       },
@@ -1069,6 +1351,19 @@
           "alternates": [
             "melograno"
           ]
+        },
+        "nl": {
+          "text": "de granaatappel",
+          "alternates": [
+            "granaatappel"
+          ]
+        },
+        "cs": "granátové jablko",
+        "pt": {
+          "text": "o romã",
+          "alternates": [
+            "romã"
+          ]
         }
       },
       "image": {
@@ -1113,6 +1408,19 @@
           "text": "il melone",
           "alternates": [
             "melone"
+          ]
+        },
+        "nl": {
+          "text": "de meloen",
+          "alternates": [
+            "meloen"
+          ]
+        },
+        "cs": "meloun",
+        "pt": {
+          "text": "o melão",
+          "alternates": [
+            "melão"
           ]
         }
       },
@@ -1169,6 +1477,19 @@
           "alternates": [
             "fico"
           ]
+        },
+        "nl": {
+          "text": "de vijg",
+          "alternates": [
+            "vijg"
+          ]
+        },
+        "cs": "fík",
+        "pt": {
+          "text": "o figo",
+          "alternates": [
+            "figo"
+          ]
         }
       },
       "image": {
@@ -1213,6 +1534,19 @@
           "text": "l'avocado",
           "alternates": [
             "avocado"
+          ]
+        },
+        "nl": {
+          "text": "de avocado",
+          "alternates": [
+            "avocado"
+          ]
+        },
+        "cs": "avokádo",
+        "pt": {
+          "text": "o abacate",
+          "alternates": [
+            "abacate"
           ]
         }
       },
@@ -1260,6 +1594,19 @@
           "alternates": [
             "lime"
           ]
+        },
+        "nl": {
+          "text": "de limoen",
+          "alternates": [
+            "limoen"
+          ]
+        },
+        "cs": "limeta",
+        "pt": {
+          "text": "a lima",
+          "alternates": [
+            "lima"
+          ]
         }
       },
       "image": {
@@ -1304,6 +1651,19 @@
           "text": "il ribes",
           "alternates": [
             "ribes"
+          ]
+        },
+        "nl": {
+          "text": "de aalbes",
+          "alternates": [
+            "aalbes"
+          ]
+        },
+        "cs": "rybíz",
+        "pt": {
+          "text": "a groselha",
+          "alternates": [
+            "groselha"
           ]
         }
       },
@@ -1351,6 +1711,19 @@
             "pesca noce",
             "la nettarina"
           ]
+        },
+        "nl": {
+          "text": "de nectarine",
+          "alternates": [
+            "nectarine"
+          ]
+        },
+        "cs": "nektarinka",
+        "pt": {
+          "text": "a nectarina",
+          "alternates": [
+            "nectarina"
+          ]
         }
       },
       "image": {
@@ -1396,6 +1769,19 @@
           "alternates": [
             "dattero"
           ]
+        },
+        "nl": {
+          "text": "de dadel",
+          "alternates": [
+            "dadel"
+          ]
+        },
+        "cs": "datum",
+        "pt": {
+          "text": "a data",
+          "alternates": [
+            "data"
+          ]
         }
       },
       "image": {
@@ -1440,6 +1826,19 @@
           "text": "la bacca",
           "alternates": [
             "bacca"
+          ]
+        },
+        "nl": {
+          "text": "de bes",
+          "alternates": [
+            "bes"
+          ]
+        },
+        "cs": "bobule",
+        "pt": {
+          "text": "a baga",
+          "alternates": [
+            "baga"
           ]
         }
       },

@@ -33,7 +33,10 @@
             "en"
           ]
         },
-        "it": "in"
+        "it": "in",
+        "nl": "in",
+        "cs": "v",
+        "pt": "em"
       },
       "image": {
         "path": "images/in-preposition.webp",
@@ -73,7 +76,10 @@
           "alternates": [
             "sopra"
           ]
-        }
+        },
+        "nl": "op",
+        "cs": "na",
+        "pt": "em cima de"
       },
       "image": {
         "path": "images/on.webp",
@@ -103,7 +109,10 @@
           ]
         },
         "fr": "sous",
-        "it": "sotto"
+        "it": "sotto",
+        "nl": "onder",
+        "cs": "pod",
+        "pt": "sob"
       },
       "image": {
         "path": "images/under.webp",
@@ -136,7 +145,10 @@
           ]
         },
         "fr": "au-dessus de",
-        "it": "sopra"
+        "it": "sopra",
+        "nl": "over",
+        "cs": "nad",
+        "pt": "sobre"
       },
       "image": {
         "path": "images/over-preposition.webp",
@@ -171,7 +183,10 @@
           "alternates": [
             "fra"
           ]
-        }
+        },
+        "nl": "tussen",
+        "cs": "mezi",
+        "pt": "entre"
       },
       "image": {
         "path": "images/between.webp",
@@ -211,7 +226,10 @@
           "alternates": [
             "fra"
           ]
-        }
+        },
+        "nl": "onder",
+        "cs": "mezi",
+        "pt": "entre"
       },
       "image": {
         "path": "images/among.webp",
@@ -251,7 +269,10 @@
           "alternates": [
             "dietro a"
           ]
-        }
+        },
+        "nl": "achter",
+        "cs": "za",
+        "pt": "atrás"
       },
       "image": {
         "path": "images/behind.webp",
@@ -281,7 +302,10 @@
           ]
         },
         "fr": "devant",
-        "it": "davanti a"
+        "it": "davanti a",
+        "nl": "voor",
+        "cs": "před",
+        "pt": "na frente de"
       },
       "image": {
         "path": "images/in-front-of.webp",
@@ -337,7 +361,10 @@
           "alternates": [
             "vicino a"
           ]
-        }
+        },
+        "nl": "naast",
+        "cs": "vedle",
+        "pt": "ao lado de"
       },
       "image": {
         "path": "images/next-to.webp",
@@ -372,7 +399,10 @@
           ]
         },
         "fr": "en face de",
-        "it": "di fronte a"
+        "it": "di fronte a",
+        "nl": "tegenover",
+        "cs": "naproti",
+        "pt": "em frente a"
       },
       "image": {
         "path": "images/opposite-preposition.webp",
@@ -412,7 +442,10 @@
         },
         "es": "alrededor de",
         "fr": "autour de",
-        "it": "intorno a"
+        "it": "intorno a",
+        "nl": "rond",
+        "cs": "okolo",
+        "pt": "em volta de"
       },
       "image": {
         "path": "images/around-preposition.webp",
@@ -462,7 +495,10 @@
           "alternates": [
             "per"
           ]
-        }
+        },
+        "nl": "door",
+        "cs": "skrz",
+        "pt": "através de"
       },
       "image": {
         "path": "images/through.webp",
@@ -522,7 +558,10 @@
           "alternates": [
             "dall'altra parte di"
           ]
-        }
+        },
+        "nl": "over",
+        "cs": "přes",
+        "pt": "do outro lado de"
       },
       "image": {
         "path": "images/across-preposition.webp",
@@ -568,7 +607,10 @@
           ]
         },
         "fr": "le long de",
-        "it": "lungo"
+        "it": "lungo",
+        "nl": "langs",
+        "cs": "podél",
+        "pt": "ao longo de"
       },
       "image": {
         "path": "images/along.webp",
@@ -618,7 +660,10 @@
           "alternates": [
             "dentro"
           ]
-        }
+        },
+        "nl": "in",
+        "cs": "do",
+        "pt": "para dentro de"
       },
       "image": {
         "path": "images/into.webp",
@@ -669,7 +714,10 @@
           "alternates": [
             "da"
           ]
-        }
+        },
+        "nl": "uit",
+        "cs": "z",
+        "pt": "fora de"
       },
       "image": {
         "path": "images/out-of.webp",
@@ -725,7 +773,10 @@
           "alternates": [
             "di"
           ]
-        }
+        },
+        "nl": "van",
+        "cs": "z",
+        "pt": "de"
       },
       "image": {
         "path": "images/from.webp",
@@ -766,7 +817,10 @@
         },
         "es": "a",
         "fr": "à",
-        "it": "a"
+        "it": "a",
+        "nl": "naar",
+        "cs": "do",
+        "pt": "para"
       },
       "image": {
         "path": "images/to.webp",
@@ -813,7 +867,10 @@
         },
         "es": "hacia",
         "fr": "vers",
-        "it": "verso"
+        "it": "verso",
+        "nl": "naar",
+        "cs": "k",
+        "pt": "em direção a"
       },
       "image": {
         "path": "images/towards.webp",
@@ -854,7 +911,10 @@
         "de": "mit",
         "es": "con",
         "fr": "avec",
-        "it": "con"
+        "it": "con",
+        "nl": "met",
+        "cs": "s",
+        "pt": "com"
       },
       "image": {
         "path": "images/with.webp",
@@ -879,7 +939,10 @@
         "de": "ohne",
         "es": "sin",
         "fr": "sans",
-        "it": "senza"
+        "it": "senza",
+        "nl": "zonder",
+        "cs": "bez",
+        "pt": "sem"
       },
       "image": {
         "path": "images/without.webp",
@@ -909,7 +972,10 @@
           ]
         },
         "fr": "pour",
-        "it": "per"
+        "it": "per",
+        "nl": "voor",
+        "cs": "pro",
+        "pt": "para"
       },
       "image": {
         "path": "images/for.webp",
@@ -967,7 +1033,10 @@
           "alternates": [
             "su"
           ]
-        }
+        },
+        "nl": "over",
+        "cs": "okolo",
+        "pt": "sobre"
       },
       "image": {
         "path": "images/about-preposition.webp",
@@ -1002,7 +1071,10 @@
         "de": "vor",
         "es": "antes de",
         "fr": "avant",
-        "it": "prima di"
+        "it": "prima di",
+        "nl": "voor",
+        "cs": "před",
+        "pt": "antes de"
       },
       "image": {
         "path": "images/before.webp",
@@ -1027,7 +1099,10 @@
         "de": "nach",
         "es": "después de",
         "fr": "après",
-        "it": "dopo"
+        "it": "dopo",
+        "nl": "na",
+        "cs": "po",
+        "pt": "depois de"
       },
       "image": {
         "path": "images/after.webp",
@@ -1072,7 +1147,10 @@
             "durant"
           ]
         },
-        "it": "durante"
+        "it": "durante",
+        "nl": "tijdens",
+        "cs": "během",
+        "pt": "durante"
       },
       "image": {
         "path": "images/during.webp",
@@ -1107,7 +1185,10 @@
         "de": "seit",
         "es": "desde",
         "fr": "depuis",
-        "it": "da"
+        "it": "da",
+        "nl": "sinds",
+        "cs": "od",
+        "pt": "desde"
       },
       "image": {
         "path": "images/since.webp",
@@ -1141,7 +1222,10 @@
         "de": "bis",
         "es": "hasta",
         "fr": "jusqu'à",
-        "it": "fino a"
+        "it": "fino a",
+        "nl": "tot",
+        "cs": "do",
+        "pt": "até"
       },
       "image": {
         "path": "images/till.webp",
@@ -1171,7 +1255,10 @@
         "de": "gegen",
         "es": "contra",
         "fr": "contre",
-        "it": "contro"
+        "it": "contro",
+        "nl": "tegen",
+        "cs": "proti",
+        "pt": "contra"
       },
       "image": {
         "path": "images/against.webp",
@@ -1233,7 +1320,10 @@
             "eccetto",
             "salvo"
           ]
-        }
+        },
+        "nl": "behalve",
+        "cs": "kromě",
+        "pt": "exceto"
       },
       "image": {
         "path": "images/except.webp",
@@ -1273,7 +1363,10 @@
           "alternates": [
             "al posto di"
           ]
-        }
+        },
+        "nl": "in plaats van",
+        "cs": "místo",
+        "pt": "em vez de"
       },
       "image": {
         "path": "images/instead-of.webp",
@@ -1325,7 +1418,10 @@
             "d'après"
           ]
         },
-        "it": "secondo"
+        "it": "secondo",
+        "nl": "volgens",
+        "cs": "podle",
+        "pt": "de acordo com"
       },
       "image": {
         "path": "images/according-to.webp",
@@ -1350,7 +1446,10 @@
         "de": "dank",
         "es": "gracias a",
         "fr": "grâce à",
-        "it": "grazie a"
+        "it": "grazie a",
+        "nl": "dankzij",
+        "cs": "díky",
+        "pt": "graças a"
       },
       "image": {
         "path": "images/thanks-to.webp",
@@ -1396,7 +1495,10 @@
           "alternates": [
             "per"
           ]
-        }
+        },
+        "nl": "vanwege",
+        "cs": "kvůli",
+        "pt": "devido a"
       },
       "image": {
         "path": "images/because-of.webp",
@@ -1435,7 +1537,10 @@
         "de": "wie",
         "es": "como",
         "fr": "comme",
-        "it": "come"
+        "it": "come",
+        "nl": "zoals",
+        "cs": "jako",
+        "pt": "como"
       },
       "image": {
         "path": "images/like.webp",
@@ -1468,7 +1573,10 @@
         "de": "bei",
         "es": "en casa de",
         "fr": "chez",
-        "it": "da"
+        "it": "da",
+        "nl": "bij",
+        "cs": "u",
+        "pt": "na casa de alguém"
       },
       "image": {
         "path": "images/at-somebody-s-place.webp",

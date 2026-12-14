@@ -33,7 +33,10 @@
           "alternates": [
             "adesso"
           ]
-        }
+        },
+        "nl": "nu",
+        "cs": "teď",
+        "pt": "agora"
       },
       "image": {
         "path": "images/now.webp",
@@ -63,7 +66,10 @@
         "de": "heute",
         "es": "hoy",
         "fr": "aujourd'hui",
-        "it": "oggi"
+        "it": "oggi",
+        "nl": "vandaag",
+        "cs": "dnes",
+        "pt": "hoje"
       },
       "image": {
         "path": "images/today.webp",
@@ -88,7 +94,10 @@
         "de": "morgen",
         "es": "mañana",
         "fr": "demain",
-        "it": "domani"
+        "it": "domani",
+        "nl": "morgen",
+        "cs": "zítra",
+        "pt": "amanhã"
       },
       "image": {
         "path": "images/tomorrow.webp",
@@ -118,7 +127,10 @@
         "de": "gestern",
         "es": "ayer",
         "fr": "hier",
-        "it": "ieri"
+        "it": "ieri",
+        "nl": "gisteren",
+        "cs": "včera",
+        "pt": "ontem"
       },
       "image": {
         "path": "images/yesterday.webp",
@@ -143,7 +155,10 @@
         "de": "übermorgen",
         "es": "pasado mañana",
         "fr": "après-demain",
-        "it": "dopodomani"
+        "it": "dopodomani",
+        "nl": "overmorgen",
+        "cs": "pozítří",
+        "pt": "depois de amanhã"
       },
       "image": {
         "path": "images/the-day-after-tomorrow.webp",
@@ -178,7 +193,10 @@
           "alternates": [
             "ieri l'altro"
           ]
-        }
+        },
+        "nl": "eergisteren",
+        "cs": "předevčírem",
+        "pt": "anteontem"
       },
       "image": {
         "path": "images/the-day-before-yesterday.webp",
@@ -221,7 +239,10 @@
             "à ce moment-là"
           ]
         },
-        "it": "allora"
+        "it": "allora",
+        "nl": "toen",
+        "cs": "tehdy",
+        "pt": "naquela época"
       },
       "image": {
         "path": "images/at-that-time.webp",
@@ -285,7 +306,10 @@
           "alternates": [
             "dopo"
           ]
-        }
+        },
+        "nl": "dan",
+        "cs": "tehdy",
+        "pt": "então"
       },
       "image": {
         "path": "images/then.webp",
@@ -320,7 +344,10 @@
         },
         "es": "ya",
         "fr": "déjà",
-        "it": "già"
+        "it": "già",
+        "nl": "al",
+        "cs": "už",
+        "pt": "já"
       },
       "image": {
         "path": "images/already.webp",
@@ -377,7 +404,10 @@
             "toujours"
           ]
         },
-        "it": "ancora"
+        "it": "ancora",
+        "nl": "nog",
+        "cs": "ještě",
+        "pt": "ainda"
       },
       "image": {
         "path": "images/still-adverb.webp",
@@ -407,7 +437,10 @@
           ]
         },
         "fr": "pas encore",
-        "it": "non ancora"
+        "it": "non ancora",
+        "nl": "nog niet",
+        "cs": "ještě ne",
+        "pt": "ainda não"
       },
       "image": {
         "path": "images/not-yet.webp",
@@ -453,7 +486,10 @@
           "alternates": [
             "fra poco"
           ]
-        }
+        },
+        "nl": "binnenkort",
+        "cs": "brzy",
+        "pt": "em breve"
       },
       "image": {
         "path": "images/soon.webp",
@@ -499,7 +535,10 @@
           "alternates": [
             "dopo"
           ]
-        }
+        },
+        "nl": "later",
+        "cs": "pozdější",
+        "pt": "mais tarde"
       },
       "image": {
         "path": "images/later.webp",
@@ -524,7 +563,10 @@
         "de": "früh",
         "es": "temprano",
         "fr": "tôt",
-        "it": "presto"
+        "it": "presto",
+        "nl": "vroeg",
+        "cs": "časně",
+        "pt": "cedo"
       },
       "image": {
         "path": "images/early-adverb.webp",
@@ -549,7 +591,10 @@
         "de": "spät",
         "es": "tarde",
         "fr": "tard",
-        "it": "tardi"
+        "it": "tardi",
+        "nl": "laat",
+        "cs": "pozdě",
+        "pt": "tarde"
       },
       "image": {
         "path": "images/late.webp",
@@ -600,7 +645,10 @@
             "auparavant"
           ]
         },
-        "it": "prima"
+        "it": "prima",
+        "nl": "eerder",
+        "cs": "dříve",
+        "pt": "antes"
       },
       "image": {
         "path": "images/earlier.webp",
@@ -665,7 +713,10 @@
           "alternates": [
             "di recente"
           ]
-        }
+        },
+        "nl": "onlangs",
+        "cs": "nedávno",
+        "pt": "recentemente"
       },
       "image": {
         "path": "images/recently.webp",
@@ -718,7 +769,10 @@
           "alternates": [
             "proprio ora"
           ]
-        }
+        },
+        "nl": "zojuist",
+        "cs": "akorát",
+        "pt": "agora mesmo"
       },
       "image": {
         "path": "images/just-now.webp",
@@ -784,7 +838,10 @@
           "alternates": [
             "immediatamente"
           ]
-        }
+        },
+        "nl": "meteen",
+        "cs": "rovnou",
+        "pt": "imediatamente"
       },
       "image": {
         "path": "images/right-away.webp",
@@ -834,7 +891,10 @@
           "alternates": [
             "improvvisamente"
           ]
-        }
+        },
+        "nl": "plotseling",
+        "cs": "náhle",
+        "pt": "de repente"
       },
       "image": {
         "path": "images/suddenly.webp",
@@ -898,7 +958,10 @@
           "alternates": [
             "all'inizio"
           ]
-        }
+        },
+        "nl": "eerst",
+        "cs": "zpočátku",
+        "pt": "no começo"
       },
       "image": {
         "path": "images/at-first.webp",
@@ -962,7 +1025,10 @@
           "alternates": [
             "intanto"
           ]
-        }
+        },
+        "nl": "ondertussen",
+        "cs": "mezitím",
+        "pt": "enquanto isso"
       },
       "image": {
         "path": "images/meanwhile.webp",
@@ -1027,7 +1093,10 @@
             "per adesso",
             "finora"
           ]
-        }
+        },
+        "nl": "voor nu",
+        "cs": "zatím",
+        "pt": "por enquanto"
       },
       "image": {
         "path": "images/for-now.webp",
@@ -1076,7 +1145,10 @@
           "alternates": [
             "puntuale"
           ]
-        }
+        },
+        "nl": "op tijd",
+        "cs": "přesný",
+        "pt": "na hora"
       },
       "image": {
         "path": "images/on-time.webp",
@@ -1117,7 +1189,10 @@
           "alternates": [
             "tanto tempo fa"
           ]
-        }
+        },
+        "nl": "lang geleden",
+        "cs": "dávno",
+        "pt": "há muito tempo"
       },
       "image": {
         "path": "images/long-ago.webp",
@@ -1155,7 +1230,10 @@
           "alternates": [
             "per molto tempo"
           ]
-        }
+        },
+        "nl": "lang",
+        "cs": "dlouho",
+        "pt": "por muito tempo"
       },
       "image": {
         "path": "images/for-a-long-time.webp",
@@ -1185,7 +1263,10 @@
         "de": "vor",
         "es": "hace",
         "fr": "il y a",
-        "it": "fa"
+        "it": "fa",
+        "nl": "geleden",
+        "cs": "před",
+        "pt": "há"
       },
       "image": {
         "path": "images/ago.webp",
@@ -1210,7 +1291,10 @@
         "de": "für immer",
         "es": "para siempre",
         "fr": "pour toujours",
-        "it": "per sempre"
+        "it": "per sempre",
+        "nl": "voor altijd",
+        "cs": "navždy",
+        "pt": "para sempre"
       },
       "image": {
         "path": "images/forever.webp",
@@ -1235,7 +1319,10 @@
         "de": "immer",
         "es": "siempre",
         "fr": "toujours",
-        "it": "sempre"
+        "it": "sempre",
+        "nl": "altijd",
+        "cs": "vždy",
+        "pt": "sempre"
       },
       "image": {
         "path": "images/always.webp",
@@ -1292,7 +1379,10 @@
           "alternates": [
             "solitamente"
           ]
-        }
+        },
+        "nl": "meestal",
+        "cs": "obvykle",
+        "pt": "geralmente"
       },
       "image": {
         "path": "images/usually.webp",
@@ -1323,7 +1413,10 @@
           ]
         },
         "fr": "souvent",
-        "it": "spesso"
+        "it": "spesso",
+        "nl": "vaak",
+        "cs": "často",
+        "pt": "frequentemente"
       },
       "image": {
         "path": "images/often.webp",
@@ -1371,7 +1464,10 @@
             "qualche volta",
             "talvolta"
           ]
-        }
+        },
+        "nl": "soms",
+        "cs": "někdy",
+        "pt": "às vezes"
       },
       "image": {
         "path": "images/sometimes.webp",
@@ -1410,7 +1506,10 @@
           "alternates": [
             "di rado"
           ]
-        }
+        },
+        "nl": "zelden",
+        "cs": "zřídka",
+        "pt": "raramente"
       },
       "image": {
         "path": "images/rarely.webp",
@@ -1445,7 +1544,10 @@
           ]
         },
         "fr": "jamais",
-        "it": "mai"
+        "it": "mai",
+        "nl": "nooit",
+        "cs": "nikdy",
+        "pt": "nunca"
       },
       "image": {
         "path": "images/never.webp",
@@ -1495,7 +1597,10 @@
             "jamais"
           ]
         },
-        "it": "mai"
+        "it": "mai",
+        "nl": "ooit",
+        "cs": "někdy",
+        "pt": "alguma vez"
       },
       "image": {
         "path": "images/ever.webp",
@@ -1560,7 +1665,10 @@
           "alternates": [
             "ancora"
           ]
-        }
+        },
+        "nl": "opnieuw",
+        "cs": "opět",
+        "pt": "de novo"
       },
       "image": {
         "path": "images/again.webp",
@@ -1601,7 +1709,10 @@
         "de": "einmal",
         "es": "una vez",
         "fr": "une fois",
-        "it": "una volta"
+        "it": "una volta",
+        "nl": "eenmaal",
+        "cs": "jednou",
+        "pt": "uma vez"
       },
       "image": {
         "path": "images/once.webp",

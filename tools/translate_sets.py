@@ -204,7 +204,7 @@ def main():
             for ex, text in zip(word.get("examples", []), new["examples"]):
                 if text: ex.setdefault("translations", {})[lang] = text
         path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n")
-        (path.parent / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1) + "\n")
+        (path.parent / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=2) + "\n")
     print("applied; run tools/build.py")
 
 if __name__ == "__main__":

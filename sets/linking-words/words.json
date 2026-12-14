@@ -23,7 +23,10 @@
           ]
         },
         "fr": "et",
-        "it": "e"
+        "it": "e",
+        "nl": "en",
+        "cs": "a",
+        "pt": "e"
       },
       "image": {
         "path": "images/and.webp",
@@ -53,7 +56,10 @@
         "de": "aber",
         "es": "pero",
         "fr": "mais",
-        "it": "ma"
+        "it": "ma",
+        "nl": "maar",
+        "cs": "ale",
+        "pt": "mas"
       },
       "image": {
         "path": "images/but.webp",
@@ -88,7 +94,10 @@
         "de": "oder",
         "es": "o",
         "fr": "ou",
-        "it": "o"
+        "it": "o",
+        "nl": "of",
+        "cs": "nebo",
+        "pt": "ou"
       },
       "image": {
         "path": "images/or.webp",
@@ -133,7 +142,10 @@
           "alternates": [
             "poiché"
           ]
-        }
+        },
+        "nl": "omdat",
+        "cs": "protože",
+        "pt": "porque"
       },
       "image": {
         "path": "images/because.webp",
@@ -188,7 +200,10 @@
           "alternates": [
             "allora"
           ]
-        }
+        },
+        "nl": "dus",
+        "cs": "aby",
+        "pt": "então"
       },
       "image": {
         "path": "images/so-conjunction.webp",
@@ -223,7 +238,10 @@
         },
         "es": "si",
         "fr": "si",
-        "it": "se"
+        "it": "se",
+        "nl": "als",
+        "cs": "jestliže",
+        "pt": "se"
       },
       "image": {
         "path": "images/if.webp",
@@ -272,7 +290,10 @@
             "benché",
             "anche se"
           ]
-        }
+        },
+        "nl": "hoewel",
+        "cs": "ačkoliv",
+        "pt": "embora"
       },
       "examples": [
         {
@@ -285,7 +306,10 @@
             "de": "Obwohl es regnete, sind wir spazieren gegangen.",
             "es": "Aunque llovía, salimos a pasear.",
             "fr": "Bien qu'il pleuve, nous sommes allés nous promener.",
-            "it": "Sebbene piovesse, siamo andati a fare una passeggiata."
+            "it": "Sebbene piovesse, siamo andati a fare una passeggiata.",
+            "nl": "Hoewel het regende, gingen we een wandeling maken.",
+            "cs": "Ačkoli pršelo, šli jsme na procházku.",
+            "pt": "Embora estivesse chovendo, fomos dar uma caminhada."
           }
         }
       ],
@@ -337,7 +361,10 @@
             "tandis que"
           ]
         },
-        "it": "mentre"
+        "it": "mentre",
+        "nl": "terwijl",
+        "cs": "zatímco",
+        "pt": "enquanto"
       },
       "image": {
         "path": "images/while-conjunction.webp",
@@ -387,7 +414,10 @@
           "alternates": [
             "salvo che"
           ]
-        }
+        },
+        "nl": "tenzij",
+        "cs": "dokud ne",
+        "pt": "a menos que"
       },
       "image": {
         "path": "images/unless.webp",
@@ -432,7 +462,10 @@
           "alternates": [
             "fino a quando"
           ]
-        }
+        },
+        "nl": "tot",
+        "cs": "dokud",
+        "pt": "até"
       },
       "image": {
         "path": "images/until.webp",
@@ -482,7 +515,10 @@
           "alternates": [
             "però"
           ]
-        }
+        },
+        "nl": "echter",
+        "cs": "však",
+        "pt": "no entanto"
       },
       "examples": [
         {
@@ -495,7 +531,10 @@
             "de": "Der Plan ist gut. Er ist jedoch zu teuer.",
             "es": "El plan es bueno. Sin embargo, es demasiado caro.",
             "fr": "Le plan est bon. Cependant, il est trop cher.",
-            "it": "Il piano è buono. Tuttavia, è troppo costoso."
+            "it": "Il piano è buono. Tuttavia, è troppo costoso.",
+            "nl": "Het plan is goed. Het is echter te duur.",
+            "cs": "Plán je dobrý. Je však příliš drahý.",
+            "pt": "O plano é bom. No entanto, é muito caro."
           }
         }
       ],
@@ -557,7 +596,10 @@
           "alternates": [
             "di conseguenza"
           ]
-        }
+        },
+        "nl": "daarom",
+        "cs": "proto",
+        "pt": "portanto"
       },
       "image": {
         "path": "images/therefore.webp",
@@ -597,7 +639,10 @@
         "de": "auch",
         "es": "también",
         "fr": "aussi",
-        "it": "anche"
+        "it": "anche",
+        "nl": "ook",
+        "cs": "také",
+        "pt": "também"
       },
       "image": {
         "path": "images/also.webp",
@@ -642,7 +687,10 @@
           "alternates": [
             "al suo posto"
           ]
-        }
+        },
+        "nl": "in plaats daarvan",
+        "cs": "namísto",
+        "pt": "em vez de"
       },
       "image": {
         "path": "images/instead.webp",
@@ -697,7 +745,10 @@
           "alternates": [
             "per di più"
           ]
-        }
+        },
+        "nl": "naast",
+        "cs": "kromě",
+        "pt": "além disso"
       },
       "image": {
         "path": "images/besides.webp",
@@ -752,7 +803,10 @@
           "alternates": [
             "alla fine"
           ]
-        }
+        },
+        "nl": "eindelijk",
+        "cs": "konečně",
+        "pt": "finalmente"
       },
       "image": {
         "path": "images/finally.webp",
@@ -812,7 +866,10 @@
           "alternates": [
             "in effetti"
           ]
-        }
+        },
+        "nl": "eigenlijk",
+        "cs": "opravdu",
+        "pt": "na verdade"
       },
       "image": {
         "path": "images/actually.webp",
@@ -858,7 +915,10 @@
         },
         "es": "probablemente",
         "fr": "probablement",
-        "it": "probabilmente"
+        "it": "probabilmente",
+        "nl": "waarschijnlijk",
+        "cs": "asi",
+        "pt": "provavelmente"
       },
       "image": {
         "path": "images/probably.webp",
@@ -910,7 +970,10 @@
             "certamente",
             "naturalmente"
           ]
-        }
+        },
+        "nl": "natuurlijk",
+        "cs": "samozřejmě",
+        "pt": "claro"
       },
       "image": {
         "path": "images/of-course.webp",
@@ -958,7 +1021,10 @@
           "alternates": [
             "malgrado"
           ]
-        }
+        },
+        "nl": "ondanks",
+        "cs": "přes",
+        "pt": "apesar de"
       },
       "image": {
         "path": "images/despite.webp",
@@ -983,7 +1049,10 @@
         "de": "dass",
         "es": "que",
         "fr": "que",
-        "it": "che"
+        "it": "che",
+        "nl": "dat",
+        "cs": "že",
+        "pt": "que"
       },
       "image": {
         "path": "images/that-conjunction.webp",
@@ -1028,7 +1097,10 @@
           "alternates": [
             "che"
           ]
-        }
+        },
+        "nl": "dan",
+        "cs": "než",
+        "pt": "do que"
       },
       "image": {
         "path": "images/than.webp",
@@ -1090,7 +1162,10 @@
             "siccome",
             "dato che"
           ]
-        }
+        },
+        "nl": "aangezien",
+        "cs": "jak",
+        "pt": "como"
       },
       "image": {
         "path": "images/as.webp",
@@ -1151,7 +1226,10 @@
             "affinché",
             "per"
           ]
-        }
+        },
+        "nl": "zodat",
+        "cs": "aby",
+        "pt": "para que"
       },
       "image": {
         "path": "images/so-that.webp",
@@ -1201,7 +1279,10 @@
           "alternates": [
             "non appena"
           ]
-        }
+        },
+        "nl": "zodra",
+        "cs": "jakmile",
+        "pt": "assim que"
       },
       "image": {
         "path": "images/as-soon-as.webp",
@@ -1226,7 +1307,10 @@
         "de": "ob",
         "es": "si",
         "fr": "si",
-        "it": "se"
+        "it": "se",
+        "nl": "of",
+        "cs": "zda",
+        "pt": "se"
       },
       "image": {
         "path": "images/whether.webp",
@@ -1271,7 +1355,10 @@
             "ou ... ou"
           ]
         },
-        "it": "o ... o"
+        "it": "o ... o",
+        "nl": "ofwel ... of",
+        "cs": "buď ... nebo",
+        "pt": "ou ... ou"
       },
       "image": {
         "path": "images/either-or.webp",
@@ -1296,7 +1383,10 @@
         "de": "weder ... noch",
         "es": "ni ... ni",
         "fr": "ni ... ni",
-        "it": "né ... né"
+        "it": "né ... né",
+        "nl": "noch ... noch",
+        "cs": "ani ... ani",
+        "pt": "nem ... nem"
       },
       "image": {
         "path": "images/neither-nor.webp",
@@ -1336,7 +1426,10 @@
           ]
         },
         "fr": "non seulement ... mais aussi",
-        "it": "non solo ... ma anche"
+        "it": "non solo ... ma anche",
+        "nl": "niet alleen ... maar ook",
+        "cs": "nejen ... ale také",
+        "pt": "não só ... mas também"
       },
       "image": {
         "path": "images/not-only-but-also.webp",
@@ -1386,7 +1479,10 @@
           "alternates": [
             "sia ... che"
           ]
-        }
+        },
+        "nl": "zowel ... als",
+        "cs": "jak ... tak",
+        "pt": "tanto ... quanto"
       },
       "image": {
         "path": "images/both-and.webp",
@@ -1437,7 +1533,10 @@
         },
         "es": "como si",
         "fr": "comme si",
-        "it": "come se"
+        "it": "come se",
+        "nl": "alsof",
+        "cs": "jako by",
+        "pt": "como se"
       },
       "image": {
         "path": "images/as-if.webp",
@@ -1480,7 +1579,10 @@
           ]
         },
         "fr": "même si",
-        "it": "anche se"
+        "it": "anche se",
+        "nl": "zelfs als",
+        "cs": "bez ohledu na",
+        "pt": "mesmo que"
       },
       "image": {
         "path": "images/even-if.webp",
@@ -1536,7 +1638,10 @@
             "in caso",
             "casomai"
           ]
-        }
+        },
+        "nl": "voor het geval dat",
+        "cs": "v případě",
+        "pt": "em caso de"
       },
       "image": {
         "path": "images/in-case.webp",
@@ -1603,7 +1708,10 @@
             "purché",
             "a patto che"
           ]
-        }
+        },
+        "nl": "zolang",
+        "cs": "dokud",
+        "pt": "enquanto"
       },
       "image": {
         "path": "images/as-long-as.webp",
@@ -1659,7 +1767,10 @@
           "alternates": [
             "invece"
           ]
-        }
+        },
+        "nl": "terwijl",
+        "cs": "zatímco",
+        "pt": "ao passo que"
       },
       "image": {
         "path": "images/whereas.webp",
@@ -1719,7 +1830,10 @@
             "autrement"
           ]
         },
-        "it": "altrimenti"
+        "it": "altrimenti",
+        "nl": "anders",
+        "cs": "jinak",
+        "pt": "senão"
       },
       "image": {
         "path": "images/otherwise.webp",
@@ -1785,7 +1899,10 @@
             "comunque",
             "eppure"
           ]
-        }
+        },
+        "nl": "niettemin",
+        "cs": "nicméně",
+        "pt": "no entanto"
       },
       "image": {
         "path": "images/nevertheless.webp",
@@ -1818,7 +1935,10 @@
           "alternates": [
             "ad esempio"
           ]
-        }
+        },
+        "nl": "bijvoorbeeld",
+        "cs": "například",
+        "pt": "por exemplo"
       },
       "image": {
         "path": "images/for-example.webp",
@@ -1886,7 +2006,10 @@
             "in altre parole",
             "ossia"
           ]
-        }
+        },
+        "nl": "dat wil zeggen",
+        "cs": "jinými slovy",
+        "pt": "ou seja"
       },
       "image": {
         "path": "images/that-is.webp",
@@ -1931,7 +2054,10 @@
           "alternates": [
             "d'altro canto"
           ]
-        }
+        },
+        "nl": "aan de andere kant",
+        "cs": "na druhou stranu",
+        "pt": "por outro lado"
       },
       "image": {
         "path": "images/on-the-other-hand.webp",
@@ -1970,7 +2096,10 @@
             "innanzitutto",
             "primo"
           ]
-        }
+        },
+        "nl": "ten eerste",
+        "cs": "za prvé",
+        "pt": "em primeiro lugar"
       },
       "image": {
         "path": "images/firstly.webp",
@@ -2000,7 +2129,10 @@
           "alternates": [
             "secondo"
           ]
-        }
+        },
+        "nl": "ten tweede",
+        "cs": "za druhé",
+        "pt": "em segundo lugar"
       },
       "image": {
         "path": "images/secondly.webp",
@@ -2058,7 +2190,10 @@
           "alternates": [
             "infine"
           ]
-        }
+        },
+        "nl": "uiteindelijk",
+        "cs": "nakonec",
+        "pt": "no final"
       },
       "image": {
         "path": "images/in-the-end.webp",
@@ -2126,7 +2261,10 @@
           "alternates": [
             "in ogni caso"
           ]
-        }
+        },
+        "nl": "hoe dan ook",
+        "cs": "v každém případě",
+        "pt": "de qualquer forma"
       },
       "image": {
         "path": "images/anyway.webp",
@@ -2184,7 +2322,10 @@
             "du moins"
           ]
         },
-        "it": "almeno"
+        "it": "almeno",
+        "nl": "minstens",
+        "cs": "alespoň",
+        "pt": "pelo menos"
       },
       "image": {
         "path": "images/at-least.webp",
@@ -2250,7 +2391,10 @@
             "specialmente",
             "in particolare"
           ]
-        }
+        },
+        "nl": "vooral",
+        "cs": "obzvlášť",
+        "pt": "especialmente"
       },
       "image": {
         "path": "images/especially.webp",
@@ -2301,7 +2445,10 @@
         },
         "es": "en general",
         "fr": "en général",
-        "it": "in generale"
+        "it": "in generale",
+        "nl": "in het algemeen",
+        "cs": "vůbec",
+        "pt": "em geral"
       },
       "image": {
         "path": "images/in-general.webp",
@@ -2365,7 +2512,10 @@
           "alternates": [
             "per questo"
           ]
-        }
+        },
+        "nl": "daarom",
+        "cs": "proto",
+        "pt": "por isso"
       },
       "image": {
         "path": "images/that-s-why.webp",

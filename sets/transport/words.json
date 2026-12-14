@@ -46,6 +46,19 @@
             "macchina",
             "l'auto"
           ]
+        },
+        "nl": {
+          "text": "de auto",
+          "alternates": [
+            "auto"
+          ]
+        },
+        "cs": "auto",
+        "pt": {
+          "text": "o carro",
+          "alternates": [
+            "carro"
+          ]
         }
       },
       "image": {
@@ -93,6 +106,19 @@
             "autobus",
             "il bus"
           ]
+        },
+        "nl": {
+          "text": "de bus",
+          "alternates": [
+            "bus"
+          ]
+        },
+        "cs": "autobus",
+        "pt": {
+          "text": "o ônibus",
+          "alternates": [
+            "ônibus"
+          ]
         }
       },
       "image": {
@@ -138,6 +164,19 @@
           "text": "il tram",
           "alternates": [
             "tram"
+          ]
+        },
+        "nl": {
+          "text": "de tram",
+          "alternates": [
+            "tram"
+          ]
+        },
+        "cs": "tramvaj",
+        "pt": {
+          "text": "o bonde",
+          "alternates": [
+            "bonde"
           ]
         }
       },
@@ -189,6 +228,19 @@
             "metropolitana",
             "la metro"
           ]
+        },
+        "nl": {
+          "text": "de metro",
+          "alternates": [
+            "metro"
+          ]
+        },
+        "cs": "podzemí",
+        "pt": {
+          "text": "o metrô",
+          "alternates": [
+            "metrô"
+          ]
         }
       },
       "image": {
@@ -233,6 +285,19 @@
           "text": "il treno",
           "alternates": [
             "treno"
+          ]
+        },
+        "nl": {
+          "text": "de trein",
+          "alternates": [
+            "trein"
+          ]
+        },
+        "cs": "vlak",
+        "pt": {
+          "text": "o trem",
+          "alternates": [
+            "trem"
           ]
         }
       },
@@ -279,6 +344,19 @@
           "alternates": [
             "aereo"
           ]
+        },
+        "nl": {
+          "text": "het vliegtuig",
+          "alternates": [
+            "vliegtuig"
+          ]
+        },
+        "cs": "rovina",
+        "pt": {
+          "text": "o avião",
+          "alternates": [
+            "avião"
+          ]
         }
       },
       "image": {
@@ -324,6 +402,19 @@
           "text": "la nave",
           "alternates": [
             "nave"
+          ]
+        },
+        "nl": {
+          "text": "het schip",
+          "alternates": [
+            "schip"
+          ]
+        },
+        "cs": "loď",
+        "pt": {
+          "text": "o navio",
+          "alternates": [
+            "navio"
           ]
         }
       },
@@ -377,6 +468,19 @@
             "bicicletta",
             "la bici"
           ]
+        },
+        "nl": {
+          "text": "de fiets",
+          "alternates": [
+            "fiets"
+          ]
+        },
+        "cs": "kolo",
+        "pt": {
+          "text": "a bicicleta",
+          "alternates": [
+            "bicicleta"
+          ]
         }
       },
       "image": {
@@ -421,6 +525,19 @@
           "text": "il taxi",
           "alternates": [
             "taxi"
+          ]
+        },
+        "nl": {
+          "text": "de taxi",
+          "alternates": [
+            "taxi"
+          ]
+        },
+        "cs": "taxi",
+        "pt": {
+          "text": "o táxi",
+          "alternates": [
+            "táxi"
           ]
         }
       },
@@ -469,6 +586,19 @@
           "alternates": [
             "biglietto"
           ]
+        },
+        "nl": {
+          "text": "het kaartje",
+          "alternates": [
+            "kaartje"
+          ]
+        },
+        "cs": "lístek",
+        "pt": {
+          "text": "a passagem",
+          "alternates": [
+            "passagem"
+          ]
         }
       },
       "examples": [
@@ -482,7 +612,10 @@
             "de": "Eine Hin- und Rückfahrkarte, bitte.",
             "es": "Un billete de ida y vuelta, por favor.",
             "fr": "Un billet aller-retour, s'il vous plaît.",
-            "it": "Un biglietto di andata e ritorno, per favore."
+            "it": "Un biglietto di andata e ritorno, per favore.",
+            "nl": "Een retour, alstublieft.",
+            "cs": "Zpáteční jízdenku, prosím.",
+            "pt": "Uma passagem de ida e volta, por favor."
           }
         }
       ],
@@ -528,6 +661,19 @@
           "text": "la fermata",
           "alternates": [
             "fermata"
+          ]
+        },
+        "nl": {
+          "text": "de stop",
+          "alternates": [
+            "stop"
+          ]
+        },
+        "cs": "zastávka",
+        "pt": {
+          "text": "a parada",
+          "alternates": [
+            "parada"
           ]
         }
       },
@@ -591,6 +737,19 @@
           "alternates": [
             "stazione"
           ]
+        },
+        "nl": {
+          "text": "het station",
+          "alternates": [
+            "station"
+          ]
+        },
+        "cs": "stanice",
+        "pt": {
+          "text": "a estação",
+          "alternates": [
+            "estação"
+          ]
         }
       },
       "image": {
@@ -643,6 +802,19 @@
             "binario",
             "la banchina"
           ]
+        },
+        "nl": {
+          "text": "het perron",
+          "alternates": [
+            "perron"
+          ]
+        },
+        "cs": "nástupiště",
+        "pt": {
+          "text": "a plataforma",
+          "alternates": [
+            "plataforma"
+          ]
         }
       },
       "image": {
@@ -693,6 +865,19 @@
           "alternates": [
             "orario"
           ]
+        },
+        "nl": {
+          "text": "het rooster",
+          "alternates": [
+            "rooster"
+          ]
+        },
+        "cs": "harmonogram",
+        "pt": {
+          "text": "o horário",
+          "alternates": [
+            "horário"
+          ]
         }
       },
       "image": {
@@ -738,6 +923,19 @@
           "text": "la strada",
           "alternates": [
             "strada"
+          ]
+        },
+        "nl": {
+          "text": "de weg",
+          "alternates": [
+            "weg"
+          ]
+        },
+        "cs": "cesta",
+        "pt": {
+          "text": "a estrada",
+          "alternates": [
+            "estrada"
           ]
         }
       },
@@ -786,6 +984,19 @@
           "alternates": [
             "ingorgo"
           ]
+        },
+        "nl": {
+          "text": "de file",
+          "alternates": [
+            "file"
+          ]
+        },
+        "cs": "zácpa",
+        "pt": {
+          "text": "o engarrafamento",
+          "alternates": [
+            "engarrafamento"
+          ]
         }
       },
       "image": {
@@ -832,6 +1043,19 @@
           "alternates": [
             "passeggero"
           ]
+        },
+        "nl": {
+          "text": "de passagier",
+          "alternates": [
+            "passagier"
+          ]
+        },
+        "cs": "cestující",
+        "pt": {
+          "text": "o passageiro",
+          "alternates": [
+            "passageiro"
+          ]
         }
       },
       "image": {
@@ -877,7 +1101,10 @@
           ]
         },
         "fr": "conduire",
-        "it": "guidare"
+        "it": "guidare",
+        "nl": "rijden",
+        "cs": "řídit",
+        "pt": "dirigir"
       },
       "image": {
         "path": "images/to-drive.webp",
@@ -907,7 +1134,10 @@
           ]
         },
         "fr": "monter",
-        "it": "salire"
+        "it": "salire",
+        "nl": "overweg kunnen",
+        "cs": "nastoupit",
+        "pt": "dar-se bem"
       },
       "image": {
         "path": "images/to-get-on.webp",
@@ -937,7 +1167,10 @@
           ]
         },
         "fr": "descendre",
-        "it": "scendere"
+        "it": "scendere",
+        "nl": "uitstappen",
+        "cs": "vystoupit",
+        "pt": "descer"
       },
       "examples": [
         {
@@ -950,7 +1183,10 @@
             "de": "Wir steigen an der nächsten Haltestelle aus.",
             "es": "Nos bajamos en la próxima parada.",
             "fr": "Nous descendons au prochain arrêt.",
-            "it": "Scendiamo alla prossima fermata."
+            "it": "Scendiamo alla prossima fermata.",
+            "nl": "We stappen uit bij de volgende halte.",
+            "cs": "Vystupujeme na příští zastávce.",
+            "pt": "Descemos na próxima parada."
           }
         }
       ],
@@ -997,7 +1233,10 @@
             "faire une correspondance"
           ]
         },
-        "it": "cambiare"
+        "it": "cambiare",
+        "nl": "veranderen",
+        "cs": "změnit",
+        "pt": "mudar"
       },
       "image": {
         "path": "images/to-change.webp",
@@ -1048,6 +1287,19 @@
             "moto",
             "motocicletta"
           ]
+        },
+        "nl": {
+          "text": "de motorfiets",
+          "alternates": [
+            "motorfiets"
+          ]
+        },
+        "cs": "motorka",
+        "pt": {
+          "text": "a motocicleta",
+          "alternates": [
+            "motocicleta"
+          ]
         }
       },
       "image": {
@@ -1097,6 +1349,19 @@
             "camion",
             "autocarro"
           ]
+        },
+        "nl": {
+          "text": "de vrachtwagen",
+          "alternates": [
+            "vrachtwagen"
+          ]
+        },
+        "cs": "kamión",
+        "pt": {
+          "text": "o caminhão",
+          "alternates": [
+            "caminhão"
+          ]
         }
       },
       "image": {
@@ -1141,6 +1406,19 @@
           "text": "l'elicottero",
           "alternates": [
             "elicottero"
+          ]
+        },
+        "nl": {
+          "text": "de helikopter",
+          "alternates": [
+            "helikopter"
+          ]
+        },
+        "cs": "vrtulník",
+        "pt": {
+          "text": "o helicóptero",
+          "alternates": [
+            "helicóptero"
           ]
         }
       },
@@ -1191,6 +1469,19 @@
           "alternates": [
             "barca"
           ]
+        },
+        "nl": {
+          "text": "de boot",
+          "alternates": [
+            "boot"
+          ]
+        },
+        "cs": "člun",
+        "pt": {
+          "text": "o barco",
+          "alternates": [
+            "barco"
+          ]
         }
       },
       "image": {
@@ -1235,6 +1526,19 @@
           "text": "la benzina",
           "alternates": [
             "benzina"
+          ]
+        },
+        "nl": {
+          "text": "de benzine",
+          "alternates": [
+            "benzine"
+          ]
+        },
+        "cs": "benzín",
+        "pt": {
+          "text": "o gasolina",
+          "alternates": [
+            "gasolina"
           ]
         }
       },
@@ -1300,6 +1604,19 @@
             "distributore di benzina",
             "distributore"
           ]
+        },
+        "nl": {
+          "text": "het tankstation",
+          "alternates": [
+            "tankstation"
+          ]
+        },
+        "cs": "pumpa",
+        "pt": {
+          "text": "o posto de gasolina",
+          "alternates": [
+            "posto de gasolina"
+          ]
         }
       },
       "image": {
@@ -1344,6 +1661,19 @@
           "text": "il pedone",
           "alternates": [
             "pedone"
+          ]
+        },
+        "nl": {
+          "text": "de voetganger",
+          "alternates": [
+            "voetganger"
+          ]
+        },
+        "cs": "chodec",
+        "pt": {
+          "text": "o pedestre",
+          "alternates": [
+            "pedestre"
           ]
         }
       },
@@ -1397,6 +1727,19 @@
           "alternates": [
             "semaforo"
           ]
+        },
+        "nl": {
+          "text": "de verkeerslichten",
+          "alternates": [
+            "verkeerslichten"
+          ]
+        },
+        "cs": "semafor",
+        "pt": {
+          "text": "os semáforos",
+          "alternates": [
+            "semáforos"
+          ]
         }
       },
       "image": {
@@ -1444,6 +1787,19 @@
             "via",
             "strada"
           ]
+        },
+        "nl": {
+          "text": "de straat",
+          "alternates": [
+            "straat"
+          ]
+        },
+        "cs": "ulice",
+        "pt": {
+          "text": "a rua",
+          "alternates": [
+            "rua"
+          ]
         }
       },
       "image": {
@@ -1486,6 +1842,19 @@
         },
         "it": {
           "text": "il ponte",
+          "alternates": [
+            "ponte"
+          ]
+        },
+        "nl": {
+          "text": "de brug",
+          "alternates": [
+            "brug"
+          ]
+        },
+        "cs": "most",
+        "pt": {
+          "text": "a ponte",
           "alternates": [
             "ponte"
           ]
@@ -1546,6 +1915,19 @@
           "alternates": [
             "parcheggio"
           ]
+        },
+        "nl": {
+          "text": "de parkeerplaats",
+          "alternates": [
+            "parkeerplaats"
+          ]
+        },
+        "cs": "parkoviště",
+        "pt": {
+          "text": "o estacionamento",
+          "alternates": [
+            "estacionamento"
+          ]
         }
       },
       "image": {
@@ -1590,6 +1972,19 @@
           "text": "la velocità",
           "alternates": [
             "velocità"
+          ]
+        },
+        "nl": {
+          "text": "de snelheid",
+          "alternates": [
+            "snelheid"
+          ]
+        },
+        "cs": "rychlost",
+        "pt": {
+          "text": "a velocidade",
+          "alternates": [
+            "velocidade"
           ]
         }
       },
@@ -1659,6 +2054,19 @@
             "posto",
             "sedile"
           ]
+        },
+        "nl": {
+          "text": "de zitplaats",
+          "alternates": [
+            "zitplaats"
+          ]
+        },
+        "cs": "sedadlo",
+        "pt": {
+          "text": "o assento",
+          "alternates": [
+            "assento"
+          ]
         }
       },
       "image": {
@@ -1705,6 +2113,19 @@
           "text": "la cintura di sicurezza",
           "alternates": [
             "cintura di sicurezza"
+          ]
+        },
+        "nl": {
+          "text": "de veiligheidsgordel",
+          "alternates": [
+            "veiligheidsgordel"
+          ]
+        },
+        "cs": "bezpečnostní pás",
+        "pt": {
+          "text": "o cinto de segurança",
+          "alternates": [
+            "cinto de segurança"
           ]
         }
       },
@@ -1762,6 +2183,19 @@
           "text": "il viaggio",
           "alternates": [
             "viaggio"
+          ]
+        },
+        "nl": {
+          "text": "de reis",
+          "alternates": [
+            "reis"
+          ]
+        },
+        "cs": "cesta",
+        "pt": {
+          "text": "a viagem",
+          "alternates": [
+            "viagem"
           ]
         }
       },
@@ -1837,7 +2271,10 @@
             "garer"
           ]
         },
-        "it": "parcheggiare"
+        "it": "parcheggiare",
+        "nl": "parkeren",
+        "cs": "zaparkovat",
+        "pt": "estacionar"
       },
       "image": {
         "path": "images/to-park.webp",
@@ -1901,7 +2338,10 @@
         "de": "ankommen",
         "es": "llegar",
         "fr": "arriver",
-        "it": "arrivare"
+        "it": "arrivare",
+        "nl": "aankomen",
+        "cs": "dojít",
+        "pt": "chegar"
       },
       "image": {
         "path": "images/to-arrive.webp",
@@ -1985,7 +2425,10 @@
           "alternates": [
             "arrivare in ritardo"
           ]
-        }
+        },
+        "nl": "te laat zijn",
+        "cs": "zpozdit",
+        "pt": "estar atrasado"
       },
       "image": {
         "path": "images/to-be-late.webp",
@@ -2049,7 +2492,10 @@
         "de": "fliegen",
         "es": "volar",
         "fr": "voler",
-        "it": "volare"
+        "it": "volare",
+        "nl": "vliegen",
+        "cs": "létat",
+        "pt": "voar"
       },
       "image": {
         "path": "images/to-fly.webp",

@@ -37,6 +37,19 @@
           "alternates": [
             "notizie"
           ]
+        },
+        "nl": {
+          "text": "het nieuws",
+          "alternates": [
+            "nieuws"
+          ]
+        },
+        "cs": "noviny",
+        "pt": {
+          "text": "as notícias",
+          "alternates": [
+            "notícias"
+          ]
         }
       },
       "image": {
@@ -85,6 +98,19 @@
             "giornale",
             "il quotidiano",
             "quotidiano"
+          ]
+        },
+        "nl": {
+          "text": "de krant",
+          "alternates": [
+            "krant"
+          ]
+        },
+        "cs": "noviny",
+        "pt": {
+          "text": "o jornal",
+          "alternates": [
+            "jornal"
           ]
         }
       },
@@ -140,6 +166,19 @@
           "alternates": [
             "rivista"
           ]
+        },
+        "nl": {
+          "text": "het tijdschrift",
+          "alternates": [
+            "tijdschrift"
+          ]
+        },
+        "cs": "časopis",
+        "pt": {
+          "text": "a revista",
+          "alternates": [
+            "revista"
+          ]
         }
       },
       "image": {
@@ -184,6 +223,19 @@
           "text": "l'articolo",
           "alternates": [
             "articolo"
+          ]
+        },
+        "nl": {
+          "text": "het artikel",
+          "alternates": [
+            "artikel"
+          ]
+        },
+        "cs": "článek",
+        "pt": {
+          "text": "o artigo",
+          "alternates": [
+            "artigo"
           ]
         }
       },
@@ -232,6 +284,19 @@
           "alternates": [
             "titolo"
           ]
+        },
+        "nl": {
+          "text": "de kop",
+          "alternates": [
+            "kop"
+          ]
+        },
+        "cs": "titulek",
+        "pt": {
+          "text": "o manchete",
+          "alternates": [
+            "manchete"
+          ]
         }
       },
       "image": {
@@ -276,6 +341,19 @@
           "text": "il giornalista",
           "alternates": [
             "giornalista"
+          ]
+        },
+        "nl": {
+          "text": "de journalist",
+          "alternates": [
+            "journalist"
+          ]
+        },
+        "cs": "novinář",
+        "pt": {
+          "text": "o jornalista",
+          "alternates": [
+            "jornalista"
           ]
         }
       },
@@ -324,6 +402,19 @@
             "il cronista",
             "cronista"
           ]
+        },
+        "nl": {
+          "text": "de verslaggever",
+          "alternates": [
+            "verslaggever"
+          ]
+        },
+        "cs": "reportér",
+        "pt": {
+          "text": "o repórter",
+          "alternates": [
+            "repórter"
+          ]
         }
       },
       "image": {
@@ -370,6 +461,19 @@
           "text": "il canale",
           "alternates": [
             "canale"
+          ]
+        },
+        "nl": {
+          "text": "het kanaal",
+          "alternates": [
+            "kanaal"
+          ]
+        },
+        "cs": "kanál",
+        "pt": {
+          "text": "o canal",
+          "alternates": [
+            "canal"
           ]
         }
       },
@@ -434,6 +538,19 @@
             "programma",
             "la trasmissione",
             "trasmissione"
+          ]
+        },
+        "nl": {
+          "text": "het programma",
+          "alternates": [
+            "programma"
+          ]
+        },
+        "cs": "program",
+        "pt": {
+          "text": "o programa",
+          "alternates": [
+            "programa"
           ]
         }
       },
@@ -507,6 +624,19 @@
             "l'annuncio",
             "annuncio"
           ]
+        },
+        "nl": {
+          "text": "de advertentie",
+          "alternates": [
+            "advertentie"
+          ]
+        },
+        "cs": "reklama",
+        "pt": {
+          "text": "o anúncio",
+          "alternates": [
+            "anúncio"
+          ]
         }
       },
       "image": {
@@ -575,6 +705,19 @@
             "gli spettatori",
             "spettatori"
           ]
+        },
+        "nl": {
+          "text": "het publiek",
+          "alternates": [
+            "publiek"
+          ]
+        },
+        "cs": "obecenstvo",
+        "pt": {
+          "text": "o público",
+          "alternates": [
+            "público"
+          ]
         }
       },
       "image": {
@@ -619,6 +762,19 @@
           "text": "l'intervista",
           "alternates": [
             "intervista"
+          ]
+        },
+        "nl": {
+          "text": "het interview",
+          "alternates": [
+            "interview"
+          ]
+        },
+        "cs": "interview",
+        "pt": {
+          "text": "a entrevista",
+          "alternates": [
+            "entrevista"
           ]
         }
       },
@@ -670,6 +826,19 @@
             "evento",
             "l'avvenimento",
             "avvenimento"
+          ]
+        },
+        "nl": {
+          "text": "het evenement",
+          "alternates": [
+            "evenement"
+          ]
+        },
+        "cs": "událost",
+        "pt": {
+          "text": "o evento",
+          "alternates": [
+            "evento"
           ]
         }
       },
@@ -725,6 +894,19 @@
             "il parere",
             "parere"
           ]
+        },
+        "nl": {
+          "text": "de mening",
+          "alternates": [
+            "mening"
+          ]
+        },
+        "cs": "názor",
+        "pt": {
+          "text": "a opinião",
+          "alternates": [
+            "opinião"
+          ]
         }
       },
       "examples": [
@@ -738,7 +920,10 @@
             "de": "Meiner Meinung nach war der Artikel unfair.",
             "es": "En mi opinión, el artículo fue injusto.",
             "fr": "À mon avis, l'article était injuste.",
-            "it": "Secondo me, l'articolo era ingiusto."
+            "it": "Secondo me, l'articolo era ingiusto.",
+            "nl": "Naar mijn mening was het artikel oneerlijk.",
+            "cs": "Podle mě byl ten článek nespravedlivý.",
+            "pt": "Na minha opinião, o artigo foi injusto."
           }
         }
       ],
@@ -782,6 +967,19 @@
         },
         "it": {
           "text": "la fonte",
+          "alternates": [
+            "fonte"
+          ]
+        },
+        "nl": {
+          "text": "de bron",
+          "alternates": [
+            "bron"
+          ]
+        },
+        "cs": "zdroj",
+        "pt": {
+          "text": "a fonte",
           "alternates": [
             "fonte"
           ]
@@ -853,6 +1051,19 @@
             "le notizie false",
             "notizie false"
           ]
+        },
+        "nl": {
+          "text": "het nepnieuws",
+          "alternates": [
+            "nepnieuws"
+          ]
+        },
+        "cs": "falešné zprávy",
+        "pt": {
+          "text": "as notícias falsas",
+          "alternates": [
+            "notícias falsas"
+          ]
         }
       },
       "image": {
@@ -922,7 +1133,10 @@
         },
         "es": "publicar",
         "fr": "publier",
-        "it": "pubblicare"
+        "it": "pubblicare",
+        "nl": "publiceren",
+        "cs": "vydat",
+        "pt": "publicar"
       },
       "image": {
         "path": "images/to-publish.webp",
@@ -982,7 +1196,10 @@
           "alternates": [
             "mandare in onda"
           ]
-        }
+        },
+        "nl": "uitzenden",
+        "cs": "vysílat",
+        "pt": "transmitir"
       },
       "image": {
         "path": "images/to-broadcast.webp",
@@ -1027,7 +1244,10 @@
           "alternates": [
             "comunicare"
           ]
-        }
+        },
+        "nl": "informeren",
+        "cs": "informovat",
+        "pt": "informar"
       },
       "image": {
         "path": "images/to-inform.webp",
@@ -1072,7 +1292,10 @@
           "alternates": [
             "dal vivo"
           ]
-        }
+        },
+        "nl": "live",
+        "cs": "živý",
+        "pt": "ao vivo"
       },
       "image": {
         "path": "images/live.webp",
@@ -1132,7 +1355,10 @@
           "alternates": [
             "attendibile"
           ]
-        }
+        },
+        "nl": "betrouwbaar",
+        "cs": "spolehlivý",
+        "pt": "confiável"
       },
       "image": {
         "path": "images/reliable.webp",
@@ -1176,6 +1402,19 @@
           "text": "la radio",
           "alternates": [
             "radio"
+          ]
+        },
+        "nl": {
+          "text": "de radio",
+          "alternates": [
+            "radio"
+          ]
+        },
+        "cs": "rádio",
+        "pt": {
+          "text": "a rádio",
+          "alternates": [
+            "rádio"
           ]
         }
       },
@@ -1239,6 +1478,19 @@
           "alternates": [
             "televisione"
           ]
+        },
+        "nl": {
+          "text": "de televisie",
+          "alternates": [
+            "televisie"
+          ]
+        },
+        "cs": "televize",
+        "pt": {
+          "text": "a televisão",
+          "alternates": [
+            "televisão"
+          ]
         }
       },
       "image": {
@@ -1285,6 +1537,19 @@
           "text": "il documentario",
           "alternates": [
             "documentario"
+          ]
+        },
+        "nl": {
+          "text": "de documentaire",
+          "alternates": [
+            "documentaire"
+          ]
+        },
+        "cs": "dokumentární film",
+        "pt": {
+          "text": "o documentário",
+          "alternates": [
+            "documentário"
           ]
         }
       },
@@ -1333,6 +1598,19 @@
             "serie tv",
             "serie"
           ]
+        },
+        "nl": {
+          "text": "de serie",
+          "alternates": [
+            "serie"
+          ]
+        },
+        "cs": "série",
+        "pt": {
+          "text": "a série",
+          "alternates": [
+            "série"
+          ]
         }
       },
       "image": {
@@ -1377,6 +1655,19 @@
         },
         "it": {
           "text": "il podcast",
+          "alternates": [
+            "podcast"
+          ]
+        },
+        "nl": {
+          "text": "de podcast",
+          "alternates": [
+            "podcast"
+          ]
+        },
+        "cs": "podcast",
+        "pt": {
+          "text": "o podcast",
           "alternates": [
             "podcast"
           ]
@@ -1427,6 +1718,19 @@
           "alternates": [
             "redattore"
           ]
+        },
+        "nl": {
+          "text": "de redacteur",
+          "alternates": [
+            "redacteur"
+          ]
+        },
+        "cs": "redaktor",
+        "pt": {
+          "text": "o editor",
+          "alternates": [
+            "editor"
+          ]
         }
       },
       "image": {
@@ -1474,6 +1778,19 @@
             "conduttore",
             "presentatore"
           ]
+        },
+        "nl": {
+          "text": "de presentator",
+          "alternates": [
+            "presentator"
+          ]
+        },
+        "cs": "moderátor",
+        "pt": {
+          "text": "o apresentador",
+          "alternates": [
+            "apresentador"
+          ]
         }
       },
       "image": {
@@ -1518,6 +1835,19 @@
           "text": "la stampa",
           "alternates": [
             "stampa"
+          ]
+        },
+        "nl": {
+          "text": "de pers",
+          "alternates": [
+            "pers"
+          ]
+        },
+        "cs": "tisk",
+        "pt": {
+          "text": "a imprensa",
+          "alternates": [
+            "imprensa"
           ]
         }
       },
@@ -1585,6 +1915,19 @@
             "servizio",
             "reportage"
           ]
+        },
+        "nl": {
+          "text": "de reportage",
+          "alternates": [
+            "reportage"
+          ]
+        },
+        "cs": "zpráva",
+        "pt": {
+          "text": "o relatório",
+          "alternates": [
+            "relatório"
+          ]
         }
       },
       "image": {
@@ -1632,6 +1975,19 @@
             "voce",
             "diceria"
           ]
+        },
+        "nl": {
+          "text": "het gerucht",
+          "alternates": [
+            "gerucht"
+          ]
+        },
+        "cs": "fáma",
+        "pt": {
+          "text": "o boato",
+          "alternates": [
+            "boato"
+          ]
         }
       },
       "image": {
@@ -1674,6 +2030,19 @@
         },
         "it": {
           "text": "la censura",
+          "alternates": [
+            "censura"
+          ]
+        },
+        "nl": {
+          "text": "de censuur",
+          "alternates": [
+            "censuur"
+          ]
+        },
+        "cs": "cenzura",
+        "pt": {
+          "text": "a censura",
           "alternates": [
             "censura"
           ]
@@ -1729,6 +2098,19 @@
           "alternates": [
             "abbonamento"
           ]
+        },
+        "nl": {
+          "text": "het abonnement",
+          "alternates": [
+            "abonnement"
+          ]
+        },
+        "cs": "předplatné",
+        "pt": {
+          "text": "a assinatura",
+          "alternates": [
+            "assinatura"
+          ]
         }
       },
       "image": {
@@ -1783,6 +2165,19 @@
             "il vip",
             "celebrità",
             "vip"
+          ]
+        },
+        "nl": {
+          "text": "de beroemdheid",
+          "alternates": [
+            "beroemdheid"
+          ]
+        },
+        "cs": "celebrita",
+        "pt": {
+          "text": "a celebridade",
+          "alternates": [
+            "celebridade"
           ]
         }
       },
@@ -1850,7 +2245,10 @@
         "de": "abonnieren",
         "es": "suscribirse",
         "fr": "s'abonner",
-        "it": "abbonarsi"
+        "it": "abbonarsi",
+        "nl": "zich abonneren",
+        "cs": "předplácet",
+        "pt": "assinar"
       },
       "image": {
         "path": "images/to-subscribe.webp",
@@ -1919,7 +2317,10 @@
         },
         "es": "anunciar",
         "fr": "annoncer",
-        "it": "annunciare"
+        "it": "annunciare",
+        "nl": "aankondigen",
+        "cs": "oznámit",
+        "pt": "anunciar"
       },
       "image": {
         "path": "images/to-announce.webp",
@@ -1983,7 +2384,10 @@
         "de": "kommentieren",
         "es": "comentar",
         "fr": "commenter",
-        "it": "commentare"
+        "it": "commentare",
+        "nl": "reageren",
+        "cs": "komentovat",
+        "pt": "comentar"
       },
       "image": {
         "path": "images/to-comment.webp",
@@ -2023,7 +2427,10 @@
           "alternates": [
             "parziale"
           ]
-        }
+        },
+        "nl": "bevooroordeeld",
+        "cs": "tendenční",
+        "pt": "tendencioso"
       },
       "image": {
         "path": "images/biased.webp",
@@ -2048,7 +2455,10 @@
         "de": "objektiv",
         "es": "objetivo",
         "fr": "objectif",
-        "it": "obiettivo"
+        "it": "obiettivo",
+        "nl": "objectief",
+        "cs": "objektivní",
+        "pt": "objetivo"
       },
       "image": {
         "path": "images/objective.webp",
@@ -2073,7 +2483,10 @@
         "de": "täglich",
         "es": "diario",
         "fr": "quotidien",
-        "it": "quotidiano"
+        "it": "quotidiano",
+        "nl": "dagelijks",
+        "cs": "denní",
+        "pt": "diário"
       },
       "image": {
         "path": "images/daily-adjective.webp",

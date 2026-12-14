@@ -16,7 +16,10 @@
         "de": "groß",
         "es": "grande",
         "fr": "grand",
-        "it": "grande"
+        "it": "grande",
+        "nl": "groot",
+        "cs": "velký",
+        "pt": "grande"
       },
       "image": {
         "path": "images/big.webp",
@@ -54,7 +57,10 @@
           ]
         },
         "fr": "petit",
-        "it": "piccolo"
+        "it": "piccolo",
+        "nl": "klein",
+        "cs": "malý",
+        "pt": "pequeno"
       },
       "image": {
         "path": "images/small.webp",
@@ -79,7 +85,10 @@
         "de": "lang",
         "es": "largo",
         "fr": "long",
-        "it": "lungo"
+        "it": "lungo",
+        "nl": "lang",
+        "cs": "dlouhý",
+        "pt": "longo"
       },
       "image": {
         "path": "images/long.webp",
@@ -104,7 +113,10 @@
         "de": "kurz",
         "es": "corto",
         "fr": "court",
-        "it": "corto"
+        "it": "corto",
+        "nl": "kort",
+        "cs": "krátký",
+        "pt": "curto"
       },
       "image": {
         "path": "images/short.webp",
@@ -142,7 +154,10 @@
             "grand"
           ]
         },
-        "it": "alto"
+        "it": "alto",
+        "nl": "lang",
+        "cs": "vysoký",
+        "pt": "alto"
       },
       "image": {
         "path": "images/tall.webp",
@@ -167,7 +182,10 @@
         "de": "niedrig",
         "es": "bajo",
         "fr": "bas",
-        "it": "basso"
+        "it": "basso",
+        "nl": "laag",
+        "cs": "nízký",
+        "pt": "baixo"
       },
       "image": {
         "path": "images/low.webp",
@@ -192,7 +210,10 @@
         "de": "neu",
         "es": "nuevo",
         "fr": "nouveau",
-        "it": "nuovo"
+        "it": "nuovo",
+        "nl": "nieuw",
+        "cs": "nový",
+        "pt": "novo"
       },
       "image": {
         "path": "images/new.webp",
@@ -217,7 +238,10 @@
         "de": "alt",
         "es": "viejo",
         "fr": "vieux",
-        "it": "vecchio"
+        "it": "vecchio",
+        "nl": "oud",
+        "cs": "starý",
+        "pt": "velho"
       },
       "image": {
         "path": "images/old.webp",
@@ -242,7 +266,10 @@
         "de": "jung",
         "es": "joven",
         "fr": "jeune",
-        "it": "giovane"
+        "it": "giovane",
+        "nl": "jong",
+        "cs": "mladý",
+        "pt": "jovem"
       },
       "image": {
         "path": "images/young.webp",
@@ -272,7 +299,10 @@
         "de": "gut",
         "es": "bueno",
         "fr": "bon",
-        "it": "buono"
+        "it": "buono",
+        "nl": "goed",
+        "cs": "dobrý",
+        "pt": "bom"
       },
       "image": {
         "path": "images/good.webp",
@@ -297,7 +327,10 @@
         "de": "schlecht",
         "es": "malo",
         "fr": "mauvais",
-        "it": "cattivo"
+        "it": "cattivo",
+        "nl": "slecht",
+        "cs": "špatný",
+        "pt": "ruim"
       },
       "image": {
         "path": "images/bad.webp",
@@ -347,7 +380,10 @@
           "alternates": [
             "semplice"
           ]
-        }
+        },
+        "nl": "gemakkelijk",
+        "cs": "snadný",
+        "pt": "fácil"
       },
       "image": {
         "path": "images/easy.webp",
@@ -390,7 +426,10 @@
         },
         "es": "difícil",
         "fr": "difficile",
-        "it": "difficile"
+        "it": "difficile",
+        "nl": "moeilijk",
+        "cs": "těžký",
+        "pt": "difícil"
       },
       "image": {
         "path": "images/difficult.webp",
@@ -423,7 +462,10 @@
           "alternates": [
             "rapido"
           ]
-        }
+        },
+        "nl": "snel",
+        "cs": "rychlý",
+        "pt": "rápido"
       },
       "image": {
         "path": "images/fast.webp",
@@ -448,7 +490,10 @@
         "de": "langsam",
         "es": "lento",
         "fr": "lent",
-        "it": "lento"
+        "it": "lento",
+        "nl": "langzaam",
+        "cs": "pomalý",
+        "pt": "lento"
       },
       "image": {
         "path": "images/slow.webp",
@@ -473,7 +518,10 @@
         "de": "voll",
         "es": "lleno",
         "fr": "plein",
-        "it": "pieno"
+        "it": "pieno",
+        "nl": "vol",
+        "cs": "plný",
+        "pt": "cheio"
       },
       "image": {
         "path": "images/full.webp",
@@ -498,7 +546,10 @@
         "de": "leer",
         "es": "vacío",
         "fr": "vide",
-        "it": "vuoto"
+        "it": "vuoto",
+        "nl": "leeg",
+        "cs": "prázdný",
+        "pt": "vazio"
       },
       "image": {
         "path": "images/empty.webp",
@@ -523,7 +574,10 @@
         "de": "sauber",
         "es": "limpio",
         "fr": "propre",
-        "it": "pulito"
+        "it": "pulito",
+        "nl": "schoon",
+        "cs": "čistý",
+        "pt": "limpo"
       },
       "image": {
         "path": "images/clean.webp",
@@ -553,7 +607,10 @@
         },
         "es": "sucio",
         "fr": "sale",
-        "it": "sporco"
+        "it": "sporco",
+        "nl": "vies",
+        "cs": "špinavý",
+        "pt": "sujo"
       },
       "image": {
         "path": "images/dirty.webp",
@@ -583,7 +640,10 @@
           ]
         },
         "fr": "léger",
-        "it": "leggero"
+        "it": "leggero",
+        "nl": "licht",
+        "cs": "lehký",
+        "pt": "leve"
       },
       "image": {
         "path": "images/light-adjective.webp",
@@ -613,7 +673,10 @@
         "de": "schwer",
         "es": "pesado",
         "fr": "lourd",
-        "it": "pesante"
+        "it": "pesante",
+        "nl": "zwaar",
+        "cs": "těžký",
+        "pt": "pesado"
       },
       "examples": [
         {
@@ -626,7 +689,10 @@
             "de": "Diese Tasche ist mir zu schwer.",
             "es": "Esta bolsa es demasiado pesada para mí.",
             "fr": "Ce sac est trop lourd pour moi.",
-            "it": "Questa borsa è troppo pesante per me."
+            "it": "Questa borsa è troppo pesante per me.",
+            "nl": "Deze tas is te zwaar voor mij.",
+            "cs": "Tahle taška je pro mě moc těžká.",
+            "pt": "Esta sacola é pesada demais para mim."
           }
         }
       ],
@@ -658,7 +724,10 @@
         },
         "es": "abierto",
         "fr": "ouvert",
-        "it": "aperto"
+        "it": "aperto",
+        "nl": "open",
+        "cs": "otevřený",
+        "pt": "aberto"
       },
       "image": {
         "path": "images/open.webp",
@@ -688,7 +757,10 @@
         },
         "es": "cerrado",
         "fr": "fermé",
-        "it": "chiuso"
+        "it": "chiuso",
+        "nl": "gesloten",
+        "cs": "zavřený",
+        "pt": "fechado"
       },
       "image": {
         "path": "images/closed.webp",
@@ -713,7 +785,10 @@
         "de": "breit",
         "es": "ancho",
         "fr": "large",
-        "it": "largo"
+        "it": "largo",
+        "nl": "breed",
+        "cs": "široký",
+        "pt": "largo"
       },
       "image": {
         "path": "images/wide.webp",
@@ -743,7 +818,10 @@
         },
         "es": "estrecho",
         "fr": "étroit",
-        "it": "stretto"
+        "it": "stretto",
+        "nl": "smal",
+        "cs": "úzký",
+        "pt": "estreito"
       },
       "image": {
         "path": "images/narrow.webp",
@@ -778,7 +856,10 @@
         "de": "stark",
         "es": "fuerte",
         "fr": "fort",
-        "it": "forte"
+        "it": "forte",
+        "nl": "sterk",
+        "cs": "silný",
+        "pt": "forte"
       },
       "image": {
         "path": "images/strong.webp",
@@ -803,7 +884,10 @@
         "de": "schwach",
         "es": "débil",
         "fr": "faible",
-        "it": "debole"
+        "it": "debole",
+        "nl": "zwak",
+        "cs": "slabý",
+        "pt": "fraco"
       },
       "image": {
         "path": "images/weak.webp",
@@ -848,7 +932,10 @@
             "joli"
           ]
         },
-        "it": "bello"
+        "it": "bello",
+        "nl": "mooi",
+        "cs": "krásný",
+        "pt": "lindo"
       },
       "image": {
         "path": "images/beautiful.webp",
@@ -883,7 +970,10 @@
         "de": "hässlich",
         "es": "feo",
         "fr": "laid",
-        "it": "brutto"
+        "it": "brutto",
+        "nl": "lelijk",
+        "cs": "ošklivý",
+        "pt": "feio"
       },
       "image": {
         "path": "images/ugly.webp",
@@ -908,7 +998,10 @@
         "de": "nass",
         "es": "mojado",
         "fr": "mouillé",
-        "it": "bagnato"
+        "it": "bagnato",
+        "nl": "nat",
+        "cs": "mokrý",
+        "pt": "molhado"
       },
       "image": {
         "path": "images/wet.webp",
@@ -938,7 +1031,10 @@
           "alternates": [
             "secco"
           ]
-        }
+        },
+        "nl": "droog",
+        "cs": "suchý",
+        "pt": "seco"
       },
       "image": {
         "path": "images/dry.webp",
@@ -983,7 +1079,10 @@
           "alternates": [
             "tranquillo"
           ]
-        }
+        },
+        "nl": "rustig",
+        "cs": "klidný",
+        "pt": "silencioso"
       },
       "image": {
         "path": "images/quiet.webp",
@@ -1018,7 +1117,10 @@
           "alternates": [
             "chiassoso"
           ]
-        }
+        },
+        "nl": "luid",
+        "cs": "hlasitý",
+        "pt": "alto"
       },
       "image": {
         "path": "images/loud.webp",
@@ -1043,7 +1145,10 @@
         "de": "sicher",
         "es": "seguro",
         "fr": "sûr",
-        "it": "sicuro"
+        "it": "sicuro",
+        "nl": "veilig",
+        "cs": "bezpečný",
+        "pt": "seguro"
       },
       "image": {
         "path": "images/safe.webp",
@@ -1068,7 +1173,10 @@
         "de": "gefährlich",
         "es": "peligroso",
         "fr": "dangereux",
-        "it": "pericoloso"
+        "it": "pericoloso",
+        "nl": "gevaarlijk",
+        "cs": "nebezpečný",
+        "pt": "perigoso"
       },
       "image": {
         "path": "images/dangerous.webp",
@@ -1098,7 +1206,10 @@
         "de": "interessant",
         "es": "interesante",
         "fr": "intéressant",
-        "it": "interessante"
+        "it": "interessante",
+        "nl": "interessant",
+        "cs": "zajímavý",
+        "pt": "interessante"
       },
       "image": {
         "path": "images/interesting.webp",
@@ -1123,7 +1234,10 @@
         "de": "langweilig",
         "es": "aburrido",
         "fr": "ennuyeux",
-        "it": "noioso"
+        "it": "noioso",
+        "nl": "saai",
+        "cs": "nudný",
+        "pt": "chato"
       },
       "image": {
         "path": "images/boring.webp",
@@ -1153,7 +1267,10 @@
             "foncé"
           ]
         },
-        "it": "scuro"
+        "it": "scuro",
+        "nl": "donker",
+        "cs": "tmavý",
+        "pt": "escuro"
       },
       "image": {
         "path": "images/dark.webp",
@@ -1188,7 +1305,10 @@
             "lumineux"
           ]
         },
-        "it": "chiaro"
+        "it": "chiaro",
+        "nl": "helder",
+        "cs": "světlý",
+        "pt": "brilhante"
       },
       "image": {
         "path": "images/bright.webp",
@@ -1213,7 +1333,10 @@
         "de": "dick",
         "es": "grueso",
         "fr": "épais",
-        "it": "spesso"
+        "it": "spesso",
+        "nl": "dik",
+        "cs": "tlustý",
+        "pt": "grosso"
       },
       "image": {
         "path": "images/thick.webp",
@@ -1243,7 +1366,10 @@
           ]
         },
         "fr": "mince",
-        "it": "sottile"
+        "it": "sottile",
+        "nl": "dun",
+        "cs": "hubený",
+        "pt": "fino"
       },
       "image": {
         "path": "images/thin.webp",

@@ -34,6 +34,19 @@
           "alternates": [
             "tempo"
           ]
+        },
+        "nl": {
+          "text": "het weer",
+          "alternates": [
+            "weer"
+          ]
+        },
+        "cs": "počasí",
+        "pt": {
+          "text": "o tempo",
+          "alternates": [
+            "tempo"
+          ]
         }
       },
       "examples": [
@@ -47,7 +60,10 @@
             "de": "Wie ist das Wetter heute?",
             "es": "¿Qué tiempo hace hoy?",
             "fr": "Quel temps fait-il aujourd'hui ?",
-            "it": "Che tempo fa oggi?"
+            "it": "Che tempo fa oggi?",
+            "nl": "Hoe is het weer vandaag?",
+            "cs": "Jaké je dnes počasí?",
+            "pt": "Como está o tempo hoje?"
           }
         }
       ],
@@ -94,6 +110,19 @@
           "alternates": [
             "sole"
           ]
+        },
+        "nl": {
+          "text": "de zon",
+          "alternates": [
+            "zon"
+          ]
+        },
+        "cs": "slunce",
+        "pt": {
+          "text": "o sol",
+          "alternates": [
+            "sol"
+          ]
         }
       },
       "image": {
@@ -138,6 +167,19 @@
           "text": "la pioggia",
           "alternates": [
             "pioggia"
+          ]
+        },
+        "nl": {
+          "text": "de regen",
+          "alternates": [
+            "regen"
+          ]
+        },
+        "cs": "déšť",
+        "pt": {
+          "text": "a chuva",
+          "alternates": [
+            "chuva"
           ]
         }
       },
@@ -184,6 +226,19 @@
           "alternates": [
             "neve"
           ]
+        },
+        "nl": {
+          "text": "de sneeuw",
+          "alternates": [
+            "sneeuw"
+          ]
+        },
+        "cs": "sníh",
+        "pt": {
+          "text": "a neve",
+          "alternates": [
+            "neve"
+          ]
         }
       },
       "image": {
@@ -226,6 +281,19 @@
         },
         "it": {
           "text": "il vento",
+          "alternates": [
+            "vento"
+          ]
+        },
+        "nl": {
+          "text": "de wind",
+          "alternates": [
+            "wind"
+          ]
+        },
+        "cs": "vítr",
+        "pt": {
+          "text": "o vento",
           "alternates": [
             "vento"
           ]
@@ -279,6 +347,19 @@
           "alternates": [
             "nuvola"
           ]
+        },
+        "nl": {
+          "text": "de wolk",
+          "alternates": [
+            "wolk"
+          ]
+        },
+        "cs": "mrak",
+        "pt": {
+          "text": "a nuvem",
+          "alternates": [
+            "nuvem"
+          ]
         }
       },
       "image": {
@@ -323,6 +404,19 @@
           "text": "la nebbia",
           "alternates": [
             "nebbia"
+          ]
+        },
+        "nl": {
+          "text": "de mist",
+          "alternates": [
+            "mist"
+          ]
+        },
+        "cs": "mlha",
+        "pt": {
+          "text": "a neblina",
+          "alternates": [
+            "neblina"
           ]
         }
       },
@@ -382,6 +476,19 @@
             "temporale",
             "la tempesta"
           ]
+        },
+        "nl": {
+          "text": "de storm",
+          "alternates": [
+            "storm"
+          ]
+        },
+        "cs": "bouře",
+        "pt": {
+          "text": "a tempestade",
+          "alternates": [
+            "tempestade"
+          ]
         }
       },
       "image": {
@@ -427,6 +534,19 @@
           "alternates": [
             "ghiaccio"
           ]
+        },
+        "nl": {
+          "text": "het ijs",
+          "alternates": [
+            "ijs"
+          ]
+        },
+        "cs": "led",
+        "pt": {
+          "text": "o gelo",
+          "alternates": [
+            "gelo"
+          ]
         }
       },
       "image": {
@@ -452,7 +572,10 @@
         "de": "sonnig",
         "es": "soleado",
         "fr": "ensoleillé",
-        "it": "soleggiato"
+        "it": "soleggiato",
+        "nl": "zonnig",
+        "cs": "slunečný",
+        "pt": "ensolarado"
       },
       "image": {
         "path": "images/sunny.webp",
@@ -477,7 +600,10 @@
         "de": "regnerisch",
         "es": "lluvioso",
         "fr": "pluvieux",
-        "it": "piovoso"
+        "it": "piovoso",
+        "nl": "regenachtig",
+        "cs": "deštivý",
+        "pt": "chuvoso"
       },
       "image": {
         "path": "images/rainy.webp",
@@ -512,7 +638,10 @@
         "de": "bewölkt",
         "es": "nublado",
         "fr": "nuageux",
-        "it": "nuvoloso"
+        "it": "nuvoloso",
+        "nl": "bewolkt",
+        "cs": "oblačný",
+        "pt": "nublado"
       },
       "image": {
         "path": "images/cloudy.webp",
@@ -537,7 +666,10 @@
         "de": "windig",
         "es": "ventoso",
         "fr": "venteux",
-        "it": "ventoso"
+        "it": "ventoso",
+        "nl": "winderig",
+        "cs": "větrný",
+        "pt": "ventoso"
       },
       "image": {
         "path": "images/windy.webp",
@@ -577,7 +709,10 @@
           ]
         },
         "fr": "chaud",
-        "it": "caldo"
+        "it": "caldo",
+        "nl": "heet",
+        "cs": "horký",
+        "pt": "quente"
       },
       "image": {
         "path": "images/hot.webp",
@@ -612,7 +747,10 @@
             "tiède"
           ]
         },
-        "it": "tiepido"
+        "it": "tiepido",
+        "nl": "warm",
+        "cs": "teplý",
+        "pt": "quente"
       },
       "image": {
         "path": "images/warm.webp",
@@ -637,7 +775,10 @@
         "de": "kalt",
         "es": "frío",
         "fr": "froid",
-        "it": "freddo"
+        "it": "freddo",
+        "nl": "de verkoudheid",
+        "cs": "studený",
+        "pt": "o resfriado"
       },
       "image": {
         "path": "images/cold-adjective.webp",
@@ -679,6 +820,19 @@
         },
         "it": {
           "text": "la primavera",
+          "alternates": [
+            "primavera"
+          ]
+        },
+        "nl": {
+          "text": "de lente",
+          "alternates": [
+            "lente"
+          ]
+        },
+        "cs": "jaro",
+        "pt": {
+          "text": "a primavera",
           "alternates": [
             "primavera"
           ]
@@ -726,6 +880,19 @@
           "text": "l'estate",
           "alternates": [
             "estate"
+          ]
+        },
+        "nl": {
+          "text": "de zomer",
+          "alternates": [
+            "zomer"
+          ]
+        },
+        "cs": "léto",
+        "pt": {
+          "text": "o verão",
+          "alternates": [
+            "verão"
           ]
         }
       },
@@ -775,6 +942,19 @@
           "alternates": [
             "autunno"
           ]
+        },
+        "nl": {
+          "text": "de herfst",
+          "alternates": [
+            "herfst"
+          ]
+        },
+        "cs": "podzim",
+        "pt": {
+          "text": "o outono",
+          "alternates": [
+            "outono"
+          ]
         }
       },
       "image": {
@@ -817,6 +997,19 @@
         },
         "it": {
           "text": "l'inverno",
+          "alternates": [
+            "inverno"
+          ]
+        },
+        "nl": {
+          "text": "de winter",
+          "alternates": [
+            "winter"
+          ]
+        },
+        "cs": "zima",
+        "pt": {
+          "text": "o inverno",
           "alternates": [
             "inverno"
           ]
@@ -865,6 +1058,19 @@
           "alternates": [
             "temperatura"
           ]
+        },
+        "nl": {
+          "text": "de temperatuur",
+          "alternates": [
+            "temperatuur"
+          ]
+        },
+        "cs": "teplota",
+        "pt": {
+          "text": "a temperatura",
+          "alternates": [
+            "temperatura"
+          ]
         }
       },
       "image": {
@@ -909,6 +1115,19 @@
           "text": "il grado",
           "alternates": [
             "grado"
+          ]
+        },
+        "nl": {
+          "text": "de graad",
+          "alternates": [
+            "graad"
+          ]
+        },
+        "cs": "stupeň",
+        "pt": {
+          "text": "o grau",
+          "alternates": [
+            "grau"
           ]
         }
       },
@@ -978,6 +1197,19 @@
             "previsioni del tempo",
             "previsioni meteo"
           ]
+        },
+        "nl": {
+          "text": "de weersvoorspelling",
+          "alternates": [
+            "weersvoorspelling"
+          ]
+        },
+        "cs": "předpověď počasí",
+        "pt": {
+          "text": "a previsão do tempo",
+          "alternates": [
+            "previsão do tempo"
+          ]
         }
       },
       "image": {
@@ -1022,6 +1254,19 @@
           "text": "il tuono",
           "alternates": [
             "tuono"
+          ]
+        },
+        "nl": {
+          "text": "de donder",
+          "alternates": [
+            "donder"
+          ]
+        },
+        "cs": "hrom",
+        "pt": {
+          "text": "o trovão",
+          "alternates": [
+            "trovão"
           ]
         }
       },
@@ -1079,6 +1324,19 @@
             "fulmine",
             "lampo"
           ]
+        },
+        "nl": {
+          "text": "de bliksem",
+          "alternates": [
+            "bliksem"
+          ]
+        },
+        "cs": "blesk",
+        "pt": {
+          "text": "o relâmpago",
+          "alternates": [
+            "relâmpago"
+          ]
         }
       },
       "image": {
@@ -1125,6 +1383,19 @@
           "text": "l'arcobaleno",
           "alternates": [
             "arcobaleno"
+          ]
+        },
+        "nl": {
+          "text": "de regenboog",
+          "alternates": [
+            "regenboog"
+          ]
+        },
+        "cs": "duha",
+        "pt": {
+          "text": "o arco-íris",
+          "alternates": [
+            "arco-íris"
           ]
         }
       },
@@ -1181,6 +1452,19 @@
           "alternates": [
             "gelo"
           ]
+        },
+        "nl": {
+          "text": "de vorst",
+          "alternates": [
+            "vorst"
+          ]
+        },
+        "cs": "jinovatka",
+        "pt": {
+          "text": "a geada",
+          "alternates": [
+            "geada"
+          ]
         }
       },
       "image": {
@@ -1231,6 +1515,19 @@
           "alternates": [
             "brezza"
           ]
+        },
+        "nl": {
+          "text": "de bries",
+          "alternates": [
+            "bries"
+          ]
+        },
+        "cs": "vánek",
+        "pt": {
+          "text": "a brisa",
+          "alternates": [
+            "brisa"
+          ]
         }
       },
       "image": {
@@ -1275,6 +1572,19 @@
           "text": "il caldo",
           "alternates": [
             "caldo"
+          ]
+        },
+        "nl": {
+          "text": "de hitte",
+          "alternates": [
+            "hitte"
+          ]
+        },
+        "cs": "teplo",
+        "pt": {
+          "text": "o calor",
+          "alternates": [
+            "calor"
           ]
         }
       },
@@ -1338,6 +1648,19 @@
           "alternates": [
             "ombrello"
           ]
+        },
+        "nl": {
+          "text": "de paraplu",
+          "alternates": [
+            "paraplu"
+          ]
+        },
+        "cs": "deštník",
+        "pt": {
+          "text": "o guarda-chuva",
+          "alternates": [
+            "guarda-chuva"
+          ]
         }
       },
       "image": {
@@ -1383,6 +1706,19 @@
           "alternates": [
             "pozzanghera"
           ]
+        },
+        "nl": {
+          "text": "de plas",
+          "alternates": [
+            "plas"
+          ]
+        },
+        "cs": "kaluž",
+        "pt": {
+          "text": "a poça",
+          "alternates": [
+            "poça"
+          ]
         }
       },
       "image": {
@@ -1408,7 +1744,10 @@
         "de": "kühl",
         "es": "fresco",
         "fr": "frais",
-        "it": "fresco"
+        "it": "fresco",
+        "nl": "cool",
+        "cs": "chladný",
+        "pt": "fresco"
       },
       "image": {
         "path": "images/cool.webp",
@@ -1448,7 +1787,10 @@
         "de": "eiskalt",
         "es": "helado",
         "fr": "glacial",
-        "it": "gelido"
+        "it": "gelido",
+        "nl": "ijskoud",
+        "cs": "kosa",
+        "pt": "gelado"
       },
       "image": {
         "path": "images/freezing.webp",
@@ -1473,7 +1815,10 @@
         "de": "neblig",
         "es": "neblinoso",
         "fr": "brumeux",
-        "it": "nebbioso"
+        "it": "nebbioso",
+        "nl": "mistig",
+        "cs": "mlhavý",
+        "pt": "com neblina"
       },
       "image": {
         "path": "images/foggy.webp",
@@ -1517,6 +1862,19 @@
           "text": "la stagione",
           "alternates": [
             "stagione"
+          ]
+        },
+        "nl": {
+          "text": "het seizoen",
+          "alternates": [
+            "seizoen"
+          ]
+        },
+        "cs": "roční období",
+        "pt": {
+          "text": "a temporada",
+          "alternates": [
+            "temporada"
           ]
         }
       },
@@ -1562,6 +1920,19 @@
           "text": "la grandine",
           "alternates": [
             "grandine"
+          ]
+        },
+        "nl": {
+          "text": "de hagel",
+          "alternates": [
+            "hagel"
+          ]
+        },
+        "cs": "kroupy",
+        "pt": {
+          "text": "a granizo",
+          "alternates": [
+            "granizo"
           ]
         }
       },

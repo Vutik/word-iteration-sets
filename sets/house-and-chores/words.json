@@ -49,6 +49,19 @@
             "i lavori di casa",
             "lavori di casa"
           ]
+        },
+        "nl": {
+          "text": "het huishoudelijk werk",
+          "alternates": [
+            "huishoudelijk werk"
+          ]
+        },
+        "cs": "domácí práce",
+        "pt": {
+          "text": "as tarefas domésticas",
+          "alternates": [
+            "tarefas domésticas"
+          ]
         }
       },
       "image": {
@@ -94,6 +107,19 @@
           "alternates": [
             "polvere"
           ]
+        },
+        "nl": {
+          "text": "het stof",
+          "alternates": [
+            "stof"
+          ]
+        },
+        "cs": "prach",
+        "pt": {
+          "text": "a poeira",
+          "alternates": [
+            "poeira"
+          ]
         }
       },
       "image": {
@@ -138,6 +164,19 @@
           "text": "l'aspirapolvere",
           "alternates": [
             "aspirapolvere"
+          ]
+        },
+        "nl": {
+          "text": "de stofzuiger",
+          "alternates": [
+            "stofzuiger"
+          ]
+        },
+        "cs": "vysavač",
+        "pt": {
+          "text": "o aspirador de pó",
+          "alternates": [
+            "aspirador de pó"
           ]
         }
       },
@@ -185,6 +224,19 @@
           "text": "la lavatrice",
           "alternates": [
             "lavatrice"
+          ]
+        },
+        "nl": {
+          "text": "de wasmachine",
+          "alternates": [
+            "wasmachine"
+          ]
+        },
+        "cs": "pračka",
+        "pt": {
+          "text": "a máquina de lavar roupa",
+          "alternates": [
+            "máquina de lavar roupa"
           ]
         }
       },
@@ -235,6 +287,19 @@
           "alternates": [
             "lavastoviglie"
           ]
+        },
+        "nl": {
+          "text": "de vaatwasser",
+          "alternates": [
+            "vaatwasser"
+          ]
+        },
+        "cs": "myčka nádobí",
+        "pt": {
+          "text": "a lava-louças",
+          "alternates": [
+            "lava-louças"
+          ]
         }
       },
       "image": {
@@ -279,6 +344,19 @@
           "text": "il ferro da stiro",
           "alternates": [
             "ferro da stiro"
+          ]
+        },
+        "nl": {
+          "text": "het strijkijzer",
+          "alternates": [
+            "strijkijzer"
+          ]
+        },
+        "cs": "železo",
+        "pt": {
+          "text": "o ferro",
+          "alternates": [
+            "ferro"
           ]
         }
       },
@@ -342,6 +420,19 @@
           "alternates": [
             "bucato"
           ]
+        },
+        "nl": {
+          "text": "de was",
+          "alternates": [
+            "was"
+          ]
+        },
+        "cs": "prádelna",
+        "pt": {
+          "text": "a lavanderia",
+          "alternates": [
+            "lavanderia"
+          ]
         }
       },
       "image": {
@@ -401,6 +492,19 @@
             "il bidone della spazzatura",
             "bidone della spazzatura"
           ]
+        },
+        "nl": {
+          "text": "de prullenbak",
+          "alternates": [
+            "prullenbak"
+          ]
+        },
+        "cs": "popelnice",
+        "pt": {
+          "text": "a lixeira",
+          "alternates": [
+            "lixeira"
+          ]
         }
       },
       "image": {
@@ -449,6 +553,19 @@
           "alternates": [
             "rubinetto"
           ]
+        },
+        "nl": {
+          "text": "de kraan",
+          "alternates": [
+            "kraan"
+          ]
+        },
+        "cs": "závitník",
+        "pt": {
+          "text": "a torneira",
+          "alternates": [
+            "torneira"
+          ]
         }
       },
       "image": {
@@ -493,6 +610,19 @@
           "text": "la lampadina",
           "alternates": [
             "lampadina"
+          ]
+        },
+        "nl": {
+          "text": "de gloeilamp",
+          "alternates": [
+            "gloeilamp"
+          ]
+        },
+        "cs": "žárovka",
+        "pt": {
+          "text": "a lâmpada",
+          "alternates": [
+            "lâmpada"
           ]
         }
       },
@@ -541,6 +671,19 @@
             "l'attrezzo",
             "attrezzo"
           ]
+        },
+        "nl": {
+          "text": "het gereedschap",
+          "alternates": [
+            "gereedschap"
+          ]
+        },
+        "cs": "nástroj",
+        "pt": {
+          "text": "a ferramenta",
+          "alternates": [
+            "ferramenta"
+          ]
         }
       },
       "image": {
@@ -586,7 +729,10 @@
         },
         "es": "limpiar",
         "fr": "nettoyer",
-        "it": "pulire"
+        "it": "pulire",
+        "nl": "schoonmaken",
+        "cs": "čistit",
+        "pt": "limpar"
       },
       "image": {
         "path": "images/to-clean.webp",
@@ -636,7 +782,10 @@
           "alternates": [
             "mettere in ordine"
           ]
-        }
+        },
+        "nl": "opruimen",
+        "cs": "uklízet",
+        "pt": "arrumar"
       },
       "image": {
         "path": "images/to-tidy-up.webp",
@@ -671,7 +820,10 @@
           "alternates": [
             "aspirare"
           ]
-        }
+        },
+        "nl": "stofzuigen",
+        "cs": "vyluxovat",
+        "pt": "passar o aspirador"
       },
       "image": {
         "path": "images/to-vacuum.webp",
@@ -710,7 +862,10 @@
           ]
         },
         "fr": "faire la vaisselle",
-        "it": "lavare i piatti"
+        "it": "lavare i piatti",
+        "nl": "afwassen",
+        "cs": "mýt nádobí",
+        "pt": "lavar a louça"
       },
       "examples": [
         {
@@ -723,7 +878,10 @@
             "de": "Du bist mit dem Abwasch dran.",
             "es": "Te toca fregar los platos.",
             "fr": "C'est ton tour de faire la vaisselle.",
-            "it": "Tocca a te lavare i piatti."
+            "it": "Tocca a te lavare i piatti.",
+            "nl": "Het is jouw beurt om af te wassen.",
+            "cs": "Teď jsi na řadě s nádobím ty.",
+            "pt": "É a sua vez de lavar a louça."
           }
         }
       ],
@@ -750,7 +908,10 @@
         "de": "bügeln",
         "es": "planchar",
         "fr": "repasser",
-        "it": "stirare"
+        "it": "stirare",
+        "nl": "strijken",
+        "cs": "žehlit",
+        "pt": "passar roupa"
       },
       "image": {
         "path": "images/to-iron.webp",
@@ -793,7 +954,10 @@
           "alternates": [
             "buttare la spazzatura"
           ]
-        }
+        },
+        "nl": "de vuilnis buitenzetten",
+        "cs": "vynést odpadky",
+        "pt": "tirar o lixo"
       },
       "image": {
         "path": "images/to-take-out-the-rubbish.webp",
@@ -854,7 +1018,10 @@
           "alternates": [
             "aggiustare"
           ]
-        }
+        },
+        "nl": "repareren",
+        "cs": "opravit",
+        "pt": "consertar"
       },
       "image": {
         "path": "images/to-repair.webp",
@@ -889,7 +1056,10 @@
           "alternates": [
             "pitturare"
           ]
-        }
+        },
+        "nl": "verven",
+        "cs": "malovat",
+        "pt": "pintar"
       },
       "image": {
         "path": "images/to-paint.webp",
@@ -927,7 +1097,10 @@
           "alternates": [
             "cambiare casa"
           ]
-        }
+        },
+        "nl": "verhuizen",
+        "cs": "stěhovat",
+        "pt": "mudar de casa"
       },
       "image": {
         "path": "images/to-move-house.webp",
@@ -977,7 +1150,10 @@
             "ordonné"
           ]
         },
-        "it": "ordinato"
+        "it": "ordinato",
+        "nl": "netjes",
+        "cs": "uklizený",
+        "pt": "arrumado"
       },
       "image": {
         "path": "images/tidy.webp",
@@ -1027,7 +1203,10 @@
             "en désordre"
           ]
         },
-        "it": "disordinato"
+        "it": "disordinato",
+        "nl": "rommelig",
+        "cs": "chaotický",
+        "pt": "desarrumado"
       },
       "image": {
         "path": "images/messy.webp",
@@ -1082,6 +1261,19 @@
           "alternates": [
             "scopa"
           ]
+        },
+        "nl": {
+          "text": "de bezem",
+          "alternates": [
+            "bezem"
+          ]
+        },
+        "cs": "koště",
+        "pt": {
+          "text": "a vassoura",
+          "alternates": [
+            "vassoura"
+          ]
         }
       },
       "image": {
@@ -1131,6 +1323,19 @@
             "mocio",
             "straccio"
           ]
+        },
+        "nl": {
+          "text": "de dweil",
+          "alternates": [
+            "dweil"
+          ]
+        },
+        "cs": "mop",
+        "pt": {
+          "text": "o esfregão",
+          "alternates": [
+            "esfregão"
+          ]
         }
       },
       "image": {
@@ -1178,6 +1383,19 @@
           "alternates": [
             "secchio"
           ]
+        },
+        "nl": {
+          "text": "de emmer",
+          "alternates": [
+            "emmer"
+          ]
+        },
+        "cs": "vědro",
+        "pt": {
+          "text": "o balde",
+          "alternates": [
+            "balde"
+          ]
         }
       },
       "image": {
@@ -1222,6 +1440,19 @@
           "text": "la spugna",
           "alternates": [
             "spugna"
+          ]
+        },
+        "nl": {
+          "text": "de spons",
+          "alternates": [
+            "spons"
+          ]
+        },
+        "cs": "houba",
+        "pt": {
+          "text": "a esponja",
+          "alternates": [
+            "esponja"
           ]
         }
       },
@@ -1271,6 +1502,19 @@
           "text": "il detersivo",
           "alternates": [
             "detersivo"
+          ]
+        },
+        "nl": {
+          "text": "het waspoeder",
+          "alternates": [
+            "waspoeder"
+          ]
+        },
+        "cs": "prací prášek",
+        "pt": {
+          "text": "o sabão em pó",
+          "alternates": [
+            "sabão em pó"
           ]
         }
       },
@@ -1322,6 +1566,19 @@
           "alternates": [
             "scala"
           ]
+        },
+        "nl": {
+          "text": "de ladder",
+          "alternates": [
+            "ladder"
+          ]
+        },
+        "cs": "žebřík",
+        "pt": {
+          "text": "a escada",
+          "alternates": [
+            "escada"
+          ]
         }
       },
       "image": {
@@ -1366,6 +1623,19 @@
           "text": "il martello",
           "alternates": [
             "martello"
+          ]
+        },
+        "nl": {
+          "text": "de hamer",
+          "alternates": [
+            "hamer"
+          ]
+        },
+        "cs": "kladivo",
+        "pt": {
+          "text": "a martelo",
+          "alternates": [
+            "martelo"
           ]
         }
       },
@@ -1414,6 +1684,19 @@
           "alternates": [
             "cacciavite"
           ]
+        },
+        "nl": {
+          "text": "de schroevendraaier",
+          "alternates": [
+            "schroevendraaier"
+          ]
+        },
+        "cs": "šroubovák",
+        "pt": {
+          "text": "a chave de fenda",
+          "alternates": [
+            "chave de fenda"
+          ]
         }
       },
       "image": {
@@ -1458,6 +1741,19 @@
           "text": "il chiodo",
           "alternates": [
             "chiodo"
+          ]
+        },
+        "nl": {
+          "text": "de nagel",
+          "alternates": [
+            "nagel"
+          ]
+        },
+        "cs": "nehet",
+        "pt": {
+          "text": "a unha",
+          "alternates": [
+            "unha"
           ]
         }
       },
@@ -1518,6 +1814,19 @@
           "alternates": [
             "perdita"
           ]
+        },
+        "nl": {
+          "text": "het lek",
+          "alternates": [
+            "lek"
+          ]
+        },
+        "cs": "únik",
+        "pt": {
+          "text": "a vazamento",
+          "alternates": [
+            "vazamento"
+          ]
         }
       },
       "image": {
@@ -1562,6 +1871,19 @@
           "text": "la presa",
           "alternates": [
             "presa"
+          ]
+        },
+        "nl": {
+          "text": "het stopcontact",
+          "alternates": [
+            "stopcontact"
+          ]
+        },
+        "cs": "zásuvka",
+        "pt": {
+          "text": "a tomada",
+          "alternates": [
+            "tomada"
           ]
         }
       },
@@ -1632,7 +1954,10 @@
         },
         "es": "barrer",
         "fr": "balayer",
-        "it": "spazzare"
+        "it": "spazzare",
+        "nl": "vegen",
+        "cs": "zamést",
+        "pt": "varrer"
       },
       "image": {
         "path": "images/to-sweep.webp",
@@ -1711,7 +2036,10 @@
           "alternates": [
             "passare uno straccio"
           ]
-        }
+        },
+        "nl": "afvegen",
+        "cs": "utírat",
+        "pt": "passar um pano"
       },
       "image": {
         "path": "images/to-wipe.webp",
@@ -1785,7 +2113,10 @@
             "faire la poussière"
           ]
         },
-        "it": "spolverare"
+        "it": "spolverare",
+        "nl": "afstoffen",
+        "cs": "prach",
+        "pt": "tirar o pó"
       },
       "image": {
         "path": "images/to-dust.webp",
@@ -1849,7 +2180,10 @@
         "de": "die Wäsche aufhängen",
         "es": "tender la ropa",
         "fr": "étendre le linge",
-        "it": "stendere il bucato"
+        "it": "stendere il bucato",
+        "nl": "de was ophangen",
+        "cs": "pověsit prádlo",
+        "pt": "pendurar a roupa"
       },
       "image": {
         "path": "images/to-hang-out-the-washing.webp",
@@ -1913,7 +2247,10 @@
         "de": "das Bett machen",
         "es": "hacer la cama",
         "fr": "faire le lit",
-        "it": "fare il letto"
+        "it": "fare il letto",
+        "nl": "het bed opmaken",
+        "cs": "stlát",
+        "pt": "arrumar a cama"
       },
       "image": {
         "path": "images/to-make-the-bed.webp",
@@ -1987,7 +2324,10 @@
           "alternates": [
             "apparecchiare"
           ]
-        }
+        },
+        "nl": "de tafel dekken",
+        "cs": "prostřít stůl",
+        "pt": "pôr a mesa"
       },
       "image": {
         "path": "images/to-set-the-table.webp",
@@ -2056,7 +2396,10 @@
           ]
         },
         "fr": "rénover",
-        "it": "ristrutturare"
+        "it": "ristrutturare",
+        "nl": "renoveren",
+        "cs": "renovovat",
+        "pt": "renovar"
       },
       "image": {
         "path": "images/to-renovate.webp",

@@ -56,6 +56,19 @@
             "madre",
             "mamma"
           ]
+        },
+        "nl": {
+          "text": "de moeder",
+          "alternates": [
+            "moeder"
+          ]
+        },
+        "cs": "matka",
+        "pt": {
+          "text": "a mãe",
+          "alternates": [
+            "mãe"
+          ]
         }
       },
       "examples": [
@@ -69,7 +82,10 @@
             "de": "Meine Mutter ist Lehrerin.",
             "es": "Mi madre es profesora.",
             "fr": "Ma mère est professeure.",
-            "it": "Mia madre è insegnante."
+            "it": "Mia madre è insegnante.",
+            "nl": "Mijn moeder is een lerares.",
+            "cs": "Moje máma je učitelka.",
+            "pt": "Minha mãe é professora."
           }
         }
       ],
@@ -139,6 +155,19 @@
             "padre",
             "papà"
           ]
+        },
+        "nl": {
+          "text": "de vader",
+          "alternates": [
+            "vader"
+          ]
+        },
+        "cs": "otec",
+        "pt": {
+          "text": "o pai",
+          "alternates": [
+            "pai"
+          ]
         }
       },
       "image": {
@@ -184,6 +213,19 @@
           "text": "la sorella",
           "alternates": [
             "sorella"
+          ]
+        },
+        "nl": {
+          "text": "de zus",
+          "alternates": [
+            "zus"
+          ]
+        },
+        "cs": "sestra",
+        "pt": {
+          "text": "a irmã",
+          "alternates": [
+            "irmã"
           ]
         }
       },
@@ -231,6 +273,19 @@
           "alternates": [
             "fratello"
           ]
+        },
+        "nl": {
+          "text": "de broer",
+          "alternates": [
+            "broer"
+          ]
+        },
+        "cs": "bratr",
+        "pt": {
+          "text": "o irmão",
+          "alternates": [
+            "irmão"
+          ]
         }
       },
       "image": {
@@ -276,6 +331,19 @@
           "text": "il figlio",
           "alternates": [
             "figlio"
+          ]
+        },
+        "nl": {
+          "text": "de zoon",
+          "alternates": [
+            "zoon"
+          ]
+        },
+        "cs": "syn",
+        "pt": {
+          "text": "o filho",
+          "alternates": [
+            "filho"
           ]
         }
       },
@@ -327,6 +395,19 @@
           "text": "la figlia",
           "alternates": [
             "figlia"
+          ]
+        },
+        "nl": {
+          "text": "de dochter",
+          "alternates": [
+            "dochter"
+          ]
+        },
+        "cs": "dcera",
+        "pt": {
+          "text": "a filha",
+          "alternates": [
+            "filha"
           ]
         }
       },
@@ -384,6 +465,19 @@
           "alternates": [
             "nonna"
           ]
+        },
+        "nl": {
+          "text": "de grootmoeder",
+          "alternates": [
+            "grootmoeder"
+          ]
+        },
+        "cs": "babička",
+        "pt": {
+          "text": "a avó",
+          "alternates": [
+            "avó"
+          ]
         }
       },
       "image": {
@@ -440,6 +534,19 @@
           "alternates": [
             "nonno"
           ]
+        },
+        "nl": {
+          "text": "de grootvader",
+          "alternates": [
+            "grootvader"
+          ]
+        },
+        "cs": "děda",
+        "pt": {
+          "text": "o avô",
+          "alternates": [
+            "avô"
+          ]
         }
       },
       "image": {
@@ -488,6 +595,19 @@
           "alternates": [
             "marito"
           ]
+        },
+        "nl": {
+          "text": "de echtgenoot",
+          "alternates": [
+            "echtgenoot"
+          ]
+        },
+        "cs": "manžel",
+        "pt": {
+          "text": "o marido",
+          "alternates": [
+            "marido"
+          ]
         }
       },
       "image": {
@@ -535,6 +655,19 @@
           "text": "la moglie",
           "alternates": [
             "moglie"
+          ]
+        },
+        "nl": {
+          "text": "de vrouw",
+          "alternates": [
+            "vrouw"
+          ]
+        },
+        "cs": "manželka",
+        "pt": {
+          "text": "a esposa",
+          "alternates": [
+            "esposa"
           ]
         }
       },
@@ -587,6 +720,19 @@
           "alternates": [
             "zia"
           ]
+        },
+        "nl": {
+          "text": "de tante",
+          "alternates": [
+            "tante"
+          ]
+        },
+        "cs": "teta",
+        "pt": {
+          "text": "a tia",
+          "alternates": [
+            "tia"
+          ]
         }
       },
       "image": {
@@ -637,6 +783,19 @@
           "text": "lo zio",
           "alternates": [
             "zio"
+          ]
+        },
+        "nl": {
+          "text": "de oom",
+          "alternates": [
+            "oom"
+          ]
+        },
+        "cs": "strýc",
+        "pt": {
+          "text": "o tio",
+          "alternates": [
+            "tio"
           ]
         }
       },
@@ -707,6 +866,19 @@
             "cugina",
             "la cugina"
           ]
+        },
+        "nl": {
+          "text": "de neef",
+          "alternates": [
+            "neef"
+          ]
+        },
+        "cs": "bratranec",
+        "pt": {
+          "text": "o primo",
+          "alternates": [
+            "primo"
+          ]
         }
       },
       "image": {
@@ -753,6 +925,19 @@
           "alternates": [
             "genitori"
           ]
+        },
+        "nl": {
+          "text": "de ouders",
+          "alternates": [
+            "ouders"
+          ]
+        },
+        "cs": "rodič",
+        "pt": {
+          "text": "os pais",
+          "alternates": [
+            "pais"
+          ]
         }
       },
       "examples": [
@@ -766,7 +951,10 @@
             "de": "Meine Eltern wohnen in Krakau.",
             "es": "Mis padres viven en Cracovia.",
             "fr": "Mes parents habitent à Cracovie.",
-            "it": "I miei genitori vivono a Cracovia."
+            "it": "I miei genitori vivono a Cracovia.",
+            "nl": "Mijn ouders wonen in Krakau.",
+            "cs": "Moji rodiče bydlí v Krakově.",
+            "pt": "Meus pais moram em Cracóvia."
           }
         }
       ],
@@ -817,6 +1005,19 @@
             "bambini",
             "figli",
             "i figli"
+          ]
+        },
+        "nl": {
+          "text": "de kinderen",
+          "alternates": [
+            "kinderen"
+          ]
+        },
+        "cs": "děti",
+        "pt": {
+          "text": "as crianças",
+          "alternates": [
+            "crianças"
           ]
         }
       },
@@ -879,6 +1080,19 @@
             "neonato",
             "il bebè"
           ]
+        },
+        "nl": {
+          "text": "de baby",
+          "alternates": [
+            "baby"
+          ]
+        },
+        "cs": "děťátko",
+        "pt": {
+          "text": "o bebê",
+          "alternates": [
+            "bebê"
+          ]
         }
       },
       "image": {
@@ -925,6 +1139,19 @@
           "alternates": [
             "bambino",
             "il figlio"
+          ]
+        },
+        "nl": {
+          "text": "het kind",
+          "alternates": [
+            "kind"
+          ]
+        },
+        "cs": "dítě",
+        "pt": {
+          "text": "a criança",
+          "alternates": [
+            "criança"
           ]
         }
       },
@@ -982,6 +1209,19 @@
           "alternates": [
             "ragazzo"
           ]
+        },
+        "nl": {
+          "text": "de jongen",
+          "alternates": [
+            "jongen"
+          ]
+        },
+        "cs": "chlapec",
+        "pt": {
+          "text": "o menino",
+          "alternates": [
+            "menino"
+          ]
         }
       },
       "image": {
@@ -1038,6 +1278,19 @@
           "alternates": [
             "ragazza"
           ]
+        },
+        "nl": {
+          "text": "het meisje",
+          "alternates": [
+            "meisje"
+          ]
+        },
+        "cs": "holka",
+        "pt": {
+          "text": "a menina",
+          "alternates": [
+            "menina"
+          ]
         }
       },
       "image": {
@@ -1082,6 +1335,19 @@
           "text": "l'uomo",
           "alternates": [
             "uomo"
+          ]
+        },
+        "nl": {
+          "text": "de man",
+          "alternates": [
+            "man"
+          ]
+        },
+        "cs": "muž",
+        "pt": {
+          "text": "o homem",
+          "alternates": [
+            "homem"
           ]
         }
       },
@@ -1128,6 +1394,19 @@
           "alternates": [
             "donna"
           ]
+        },
+        "nl": {
+          "text": "de vrouw",
+          "alternates": [
+            "vrouw"
+          ]
+        },
+        "cs": "žena",
+        "pt": {
+          "text": "a mulher",
+          "alternates": [
+            "mulher"
+          ]
         }
       },
       "image": {
@@ -1173,6 +1452,19 @@
           "alternates": [
             "nipote"
           ]
+        },
+        "nl": {
+          "text": "de kleinzoon",
+          "alternates": [
+            "kleinzoon"
+          ]
+        },
+        "cs": "vnuk",
+        "pt": {
+          "text": "o neto",
+          "alternates": [
+            "neto"
+          ]
         }
       },
       "image": {
@@ -1217,6 +1509,19 @@
           "text": "la nipote",
           "alternates": [
             "nipote"
+          ]
+        },
+        "nl": {
+          "text": "de kleindochter",
+          "alternates": [
+            "kleindochter"
+          ]
+        },
+        "cs": "vnučka",
+        "pt": {
+          "text": "a neta",
+          "alternates": [
+            "neta"
           ]
         }
       },
@@ -1273,6 +1578,19 @@
           "alternates": [
             "nonni"
           ]
+        },
+        "nl": {
+          "text": "de grootouders",
+          "alternates": [
+            "grootouders"
+          ]
+        },
+        "cs": "prarodič",
+        "pt": {
+          "text": "os avós",
+          "alternates": [
+            "avós"
+          ]
         }
       },
       "image": {
@@ -1317,6 +1635,19 @@
           "text": "i fratelli",
           "alternates": [
             "fratelli"
+          ]
+        },
+        "nl": {
+          "text": "de broers en zussen",
+          "alternates": [
+            "broers en zussen"
+          ]
+        },
+        "cs": "sourozenec",
+        "pt": {
+          "text": "os irmãos",
+          "alternates": [
+            "irmãos"
           ]
         }
       },
@@ -1368,6 +1699,19 @@
           "alternates": [
             "nipote"
           ]
+        },
+        "nl": {
+          "text": "de neef",
+          "alternates": [
+            "neef"
+          ]
+        },
+        "cs": "synovec",
+        "pt": {
+          "text": "o sobrinho",
+          "alternates": [
+            "sobrinho"
+          ]
         }
       },
       "image": {
@@ -1417,6 +1761,19 @@
           "text": "la nipote",
           "alternates": [
             "nipote"
+          ]
+        },
+        "nl": {
+          "text": "de nicht",
+          "alternates": [
+            "nicht"
+          ]
+        },
+        "cs": "neteř",
+        "pt": {
+          "text": "a sobrinha",
+          "alternates": [
+            "sobrinha"
           ]
         }
       },
@@ -1473,6 +1830,19 @@
           "alternates": [
             "suocero"
           ]
+        },
+        "nl": {
+          "text": "de schoonvader",
+          "alternates": [
+            "schoonvader"
+          ]
+        },
+        "cs": "tchán",
+        "pt": {
+          "text": "o sogro",
+          "alternates": [
+            "sogro"
+          ]
         }
       },
       "image": {
@@ -1528,6 +1898,19 @@
           "alternates": [
             "suocera"
           ]
+        },
+        "nl": {
+          "text": "de schoonmoeder",
+          "alternates": [
+            "schoonmoeder"
+          ]
+        },
+        "cs": "tchyně",
+        "pt": {
+          "text": "a sogra",
+          "alternates": [
+            "sogra"
+          ]
         }
       },
       "image": {
@@ -1572,6 +1955,19 @@
           "text": "il gemello",
           "alternates": [
             "gemello"
+          ]
+        },
+        "nl": {
+          "text": "de tweeling",
+          "alternates": [
+            "tweeling"
+          ]
+        },
+        "cs": "dvojče",
+        "pt": {
+          "text": "o gêmeo",
+          "alternates": [
+            "gêmeo"
           ]
         }
       },
@@ -1623,6 +2019,19 @@
           "alternates": [
             "parente"
           ]
+        },
+        "nl": {
+          "text": "het familielid",
+          "alternates": [
+            "familielid"
+          ]
+        },
+        "cs": "příbuzný",
+        "pt": {
+          "text": "o parente",
+          "alternates": [
+            "parente"
+          ]
         }
       },
       "image": {
@@ -1665,6 +2074,19 @@
         },
         "it": {
           "text": "l'adulto",
+          "alternates": [
+            "adulto"
+          ]
+        },
+        "nl": {
+          "text": "de volwassene",
+          "alternates": [
+            "volwassene"
+          ]
+        },
+        "cs": "dospělý",
+        "pt": {
+          "text": "o adulto",
           "alternates": [
             "adulto"
           ]
@@ -1712,6 +2134,19 @@
           "text": "la famiglia",
           "alternates": [
             "famiglia"
+          ]
+        },
+        "nl": {
+          "text": "de familie",
+          "alternates": [
+            "familie"
+          ]
+        },
+        "cs": "rodina",
+        "pt": {
+          "text": "a família",
+          "alternates": [
+            "família"
           ]
         }
       },
@@ -1777,7 +2212,10 @@
         "de": "geboren werden",
         "es": "nacer",
         "fr": "naître",
-        "it": "nascere"
+        "it": "nascere",
+        "nl": "geboren worden",
+        "cs": "narodit",
+        "pt": "nascer"
       },
       "image": {
         "path": "images/to-be-born.webp",

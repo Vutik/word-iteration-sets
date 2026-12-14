@@ -33,6 +33,19 @@
           "alternates": [
             "ristorante"
           ]
+        },
+        "nl": {
+          "text": "het restaurant",
+          "alternates": [
+            "restaurant"
+          ]
+        },
+        "cs": "restaurace",
+        "pt": {
+          "text": "o restaurante",
+          "alternates": [
+            "restaurante"
+          ]
         }
       },
       "image": {
@@ -79,6 +92,19 @@
           "alternates": [
             "caffè",
             "il bar"
+          ]
+        },
+        "nl": {
+          "text": "het café",
+          "alternates": [
+            "café"
+          ]
+        },
+        "cs": "kavárna",
+        "pt": {
+          "text": "o café",
+          "alternates": [
+            "café"
           ]
         }
       },
@@ -135,6 +161,19 @@
             "menu",
             "la carta"
           ]
+        },
+        "nl": {
+          "text": "het menu",
+          "alternates": [
+            "menu"
+          ]
+        },
+        "cs": "menu",
+        "pt": {
+          "text": "o menu",
+          "alternates": [
+            "menu"
+          ]
         }
       },
       "image": {
@@ -179,6 +218,19 @@
           "text": "il tavolo",
           "alternates": [
             "tavolo"
+          ]
+        },
+        "nl": {
+          "text": "de tafel",
+          "alternates": [
+            "tafel"
+          ]
+        },
+        "cs": "stůl",
+        "pt": {
+          "text": "a mesa",
+          "alternates": [
+            "mesa"
           ]
         }
       },
@@ -225,6 +277,19 @@
           "alternates": [
             "cameriere"
           ]
+        },
+        "nl": {
+          "text": "de ober",
+          "alternates": [
+            "ober"
+          ]
+        },
+        "cs": "číšník",
+        "pt": {
+          "text": "o garçom",
+          "alternates": [
+            "garçom"
+          ]
         }
       },
       "image": {
@@ -270,6 +335,19 @@
           "alternates": [
             "cameriera"
           ]
+        },
+        "nl": {
+          "text": "de serveerster",
+          "alternates": [
+            "serveerster"
+          ]
+        },
+        "cs": "servírka",
+        "pt": {
+          "text": "a garçonete",
+          "alternates": [
+            "garçonete"
+          ]
         }
       },
       "image": {
@@ -314,6 +392,19 @@
           "text": "l'antipasto",
           "alternates": [
             "antipasto"
+          ]
+        },
+        "nl": {
+          "text": "het voorgerecht",
+          "alternates": [
+            "voorgerecht"
+          ]
+        },
+        "cs": "předkrm",
+        "pt": {
+          "text": "a entrada",
+          "alternates": [
+            "entrada"
           ]
         }
       },
@@ -373,6 +464,19 @@
             "il secondo",
             "il piatto principale"
           ]
+        },
+        "nl": {
+          "text": "het hoofdgerecht",
+          "alternates": [
+            "hoofdgerecht"
+          ]
+        },
+        "cs": "hlavní chod",
+        "pt": {
+          "text": "o prato principal",
+          "alternates": [
+            "prato principal"
+          ]
         }
       },
       "image": {
@@ -421,6 +525,19 @@
             "dolce",
             "il dessert"
           ]
+        },
+        "nl": {
+          "text": "het dessert",
+          "alternates": [
+            "dessert"
+          ]
+        },
+        "cs": "zákusek",
+        "pt": {
+          "text": "o sobremesa",
+          "alternates": [
+            "sobremesa"
+          ]
         }
       },
       "image": {
@@ -465,6 +582,19 @@
           "text": "il piatto",
           "alternates": [
             "piatto"
+          ]
+        },
+        "nl": {
+          "text": "het gerecht",
+          "alternates": [
+            "gerecht"
+          ]
+        },
+        "cs": "pokrm",
+        "pt": {
+          "text": "o prato",
+          "alternates": [
+            "prato"
           ]
         }
       },
@@ -515,6 +645,19 @@
           "alternates": [
             "conto"
           ]
+        },
+        "nl": {
+          "text": "de rekening",
+          "alternates": [
+            "rekening"
+          ]
+        },
+        "cs": "zobák",
+        "pt": {
+          "text": "a conta",
+          "alternates": [
+            "conta"
+          ]
         }
       },
       "examples": [
@@ -528,7 +671,10 @@
             "de": "Könnten wir bitte die Rechnung haben?",
             "es": "¿Nos trae la cuenta, por favor?",
             "fr": "Pouvons-nous avoir l'addition, s'il vous plaît ?",
-            "it": "Possiamo avere il conto, per favore?"
+            "it": "Possiamo avere il conto, per favore?",
+            "nl": "Mogen we de rekening, alstublieft?",
+            "cs": "Můžeme poprosit o účet?",
+            "pt": "Pode trazer a conta, por favor?"
           }
         }
       ],
@@ -574,6 +720,19 @@
           "text": "la mancia",
           "alternates": [
             "mancia"
+          ]
+        },
+        "nl": {
+          "text": "de fooi",
+          "alternates": [
+            "fooi"
+          ]
+        },
+        "cs": "spropitné",
+        "pt": {
+          "text": "a gorjeta",
+          "alternates": [
+            "gorjeta"
           ]
         }
       },
@@ -630,6 +789,19 @@
           "alternates": [
             "prenotazione"
           ]
+        },
+        "nl": {
+          "text": "de reservering",
+          "alternates": [
+            "reservering"
+          ]
+        },
+        "cs": "výhrada",
+        "pt": {
+          "text": "a reserva",
+          "alternates": [
+            "reserva"
+          ]
         }
       },
       "image": {
@@ -683,7 +855,10 @@
           "alternates": [
             "delizioso"
           ]
-        }
+        },
+        "nl": "lekker",
+        "cs": "chutný",
+        "pt": "saboroso"
       },
       "image": {
         "path": "images/tasty.webp",
@@ -713,7 +888,10 @@
         "de": "scharf",
         "es": "picante",
         "fr": "épicé",
-        "it": "piccante"
+        "it": "piccante",
+        "nl": "pittig",
+        "cs": "ostrý",
+        "pt": "picante"
       },
       "image": {
         "path": "images/spicy.webp",
@@ -738,7 +916,10 @@
         "de": "süß",
         "es": "dulce",
         "fr": "sucré",
-        "it": "dolce"
+        "it": "dolce",
+        "nl": "zoet",
+        "cs": "sladký",
+        "pt": "doce"
       },
       "image": {
         "path": "images/sweet.webp",
@@ -763,7 +944,10 @@
         "de": "salzig",
         "es": "salado",
         "fr": "salé",
-        "it": "salato"
+        "it": "salato",
+        "nl": "zout",
+        "cs": "slaný",
+        "pt": "salgado"
       },
       "image": {
         "path": "images/salty.webp",
@@ -788,7 +972,10 @@
         "de": "vegetarisch",
         "es": "vegetariano",
         "fr": "végétarien",
-        "it": "vegetariano"
+        "it": "vegetariano",
+        "nl": "vegetarisch",
+        "cs": "vegetarián",
+        "pt": "vegetariano"
       },
       "image": {
         "path": "images/vegetarian.webp",
@@ -852,7 +1039,10 @@
         "de": "bestellen",
         "es": "pedir",
         "fr": "commander",
-        "it": "ordinare"
+        "it": "ordinare",
+        "nl": "bestellen",
+        "cs": "objednat",
+        "pt": "pedir"
       },
       "image": {
         "path": "images/to-order.webp",
@@ -924,7 +1114,10 @@
         },
         "es": "reservar",
         "fr": "réserver",
-        "it": "prenotare"
+        "it": "prenotare",
+        "nl": "boeken",
+        "cs": "rezervovat",
+        "pt": "reservar"
       },
       "image": {
         "path": "images/to-book.webp",
@@ -982,7 +1175,10 @@
           "alternates": [
             "raccomandare"
           ]
-        }
+        },
+        "nl": "aanbevelen",
+        "cs": "doporučit",
+        "pt": "recomendar"
       },
       "image": {
         "path": "images/to-recommend.webp",
@@ -1044,6 +1240,19 @@
           "alternates": [
             "bicchiere"
           ]
+        },
+        "nl": {
+          "text": "het glas",
+          "alternates": [
+            "glas"
+          ]
+        },
+        "cs": "sklo",
+        "pt": {
+          "text": "o vidro",
+          "alternates": [
+            "vidro"
+          ]
         }
       },
       "image": {
@@ -1094,6 +1303,19 @@
           "alternates": [
             "tazza"
           ]
+        },
+        "nl": {
+          "text": "het kopje",
+          "alternates": [
+            "kopje"
+          ]
+        },
+        "cs": "šálek",
+        "pt": {
+          "text": "a xícara",
+          "alternates": [
+            "xícara"
+          ]
         }
       },
       "image": {
@@ -1138,6 +1360,19 @@
           "text": "il piatto",
           "alternates": [
             "piatto"
+          ]
+        },
+        "nl": {
+          "text": "het bord",
+          "alternates": [
+            "bord"
+          ]
+        },
+        "cs": "talíř",
+        "pt": {
+          "text": "o prato",
+          "alternates": [
+            "prato"
           ]
         }
       },
@@ -1184,6 +1419,19 @@
           "alternates": [
             "forchetta"
           ]
+        },
+        "nl": {
+          "text": "de vork",
+          "alternates": [
+            "vork"
+          ]
+        },
+        "cs": "vidlička",
+        "pt": {
+          "text": "a garfo",
+          "alternates": [
+            "garfo"
+          ]
         }
       },
       "image": {
@@ -1228,6 +1476,19 @@
           "text": "il coltello",
           "alternates": [
             "coltello"
+          ]
+        },
+        "nl": {
+          "text": "het mes",
+          "alternates": [
+            "mes"
+          ]
+        },
+        "cs": "nůž",
+        "pt": {
+          "text": "a faca",
+          "alternates": [
+            "faca"
           ]
         }
       },
@@ -1274,6 +1535,19 @@
           "alternates": [
             "cucchiaio"
           ]
+        },
+        "nl": {
+          "text": "de lepel",
+          "alternates": [
+            "lepel"
+          ]
+        },
+        "cs": "lžíce",
+        "pt": {
+          "text": "a colher",
+          "alternates": [
+            "colher"
+          ]
         }
       },
       "image": {
@@ -1318,6 +1592,19 @@
           "text": "il tovagliolo",
           "alternates": [
             "tovagliolo"
+          ]
+        },
+        "nl": {
+          "text": "het servet",
+          "alternates": [
+            "servet"
+          ]
+        },
+        "cs": "ubrousek",
+        "pt": {
+          "text": "o guardanapo",
+          "alternates": [
+            "guardanapo"
           ]
         }
       },
@@ -1365,6 +1652,19 @@
           "text": "la porzione",
           "alternates": [
             "porzione"
+          ]
+        },
+        "nl": {
+          "text": "de portie",
+          "alternates": [
+            "portie"
+          ]
+        },
+        "cs": "část",
+        "pt": {
+          "text": "a porção",
+          "alternates": [
+            "porção"
           ]
         }
       },
@@ -1423,6 +1723,19 @@
           "alternates": [
             "servizio"
           ]
+        },
+        "nl": {
+          "text": "de dienst",
+          "alternates": [
+            "dienst"
+          ]
+        },
+        "cs": "služba",
+        "pt": {
+          "text": "o serviço",
+          "alternates": [
+            "serviço"
+          ]
         }
       },
       "image": {
@@ -1471,6 +1784,19 @@
           "alternates": [
             "cibo da asporto"
           ]
+        },
+        "nl": {
+          "text": "de afhaalmaaltijd",
+          "alternates": [
+            "afhaalmaaltijd"
+          ]
+        },
+        "cs": "jídlo s sebou",
+        "pt": {
+          "text": "a conclusão",
+          "alternates": [
+            "conclusão"
+          ]
         }
       },
       "image": {
@@ -1501,7 +1827,10 @@
           ]
         },
         "fr": "affamé",
-        "it": "affamato"
+        "it": "affamato",
+        "nl": "hongerig",
+        "cs": "hladový",
+        "pt": "faminto"
       },
       "image": {
         "path": "images/hungry.webp",
@@ -1526,7 +1855,10 @@
         "de": "frisch",
         "es": "fresco",
         "fr": "frais",
-        "it": "fresco"
+        "it": "fresco",
+        "nl": "vers",
+        "cs": "čerstvý",
+        "pt": "fresco"
       },
       "image": {
         "path": "images/fresh.webp",
@@ -1551,7 +1883,10 @@
         "de": "bitter",
         "es": "amargo",
         "fr": "amer",
-        "it": "amaro"
+        "it": "amaro",
+        "nl": "bitter",
+        "cs": "hořký",
+        "pt": "amargo"
       },
       "image": {
         "path": "images/bitter.webp",
@@ -1581,7 +1916,10 @@
             "aigre"
           ]
         },
-        "it": "acido"
+        "it": "acido",
+        "nl": "zuur",
+        "cs": "kyselý",
+        "pt": "azedo"
       },
       "image": {
         "path": "images/sour.webp",
@@ -1650,7 +1988,10 @@
         },
         "es": "servir",
         "fr": "servir",
-        "it": "servire"
+        "it": "servire",
+        "nl": "dienen",
+        "cs": "sloužit",
+        "pt": "servir"
       },
       "image": {
         "path": "images/to-serve.webp",

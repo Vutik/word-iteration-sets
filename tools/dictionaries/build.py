@@ -2,7 +2,8 @@
 """Builds the offline dictionaries the app downloads: one small SQLite file per directed pair.
 
 Source: WikDict (https://www.wikdict.com), translations from Wiktionary through DBnary,
-CC BY-SA. WikDict has no Ukrainian, so the pairs are those among en, ru, pl, de, es, fr, it.
+CC BY-SA. WikDict has no Ukrainian, so the pairs are those among en, ru, pl, de, es, fr, it, nl, cs, pt.
+A pair WikDict does not publish (404) is skipped and reported, not fatal.
 
 Usage, from the repository root:
     python3 tools/dictionaries/build.py                 every pair → .cache/out/, dictionaries.json
@@ -35,6 +36,7 @@ import sqlite3
 import subprocess
 import sys
 import unicodedata
+import urllib.error
 import urllib.request
 import zipfile
 from collections import Counter
@@ -51,7 +53,7 @@ RELEASE = "2026-06"
 SOURCE = f"https://download.wikdict.com/dictionaries/sqlite/2_{RELEASE}"
 TAG = f"dictionaries-{RELEASE}"
 DOWNLOAD = f"https://github.com/vutik/word-iteration-sets/releases/download/{TAG}"
-LANGUAGES = ["en", "ru", "pl", "de", "es", "fr", "it"]
+LANGUAGES = ["en", "ru", "pl", "de", "es", "fr", "it", "nl", "cs", "pt"]
 LICENCE = "CC BY-SA 4.0"
 ATTRIBUTION = "Wiktionary contributors, via DBnary and WikDict (wikdict.com)"
 
@@ -165,7 +167,13 @@ def download(pair):
         path.parent.mkdir(parents=True, exist_ok=True)
         print(f"  downloading {pair} …", flush=True)
         partial = path.with_suffix(".part")
-        urllib.request.urlretrieve(f"{SOURCE}/{pair}.sqlite3", partial)
+        try:
+            urllib.request.urlretrieve(f"{SOURCE}/{pair}.sqlite3", partial)
+        except urllib.error.HTTPError as error:
+            partial.unlink(missing_ok=True)
+            if error.code == 404:
+                return None
+            raise
         partial.rename(path)
     return path
 
@@ -200,7 +208,11 @@ def meanings(source, unknown):
 def build(pair):
     source_language, target_language = pair.split("-")
     unknown = Counter()
-    source = sqlite3.connect(download(pair))
+    downloaded = download(pair)
+    if downloaded is None:
+        print(f"  {pair}: not published by WikDict {RELEASE}, skipped", flush=True)
+        return None
+    source = sqlite3.connect(downloaded)
     all_meanings = list(meanings(source, unknown))
     source.close()
 
@@ -267,7 +279,10 @@ def main(arguments):
     for pair in pairs:
         if pair not in every:
             sys.exit(f"unknown pair {pair}; pairs are {', '.join(every)}")
-    built = [build(pair) for pair in (pairs or every)]
+    built = [d for d in (build(pair) for pair in (pairs or every)) if d]
+    missing = [p for p in (pairs or every) if p not in {f"{d['from']}-{d['to']}" for d in built}]
+    if missing:
+        print(f"MISSING at WikDict ({len(missing)}): {', '.join(missing)}")
 
     if not pairs:
         MANIFEST.write_text(json.dumps({
